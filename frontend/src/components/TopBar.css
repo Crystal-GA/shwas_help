@@ -183,3 +183,6 @@
     display: none;
   }
 }
+.topbar__badge{display:inline-block;margin-left:8px;padding:1px 8px;border-radius:999px;font-size:11px;font-weight:700;vertical-align:middle}
+.topbar__badge--live{background:#e4f3e8;color:#17634b}
+.topbar__badge--snapshot{background:#fff0d4;color:#815100}

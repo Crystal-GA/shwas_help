@@ -3,7 +3,7 @@ import './TopBar.css';
 import { useLang, useT } from '../i18n/LangContext';
 import { LANGUAGES } from '../i18n/translations';
 
-export default function TopBar({ lastUpdated, view = 'map', onNavigate }) {
+export default function TopBar({ lastUpdated, dataSource, view = 'map', onNavigate }) {
   const [now, setNow] = useState(new Date());
   const { lang, setLang } = useLang();
   const t = useT();
@@ -51,7 +51,7 @@ export default function TopBar({ lastUpdated, view = 'map', onNavigate }) {
               className={`topbar__tab${view === 'operations' ? ' topbar__tab--active' : ''}`}
               aria-current={view === 'operations' ? 'page' : undefined}
               onClick={() => onNavigate('operations')}>
-              Ward Operations
+              Ward Priority
             </button>
             <button type="button"
               className={`topbar__tab${view === 'report' ? ' topbar__tab--active' : ''}`}
@@ -69,7 +69,12 @@ export default function TopBar({ lastUpdated, view = 'map', onNavigate }) {
           <span className="topbar__datetime">{dateStr}, {timeStr}</span>
           {updStr ? (
             <span className="topbar__updated">
-              Latest available &middot; {updStr}
+              Data as of {updStr}
+              {dataSource && (
+                <span className={`topbar__badge topbar__badge--${dataSource.kind}`}>
+                  {dataSource.kind === 'live' ? 'Live' : 'Offline copy'}
+                </span>
+              )}
             </span>
           ) : (
             <span className="topbar__updated">{t('noLiveData')}</span>

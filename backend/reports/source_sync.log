@@ -15151,3 +15151,1404 @@ Weather unavailable 2026-12-12 12:00:00: Incomplete current-to-24h forecast fiel
 Checking exact weather run 2026-12-13 06:00:00
 Weather unavailable 2026-12-13 06:00:00: weather_model_run_unavailable
 {"worker_pid": 29240, "watch_mode": false, "completed_at_utc": "2026-12-13T09:47:34.156045Z", "primary_source": "openaq", "phase": "completed", "native_hourly_collection": {"requested_stations": 22, "requested_feeds": 170, "new_hours": 319, "unchanged_hours": 9742, "successful_feeds": 170, "catchup_pending": 0, "failures": []}, "provider_latest_collection": {"stations": [{"station_id": 1, "station": "Kurla, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 2, "station": "Bandra Kurla Complex, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 3, "station": "Colaba, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 6, "station": "Powai, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 7, "station": "Siddharth Nagar-Worli, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 8, "status": "metadata_not_verified"}, {"station_id": 9, "station": "Sion, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 11, "station": "Borivali East, Mumbai - IITM", "status": "stored", "readings": 11, "rejected": 0}, {"station_id": 12, "station": "Malad West, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 13, "station": "Chakala-Andheri East, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 14, "station": "Khindipada-Bhandup West, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 15, "station": "Mulund West, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 17, "station": "Worli, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 18, "station": "Deonar, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 26, "station": "Mindspace-Malad West, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 27, "station": "Chembur, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 30, "station": "Kherwadi_Bandra East, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 31, "station": "Byculla, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 32, "station": "Shivaji Nagar, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 33, "station": "Kandivali West, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 34, "station": "Sewri, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 35, "station": "Ghatkopar, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}], "mapped_stations": 22, "unresolved_live_mappings": [{"station_id": 37, "name": "Bandra, Mumbai - MPCB"}, {"station_id": 36, "name": "Bandra Kurla Complex, Mumbai - IITM"}, {"station_id": 38, "name": "Mazgaon, Mumbai - IITM"}, {"station_id": 39, "name": "Navy Nagar-Colaba, Mumbai - IITM"}], "policy": "Latest snapshots are display evidence, not complete hourly truth. Location freshness does not imply every pollutant is current. Unresolved stations are not silently linked by neighbourhood or guessed coordinates."}, "weather_collection": [{"initialization": "2026-12-12 12:00:00", "status": "unavailable", "error": "Incomplete current-to-24h forecast fields"}, {"initialization": "2026-12-12 18:00:00", "run_id": 17, "status": "already_received"}, {"initialization": "2026-12-13 00:00:00", "run_id": 18, "status": "already_received"}, {"initialization": "2026-12-13 06:00:00", "status": "unavailable", "error": "weather_model_run_unavailable"}], "cpcb": {"status": "request_failed", "error_type": "TimeoutError"}, "verified_quarter_collection": {"inserted_quarters": 244, "unchanged_quarters": 14490, "failed_feeds": 0, "live_policy_id": 1827, "hourly_rows": 4599}, "live_reconciliation": {"stations": 22, "totals": {"expected_hours": 16320, "recorded_hours": 13448, "missing_hours": 2872, "null_value_hours": 0, "native_strict_hours": 10131, "unresolved_mass_hours": 1827}}, "next_poll_minutes": null}
+Provider snapshots Kurla, Mumbai - MPCB: 12
+Provider snapshots Bandra Kurla Complex, Mumbai - MPCB: 12
+Provider snapshots Colaba, Mumbai - MPCB: 12
+Provider snapshots Powai, Mumbai - MPCB: 12
+Provider snapshots Siddharth Nagar-Worli, Mumbai - IITM: 12
+Provider snapshots Sion, Mumbai - MPCB: 12
+Provider snapshots Borivali East, Mumbai - IITM: 11
+Provider snapshots Malad West, Mumbai - IITM: 12
+Provider snapshots Chakala-Andheri East, Mumbai - IITM: 12
+Provider snapshots Khindipada-Bhandup West, Mumbai - IITM: 12
+Provider snapshots Mulund West, Mumbai - MPCB: 12
+Provider snapshots Worli, Mumbai - MPCB: 12
+Provider snapshots Deonar, Mumbai - IITM: 12
+Provider snapshots Mindspace-Malad West, Mumbai - MPCB: 12
+Provider snapshots Chembur, Mumbai - MPCB: 12
+Provider snapshots Kherwadi_Bandra East, Mumbai - MPCB: 12
+Provider snapshots Byculla, Mumbai - BMC: 12
+Provider snapshots Shivaji Nagar, Mumbai - BMC: 12
+Provider snapshots Kandivali West, Mumbai - BMC: 12
+Provider snapshots Sewri, Mumbai - BMC: 12
+Provider snapshots Ghatkopar, Mumbai - BMC: 12
+Hourly 1/170 6945 co: 0 new, 0 unchanged
+Hourly 2/170 6945 no: 3 new, 62 unchanged
+Hourly 3/170 6945 no2: 2 new, 63 unchanged
+Hourly 4/170 6945 nox: 2 new, 63 unchanged
+Hourly 5/170 6945 o3: 3 new, 62 unchanged
+Hourly 6/170 6945 pm10: 3 new, 62 unchanged
+Hourly 7/170 6945 pm25: 4 new, 61 unchanged
+Hourly 8/170 6945 so2: 3 new, 62 unchanged
+Hourly 9/170 3409482 co: 2 new, 59 unchanged
+Hourly 10/170 3409482 no: 3 new, 57 unchanged
+Hourly 11/170 3409482 no2: 2 new, 58 unchanged
+Hourly 12/170 3409482 nox: 3 new, 57 unchanged
+Hourly 13/170 3409482 o3: 3 new, 58 unchanged
+Hourly 14/170 3409482 pm10: 3 new, 58 unchanged
+Hourly 15/170 3409482 pm25: 2 new, 59 unchanged
+Hourly 16/170 3409482 so2: 4 new, 56 unchanged
+Hourly 17/170 6927 co: 0 new, 0 unchanged
+Hourly 18/170 6927 no: 2 new, 63 unchanged
+Hourly 19/170 6927 no2: 2 new, 63 unchanged
+Hourly 20/170 6927 nox: 2 new, 63 unchanged
+Hourly 21/170 6927 o3: 0 new, 0 unchanged
+Hourly 22/170 6927 pm10: 2 new, 63 unchanged
+Hourly 23/170 6927 pm25: 2 new, 63 unchanged
+Hourly 24/170 6927 so2: 2 new, 63 unchanged
+Hourly 25/170 6956 no: 2 new, 63 unchanged
+Hourly 26/170 6956 no2: 2 new, 63 unchanged
+Hourly 27/170 6956 nox: 3 new, 62 unchanged
+Hourly 28/170 6956 o3: 0 new, 14 unchanged
+Hourly 29/170 6956 pm10: 1 new, 64 unchanged
+Hourly 30/170 6956 pm25: 3 new, 62 unchanged
+Hourly 31/170 6956 so2: 2 new, 63 unchanged
+Hourly 32/170 6959 co: 2 new, 59 unchanged
+Hourly 33/170 6959 no: 2 new, 45 unchanged
+Hourly 34/170 6959 no2: 2 new, 45 unchanged
+Hourly 35/170 6959 nox: 3 new, 57 unchanged
+Hourly 36/170 6959 o3: 2 new, 44 unchanged
+Hourly 37/170 6959 pm10: 0 new, 45 unchanged
+Hourly 38/170 6959 pm25: 0 new, 45 unchanged
+Hourly 39/170 6965 co: 2 new, 49 unchanged
+Hourly 40/170 6965 no: 2 new, 49 unchanged
+Hourly 41/170 6965 no2: 2 new, 49 unchanged
+Hourly 42/170 6965 nox: 2 new, 49 unchanged
+Hourly 43/170 6965 pm10: 2 new, 49 unchanged
+Hourly 44/170 6965 pm25: 2 new, 49 unchanged
+Hourly 45/170 6965 so2: 3 new, 48 unchanged
+Hourly 46/170 6967 co: 1 new, 64 unchanged
+Hourly 47/170 6967 no: 2 new, 63 unchanged
+Hourly 48/170 6967 no2: 1 new, 64 unchanged
+Hourly 49/170 6967 nox: 1 new, 64 unchanged
+Hourly 50/170 6967 pm10: 0 new, 17 unchanged
+Hourly 51/170 6967 pm25: 0 new, 17 unchanged
+Hourly 52/170 6967 so2: 2 new, 63 unchanged
+Hourly 53/170 11606 co: 2 new, 63 unchanged
+Hourly 54/170 11606 no: 2 new, 63 unchanged
+Hourly 55/170 11606 no2: 2 new, 63 unchanged
+Hourly 56/170 11606 nox: 2 new, 63 unchanged
+Hourly 57/170 11606 o3: 2 new, 63 unchanged
+Hourly 58/170 11606 pm10: 3 new, 62 unchanged
+Hourly 59/170 11606 pm25: 2 new, 63 unchanged
+Hourly 60/170 11611 co: 2 new, 63 unchanged
+Hourly 61/170 11611 no: 3 new, 62 unchanged
+Hourly 62/170 11611 no2: 3 new, 62 unchanged
+Hourly 63/170 11611 nox: 2 new, 63 unchanged
+Hourly 64/170 11611 o3: 2 new, 63 unchanged
+Hourly 65/170 11611 pm10: 2 new, 63 unchanged
+Hourly 66/170 11611 pm25: 2 new, 63 unchanged
+Hourly 67/170 11611 so2: 4 new, 60 unchanged
+Hourly 68/170 12024 co: 2 new, 63 unchanged
+Hourly 69/170 12024 no: 2 new, 61 unchanged
+Hourly 70/170 12024 no2: 3 new, 60 unchanged
+Hourly 71/170 12024 nox: 2 new, 61 unchanged
+Hourly 72/170 12024 o3: 2 new, 63 unchanged
+Hourly 73/170 12024 pm10: 3 new, 61 unchanged
+Hourly 74/170 12024 pm25: 3 new, 61 unchanged
+Hourly 75/170 12024 so2: 2 new, 63 unchanged
+Hourly 76/170 12039 co: 2 new, 53 unchanged
+Hourly 77/170 12039 no: 2 new, 53 unchanged
+Hourly 78/170 12039 no2: 2 new, 53 unchanged
+Hourly 79/170 12039 nox: 2 new, 53 unchanged
+Hourly 80/170 12039 o3: 2 new, 53 unchanged
+Hourly 81/170 12039 pm10: 2 new, 53 unchanged
+Hourly 82/170 12039 pm25: 3 new, 52 unchanged
+Hourly 83/170 12039 so2: 2 new, 53 unchanged
+Hourly 84/170 12040 co: 0 new, 4 unchanged
+Hourly 85/170 12040 no: 2 new, 57 unchanged
+Hourly 86/170 12040 no2: 2 new, 57 unchanged
+Hourly 87/170 12040 nox: 3 new, 56 unchanged
+Hourly 88/170 12040 pm10: 2 new, 29 unchanged
+Hourly 89/170 12040 pm25: 2 new, 52 unchanged
+Hourly 90/170 12040 so2: 2 new, 12 unchanged
+Hourly 91/170 3409323 co: 1 new, 64 unchanged
+Hourly 92/170 3409323 no: 2 new, 63 unchanged
+Hourly 93/170 3409323 no2: 1 new, 64 unchanged
+Hourly 94/170 3409323 nox: 2 new, 63 unchanged
+Hourly 95/170 3409323 o3: 1 new, 64 unchanged
+Hourly 96/170 3409323 pm10: 1 new, 64 unchanged
+Hourly 97/170 3409323 pm25: 1 new, 64 unchanged
+Hourly 98/170 3409323 so2: 1 new, 64 unchanged
+Hourly 99/170 3409329 co: 2 new, 63 unchanged
+Hourly 100/170 3409329 no: 4 new, 61 unchanged
+Hourly 101/170 3409329 no2: 2 new, 63 unchanged
+Hourly 102/170 3409329 nox: 2 new, 63 unchanged
+Hourly 103/170 3409329 o3: 0 new, 60 unchanged
+Hourly 104/170 3409329 pm10: 2 new, 63 unchanged
+Hourly 105/170 3409329 pm25: 3 new, 62 unchanged
+Hourly 106/170 3409329 so2: 3 new, 62 unchanged
+Hourly 107/170 3409479 co: 0 new, 56 unchanged
+Hourly 108/170 3409479 no: 0 new, 56 unchanged
+Hourly 109/170 3409479 no2: 0 new, 56 unchanged
+Hourly 110/170 3409479 nox: 0 new, 52 unchanged
+Hourly 111/170 3409479 o3: 0 new, 56 unchanged
+Hourly 112/170 3409479 pm10: 0 new, 55 unchanged
+Hourly 113/170 3409479 pm25: 0 new, 56 unchanged
+Hourly 114/170 3409479 so2: 0 new, 56 unchanged
+Hourly 115/170 3409483 co: 2 new, 59 unchanged
+Hourly 116/170 3409483 no: 3 new, 57 unchanged
+Hourly 117/170 3409483 no2: 2 new, 58 unchanged
+Hourly 118/170 3409483 nox: 2 new, 58 unchanged
+Hourly 119/170 3409483 o3: 2 new, 59 unchanged
+Hourly 120/170 3409483 pm10: 3 new, 58 unchanged
+Hourly 121/170 3409483 pm25: 2 new, 59 unchanged
+Hourly 122/170 3409483 so2: 2 new, 59 unchanged
+Hourly 123/170 3409486 co: 2 new, 63 unchanged
+Hourly 124/170 3409486 no: 3 new, 60 unchanged
+Hourly 125/170 3409486 no2: 2 new, 61 unchanged
+Hourly 126/170 3409486 nox: 2 new, 61 unchanged
+Hourly 127/170 3409486 o3: 2 new, 63 unchanged
+Hourly 128/170 3409486 pm10: 2 new, 63 unchanged
+Hourly 129/170 3409486 pm25: 2 new, 63 unchanged
+Hourly 130/170 3409486 so2: 2 new, 63 unchanged
+Hourly 131/170 3409510 co: 2 new, 63 unchanged
+Hourly 132/170 3409510 no: 2 new, 63 unchanged
+Hourly 133/170 3409510 no2: 3 new, 62 unchanged
+Hourly 134/170 3409510 nox: 3 new, 62 unchanged
+Hourly 135/170 3409510 o3: 3 new, 62 unchanged
+Hourly 136/170 3409510 pm10: 2 new, 63 unchanged
+Hourly 137/170 3409510 pm25: 2 new, 63 unchanged
+Hourly 138/170 3409510 so2: 2 new, 63 unchanged
+Hourly 139/170 3409511 co: 1 new, 46 unchanged
+Hourly 140/170 3409511 no: 2 new, 45 unchanged
+Hourly 141/170 3409511 no2: 1 new, 46 unchanged
+Hourly 142/170 3409511 nox: 1 new, 46 unchanged
+Hourly 143/170 3409511 o3: 1 new, 46 unchanged
+Hourly 144/170 3409511 pm10: 1 new, 43 unchanged
+Hourly 145/170 3409511 pm25: 1 new, 46 unchanged
+Hourly 146/170 3409511 so2: 1 new, 46 unchanged
+Hourly 147/170 3409512 co: 2 new, 62 unchanged
+Hourly 148/170 3409512 no: 2 new, 62 unchanged
+Hourly 149/170 3409512 no2: 2 new, 62 unchanged
+Hourly 150/170 3409512 nox: 2 new, 63 unchanged
+Hourly 151/170 3409512 o3: 3 new, 61 unchanged
+Hourly 152/170 3409512 pm10: 3 new, 59 unchanged
+Hourly 153/170 3409512 pm25: 2 new, 62 unchanged
+Hourly 154/170 3409512 so2: 3 new, 61 unchanged
+Hourly 155/170 3409513 co: 1 new, 64 unchanged
+Hourly 156/170 3409513 no: 0 new, 42 unchanged
+Hourly 157/170 3409513 no2: 1 new, 64 unchanged
+Hourly 158/170 3409513 nox: 2 new, 63 unchanged
+Hourly 159/170 3409513 o3: 2 new, 63 unchanged
+Hourly 160/170 3409513 pm10: 1 new, 64 unchanged
+Hourly 161/170 3409513 pm25: 1 new, 64 unchanged
+Hourly 162/170 3409513 so2: 1 new, 64 unchanged
+Hourly 163/170 3409514 co: 2 new, 63 unchanged
+Hourly 164/170 3409514 no: 0 new, 55 unchanged
+Hourly 165/170 3409514 no2: 2 new, 63 unchanged
+Hourly 166/170 3409514 nox: 3 new, 62 unchanged
+Hourly 167/170 3409514 o3: 2 new, 63 unchanged
+Hourly 168/170 3409514 pm10: 2 new, 63 unchanged
+Hourly 169/170 3409514 pm25: 3 new, 62 unchanged
+Hourly 170/170 3409514 so2: 2 new, 63 unchanged
+Stored 3409482 co: 4 new, 225 unchanged quarters
+Stored 3409482 no: 4 new, 218 unchanged quarters
+Stored 3409482 no2: 4 new, 218 unchanged quarters
+Stored 3409482 nox: 4 new, 220 unchanged quarters
+Stored 3409482 o3: 4 new, 225 unchanged quarters
+Stored 3409482 pm10: 4 new, 225 unchanged quarters
+Stored 3409482 pm25: 4 new, 225 unchanged quarters
+Stored 3409482 so2: 4 new, 222 unchanged quarters
+Stored 11606 co: 4 new, 244 unchanged quarters
+Stored 11606 no: 4 new, 247 unchanged quarters
+Stored 11606 no2: 4 new, 247 unchanged quarters
+Stored 11606 nox: 4 new, 247 unchanged quarters
+Stored 11606 o3: 4 new, 247 unchanged quarters
+Stored 11606 pm10: 4 new, 247 unchanged quarters
+Stored 11606 pm25: 4 new, 247 unchanged quarters
+Stored 3409510 co: 4 new, 244 unchanged quarters
+Stored 3409510 no: 4 new, 244 unchanged quarters
+Stored 3409510 no2: 4 new, 244 unchanged quarters
+Stored 3409510 nox: 4 new, 244 unchanged quarters
+Stored 3409510 o3: 4 new, 223 unchanged quarters
+Stored 3409510 pm10: 4 new, 244 unchanged quarters
+Stored 3409510 pm25: 4 new, 244 unchanged quarters
+Stored 3409510 so2: 4 new, 236 unchanged quarters
+Stored 12024 co: 4 new, 239 unchanged quarters
+Stored 12024 no: 4 new, 239 unchanged quarters
+Stored 12024 no2: 4 new, 239 unchanged quarters
+Stored 12024 nox: 4 new, 240 unchanged quarters
+Stored 12024 o3: 4 new, 246 unchanged quarters
+Stored 12024 pm10: 4 new, 237 unchanged quarters
+Stored 12024 pm25: 4 new, 237 unchanged quarters
+Stored 12024 so2: 4 new, 231 unchanged quarters
+Stored 12039 co: 4 new, 210 unchanged quarters
+Stored 12039 no: 4 new, 210 unchanged quarters
+Stored 12039 no2: 4 new, 210 unchanged quarters
+Stored 12039 nox: 4 new, 210 unchanged quarters
+Stored 12039 o3: 4 new, 209 unchanged quarters
+Stored 12039 pm10: 4 new, 210 unchanged quarters
+Stored 12039 pm25: 4 new, 210 unchanged quarters
+Stored 12039 so2: 4 new, 210 unchanged quarters
+Stored 6945 co: 0 new, 0 unchanged quarters
+Stored 6945 no: 4 new, 245 unchanged quarters
+Stored 6945 no2: 4 new, 245 unchanged quarters
+Stored 6945 nox: 4 new, 245 unchanged quarters
+Stored 6945 o3: 4 new, 239 unchanged quarters
+Stored 6945 pm10: 4 new, 241 unchanged quarters
+Stored 6945 pm25: 4 new, 247 unchanged quarters
+Stored 6945 so2: 4 new, 241 unchanged quarters
+Stored 11611 co: 3 new, 244 unchanged quarters
+Stored 11611 no: 4 new, 244 unchanged quarters
+Stored 11611 no2: 3 new, 244 unchanged quarters
+Stored 11611 nox: 4 new, 248 unchanged quarters
+Stored 11611 o3: 3 new, 243 unchanged quarters
+Stored 11611 pm10: 4 new, 246 unchanged quarters
+Stored 11611 pm25: 4 new, 246 unchanged quarters
+Stored 11611 so2: 3 new, 233 unchanged quarters
+Stored 3409513 co: 4 new, 249 unchanged quarters
+Stored 3409513 no: 1 new, 128 unchanged quarters
+Stored 3409513 no2: 4 new, 249 unchanged quarters
+Stored 3409513 nox: 4 new, 249 unchanged quarters
+Stored 3409513 o3: 4 new, 249 unchanged quarters
+Stored 3409513 pm10: 4 new, 249 unchanged quarters
+Stored 3409513 pm25: 4 new, 249 unchanged quarters
+Stored 3409513 so2: 4 new, 237 unchanged quarters
+Reconciled 1/22 Kurla, Mumbai - MPCB: {'calculated': 73}
+Reconciled 2/22 Bandra Kurla Complex, Mumbai - MPCB: {'calculated': 65, 'insufficient_data': 8}
+Reconciled 3/22 Colaba, Mumbai - MPCB: {'calculated': 73}
+Reconciled 4/22 Powai, Mumbai - MPCB: {'calculated': 73}
+Reconciled 5/22 Siddharth Nagar-Worli, Mumbai - IITM: {'calculated': 20, 'insufficient_data': 53}
+Reconciled 6/22 Borivali East, Mumbai - MPCB: {'insufficient_data': 39, 'calculated': 34}
+Reconciled 7/22 Sion, Mumbai - MPCB: {'calculated': 21, 'insufficient_data': 52}
+Reconciled 8/22 Borivali East, Mumbai - IITM: {'calculated': 73}
+Reconciled 9/22 Malad West, Mumbai - IITM: {'calculated': 73}
+Reconciled 10/22 Chakala-Andheri East, Mumbai - IITM: {'calculated': 73}
+Reconciled 11/22 Khindipada-Bhandup West, Mumbai - IITM: {'calculated': 62, 'insufficient_data': 11}
+Reconciled 12/22 Mulund West, Mumbai - MPCB: {'insufficient_data': 73}
+Reconciled 13/22 Worli, Mumbai - MPCB: {'calculated': 53, 'insufficient_data': 20}
+Reconciled 14/22 Deonar, Mumbai - IITM: {'calculated': 52, 'insufficient_data': 21}
+Reconciled 15/22 Mindspace-Malad West, Mumbai - MPCB: {'insufficient_data': 73}
+Reconciled 16/22 Chembur, Mumbai - MPCB: {'calculated': 59, 'insufficient_data': 14}
+Reconciled 17/22 Kherwadi_Bandra East, Mumbai - MPCB: {'calculated': 55, 'insufficient_data': 18}
+Reconciled 18/22 Byculla, Mumbai - BMC: {'calculated': 73}
+Reconciled 19/22 Shivaji Nagar, Mumbai - BMC: {'calculated': 58, 'insufficient_data': 15}
+Reconciled 20/22 Kandivali West, Mumbai - BMC: {'calculated': 41, 'insufficient_data': 32}
+Reconciled 21/22 Sewri, Mumbai - BMC: {'calculated': 73}
+Reconciled 22/22 Ghatkopar, Mumbai - BMC: {'calculated': 69, 'insufficient_data': 4}
+Checking exact weather run 2026-12-12 12:00:00
+Weather unavailable 2026-12-12 12:00:00: Incomplete current-to-24h forecast fields
+Checking exact weather run 2026-12-13 06:00:00
+Weather unavailable 2026-12-13 06:00:00: weather_model_run_unavailable
+{"worker_pid": 2004, "watch_mode": false, "completed_at_utc": "2026-12-13T10:59:16.683459Z", "primary_source": "openaq", "phase": "completed", "native_hourly_collection": {"requested_stations": 22, "requested_feeds": 170, "new_hours": 319, "unchanged_hours": 9575, "successful_feeds": 170, "catchup_pending": 0, "failures": []}, "provider_latest_collection": {"stations": [{"station_id": 1, "station": "Kurla, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 2, "station": "Bandra Kurla Complex, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 3, "station": "Colaba, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 6, "station": "Powai, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 7, "station": "Siddharth Nagar-Worli, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 8, "status": "metadata_not_verified"}, {"station_id": 9, "station": "Sion, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 11, "station": "Borivali East, Mumbai - IITM", "status": "stored", "readings": 11, "rejected": 0}, {"station_id": 12, "station": "Malad West, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 13, "station": "Chakala-Andheri East, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 14, "station": "Khindipada-Bhandup West, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 15, "station": "Mulund West, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 17, "station": "Worli, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 18, "station": "Deonar, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 26, "station": "Mindspace-Malad West, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 27, "station": "Chembur, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 30, "station": "Kherwadi_Bandra East, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 31, "station": "Byculla, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 32, "station": "Shivaji Nagar, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 33, "station": "Kandivali West, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 34, "station": "Sewri, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 35, "station": "Ghatkopar, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}], "mapped_stations": 22, "unresolved_live_mappings": [{"station_id": 37, "name": "Bandra, Mumbai - MPCB"}, {"station_id": 36, "name": "Bandra Kurla Complex, Mumbai - IITM"}, {"station_id": 38, "name": "Mazgaon, Mumbai - IITM"}, {"station_id": 39, "name": "Navy Nagar-Colaba, Mumbai - IITM"}], "policy": "Latest snapshots are display evidence, not complete hourly truth. Location freshness does not imply every pollutant is current. Unresolved stations are not silently linked by neighbourhood or guessed coordinates."}, "weather_collection": [{"initialization": "2026-12-12 12:00:00", "status": "unavailable", "error": "Incomplete current-to-24h forecast fields"}, {"initialization": "2026-12-12 18:00:00", "run_id": 17, "status": "already_received"}, {"initialization": "2026-12-13 00:00:00", "run_id": 18, "status": "already_received"}, {"initialization": "2026-12-13 06:00:00", "status": "unavailable", "error": "weather_model_run_unavailable"}], "cpcb": {"status": "request_failed", "error_type": "TimeoutError"}, "verified_quarter_collection": {"inserted_quarters": 241, "unchanged_quarters": 14524, "failed_feeds": 0, "live_policy_id": 1872, "hourly_rows": 4599}, "live_reconciliation": {"stations": 22, "totals": {"expected_hours": 16320, "recorded_hours": 13461, "missing_hours": 2859, "null_value_hours": 0, "native_strict_hours": 10162, "unresolved_mass_hours": 1829}}, "next_poll_minutes": null}
+{"feeds": [{"source": "VIIRS_NOAA20_NRT", "status": "stored", "observations": 2, "document_id": 1996, "confirmed_incidents": 0}, {"source": "VIIRS_NOAA21_NRT", "status": "stored", "observations": 2, "document_id": 1997, "confirmed_incidents": 0}], "policy": "Thermal observations, not confirmed fires or waste burning. Known industrial sources are context, never blanket-deleted. No detection does not establish no fire."}
+Provider snapshots Kurla, Mumbai - MPCB: 12
+Provider snapshots Bandra Kurla Complex, Mumbai - MPCB: 12
+Provider snapshots Colaba, Mumbai - MPCB: 12
+Provider snapshots Powai, Mumbai - MPCB: 12
+Provider snapshots Siddharth Nagar-Worli, Mumbai - IITM: 12
+Provider snapshots Sion, Mumbai - MPCB: 12
+Provider snapshots Borivali East, Mumbai - IITM: 11
+Provider snapshots Malad West, Mumbai - IITM: 12
+Provider snapshots Chakala-Andheri East, Mumbai - IITM: 12
+Provider snapshots Khindipada-Bhandup West, Mumbai - IITM: 12
+Provider snapshots Mulund West, Mumbai - MPCB: 12
+Provider snapshots Worli, Mumbai - MPCB: 12
+Provider snapshots Deonar, Mumbai - IITM: 12
+Provider snapshots Mindspace-Malad West, Mumbai - MPCB: 12
+Provider snapshots Chembur, Mumbai - MPCB: 12
+Provider snapshots Kherwadi_Bandra East, Mumbai - MPCB: 12
+Provider snapshots Byculla, Mumbai - BMC: 12
+Provider snapshots Shivaji Nagar, Mumbai - BMC: 12
+Provider snapshots Kandivali West, Mumbai - BMC: 12
+Provider snapshots Sewri, Mumbai - BMC: 12
+Provider snapshots Ghatkopar, Mumbai - BMC: 12
+Hourly 1/170 6945 co: 0 new, 0 unchanged
+Hourly 2/170 6945 no: 4 new, 63 unchanged
+Hourly 3/170 6945 no2: 4 new, 63 unchanged
+Hourly 4/170 6945 nox: 4 new, 63 unchanged
+Hourly 5/170 6945 o3: 4 new, 63 unchanged
+Hourly 6/170 6945 pm10: 4 new, 63 unchanged
+Hourly 7/170 6945 pm25: 4 new, 63 unchanged
+Hourly 8/170 6945 so2: 4 new, 63 unchanged
+Hourly 9/170 3409482 co: 4 new, 60 unchanged
+Hourly 10/170 3409482 no: 4 new, 59 unchanged
+Hourly 11/170 3409482 no2: 4 new, 59 unchanged
+Hourly 12/170 3409482 nox: 4 new, 59 unchanged
+Hourly 13/170 3409482 o3: 4 new, 60 unchanged
+Hourly 14/170 3409482 pm10: 4 new, 60 unchanged
+Hourly 15/170 3409482 pm25: 4 new, 60 unchanged
+Hourly 16/170 3409482 so2: 4 new, 59 unchanged
+Hourly 17/170 6927 co: 0 new, 0 unchanged
+Hourly 18/170 6927 no: 4 new, 63 unchanged
+Hourly 19/170 6927 no2: 4 new, 63 unchanged
+Hourly 20/170 6927 nox: 4 new, 63 unchanged
+Hourly 21/170 6927 o3: 0 new, 0 unchanged
+Hourly 22/170 6927 pm10: 4 new, 63 unchanged
+Hourly 23/170 6927 pm25: 4 new, 63 unchanged
+Hourly 24/170 6927 so2: 4 new, 63 unchanged
+Hourly 25/170 6956 no: 3 new, 64 unchanged
+Hourly 26/170 6956 no2: 3 new, 64 unchanged
+Hourly 27/170 6956 nox: 3 new, 64 unchanged
+Hourly 28/170 6956 o3: 0 new, 14 unchanged
+Hourly 29/170 6956 pm10: 4 new, 63 unchanged
+Hourly 30/170 6956 pm25: 4 new, 63 unchanged
+Hourly 31/170 6956 so2: 4 new, 63 unchanged
+Hourly 32/170 6959 co: 4 new, 59 unchanged
+Hourly 33/170 6959 no: 4 new, 45 unchanged
+Hourly 34/170 6959 no2: 4 new, 45 unchanged
+Hourly 35/170 6959 nox: 4 new, 58 unchanged
+Hourly 36/170 6959 o3: 4 new, 44 unchanged
+Hourly 37/170 6959 pm10: 2 new, 44 unchanged
+Hourly 38/170 6959 pm25: 2 new, 44 unchanged
+Hourly 39/170 6965 co: 4 new, 50 unchanged
+Hourly 40/170 6965 no: 4 new, 50 unchanged
+Hourly 41/170 6965 no2: 4 new, 50 unchanged
+Hourly 42/170 6965 nox: 4 new, 50 unchanged
+Hourly 43/170 6965 pm10: 4 new, 50 unchanged
+Hourly 44/170 6965 pm25: 4 new, 50 unchanged
+Hourly 45/170 6965 so2: 4 new, 50 unchanged
+Hourly 46/170 6967 co: 3 new, 64 unchanged
+Hourly 47/170 6967 no: 3 new, 64 unchanged
+Hourly 48/170 6967 no2: 3 new, 64 unchanged
+Hourly 49/170 6967 nox: 3 new, 64 unchanged
+Hourly 50/170 6967 pm10: 0 new, 16 unchanged
+Hourly 51/170 6967 pm25: 0 new, 16 unchanged
+Hourly 52/170 6967 so2: 3 new, 64 unchanged
+Hourly 53/170 11606 co: 4 new, 63 unchanged
+Hourly 54/170 11606 no: 4 new, 63 unchanged
+Hourly 55/170 11606 no2: 4 new, 63 unchanged
+Hourly 56/170 11606 nox: 4 new, 63 unchanged
+Hourly 57/170 11606 o3: 4 new, 63 unchanged
+Hourly 58/170 11606 pm10: 4 new, 63 unchanged
+Hourly 59/170 11606 pm25: 4 new, 63 unchanged
+Hourly 60/170 11611 co: 4 new, 63 unchanged
+Hourly 61/170 11611 no: 4 new, 63 unchanged
+Hourly 62/170 11611 no2: 4 new, 63 unchanged
+Hourly 63/170 11611 nox: 4 new, 63 unchanged
+Hourly 64/170 11611 o3: 4 new, 63 unchanged
+Hourly 65/170 11611 pm10: 4 new, 63 unchanged
+Hourly 66/170 11611 pm25: 4 new, 63 unchanged
+Hourly 67/170 11611 so2: 4 new, 62 unchanged
+Hourly 68/170 12024 co: 4 new, 63 unchanged
+Hourly 69/170 12024 no: 4 new, 61 unchanged
+Hourly 70/170 12024 no2: 4 new, 61 unchanged
+Hourly 71/170 12024 nox: 4 new, 61 unchanged
+Hourly 72/170 12024 o3: 4 new, 63 unchanged
+Hourly 73/170 12024 pm10: 4 new, 62 unchanged
+Hourly 74/170 12024 pm25: 4 new, 62 unchanged
+Hourly 75/170 12024 so2: 4 new, 63 unchanged
+Hourly 76/170 12039 co: 4 new, 53 unchanged
+Hourly 77/170 12039 no: 4 new, 53 unchanged
+Hourly 78/170 12039 no2: 4 new, 53 unchanged
+Hourly 79/170 12039 nox: 4 new, 53 unchanged
+Hourly 80/170 12039 o3: 4 new, 53 unchanged
+Hourly 81/170 12039 pm10: 4 new, 53 unchanged
+Hourly 82/170 12039 pm25: 4 new, 53 unchanged
+Hourly 83/170 12039 so2: 4 new, 53 unchanged
+Hourly 84/170 12040 co: 0 new, 4 unchanged
+Hourly 85/170 12040 no: 4 new, 57 unchanged
+Hourly 86/170 12040 no2: 4 new, 57 unchanged
+Hourly 87/170 12040 nox: 4 new, 57 unchanged
+Hourly 88/170 12040 pm10: 3 new, 30 unchanged
+Hourly 89/170 12040 pm25: 4 new, 52 unchanged
+Hourly 90/170 12040 so2: 3 new, 13 unchanged
+Hourly 91/170 3409323 co: 3 new, 64 unchanged
+Hourly 92/170 3409323 no: 3 new, 64 unchanged
+Hourly 93/170 3409323 no2: 3 new, 64 unchanged
+Hourly 94/170 3409323 nox: 4 new, 63 unchanged
+Hourly 95/170 3409323 o3: 3 new, 64 unchanged
+Hourly 96/170 3409323 pm10: 3 new, 64 unchanged
+Hourly 97/170 3409323 pm25: 3 new, 64 unchanged
+Hourly 98/170 3409323 so2: 3 new, 64 unchanged
+Hourly 99/170 3409329 co: 4 new, 63 unchanged
+Hourly 100/170 3409329 no: 4 new, 63 unchanged
+Hourly 101/170 3409329 no2: 4 new, 63 unchanged
+Hourly 102/170 3409329 nox: 4 new, 63 unchanged
+Hourly 103/170 3409329 o3: 0 new, 59 unchanged
+Hourly 104/170 3409329 pm10: 4 new, 63 unchanged
+Hourly 105/170 3409329 pm25: 4 new, 63 unchanged
+Hourly 106/170 3409329 so2: 4 new, 63 unchanged
+Hourly 107/170 3409479 co: 3 new, 55 unchanged
+Hourly 108/170 3409479 no: 3 new, 55 unchanged
+Hourly 109/170 3409479 no2: 3 new, 55 unchanged
+Hourly 110/170 3409479 nox: 3 new, 51 unchanged
+Hourly 111/170 3409479 o3: 3 new, 55 unchanged
+Hourly 112/170 3409479 pm10: 3 new, 54 unchanged
+Hourly 113/170 3409479 pm25: 3 new, 55 unchanged
+Hourly 114/170 3409479 so2: 3 new, 55 unchanged
+Hourly 115/170 3409483 co: 4 new, 59 unchanged
+Hourly 116/170 3409483 no: 4 new, 59 unchanged
+Hourly 117/170 3409483 no2: 4 new, 59 unchanged
+Hourly 118/170 3409483 nox: 4 new, 59 unchanged
+Hourly 119/170 3409483 o3: 4 new, 59 unchanged
+Hourly 120/170 3409483 pm10: 4 new, 59 unchanged
+Hourly 121/170 3409483 pm25: 4 new, 59 unchanged
+Hourly 122/170 3409483 so2: 4 new, 59 unchanged
+Hourly 123/170 3409486 co: 4 new, 63 unchanged
+Hourly 124/170 3409486 no: 4 new, 61 unchanged
+Hourly 125/170 3409486 no2: 4 new, 61 unchanged
+Hourly 126/170 3409486 nox: 4 new, 61 unchanged
+Hourly 127/170 3409486 o3: 4 new, 63 unchanged
+Hourly 128/170 3409486 pm10: 4 new, 63 unchanged
+Hourly 129/170 3409486 pm25: 3 new, 64 unchanged
+Hourly 130/170 3409486 so2: 4 new, 63 unchanged
+Hourly 131/170 3409510 co: 4 new, 63 unchanged
+Hourly 132/170 3409510 no: 4 new, 63 unchanged
+Hourly 133/170 3409510 no2: 4 new, 63 unchanged
+Hourly 134/170 3409510 nox: 4 new, 63 unchanged
+Hourly 135/170 3409510 o3: 4 new, 63 unchanged
+Hourly 136/170 3409510 pm10: 4 new, 63 unchanged
+Hourly 137/170 3409510 pm25: 4 new, 63 unchanged
+Hourly 138/170 3409510 so2: 4 new, 63 unchanged
+Hourly 139/170 3409511 co: 3 new, 46 unchanged
+Hourly 140/170 3409511 no: 3 new, 46 unchanged
+Hourly 141/170 3409511 no2: 3 new, 46 unchanged
+Hourly 142/170 3409511 nox: 3 new, 46 unchanged
+Hourly 143/170 3409511 o3: 3 new, 46 unchanged
+Hourly 144/170 3409511 pm10: 3 new, 43 unchanged
+Hourly 145/170 3409511 pm25: 3 new, 46 unchanged
+Hourly 146/170 3409511 so2: 3 new, 46 unchanged
+Hourly 147/170 3409512 co: 3 new, 62 unchanged
+Hourly 148/170 3409512 no: 3 new, 62 unchanged
+Hourly 149/170 3409512 no2: 3 new, 62 unchanged
+Hourly 150/170 3409512 nox: 4 new, 63 unchanged
+Hourly 151/170 3409512 o3: 3 new, 62 unchanged
+Hourly 152/170 3409512 pm10: 4 new, 60 unchanged
+Hourly 153/170 3409512 pm25: 4 new, 62 unchanged
+Hourly 154/170 3409512 so2: 3 new, 62 unchanged
+Hourly 155/170 3409513 co: 3 new, 64 unchanged
+Hourly 156/170 3409513 no: 2 new, 42 unchanged
+Hourly 157/170 3409513 no2: 3 new, 64 unchanged
+Hourly 158/170 3409513 nox: 4 new, 63 unchanged
+Hourly 159/170 3409513 o3: 3 new, 64 unchanged
+Hourly 160/170 3409513 pm10: 3 new, 64 unchanged
+Hourly 161/170 3409513 pm25: 3 new, 64 unchanged
+Hourly 162/170 3409513 so2: 3 new, 64 unchanged
+Hourly 163/170 3409514 co: 4 new, 63 unchanged
+Hourly 164/170 3409514 no: 0 new, 54 unchanged
+Hourly 165/170 3409514 no2: 4 new, 63 unchanged
+Hourly 166/170 3409514 nox: 4 new, 63 unchanged
+Hourly 167/170 3409514 o3: 4 new, 63 unchanged
+Hourly 168/170 3409514 pm10: 4 new, 63 unchanged
+Hourly 169/170 3409514 pm25: 3 new, 63 unchanged
+Hourly 170/170 3409514 so2: 4 new, 63 unchanged
+Stored 3409482 co: 8 new, 229 unchanged quarters
+Stored 3409482 no: 8 new, 222 unchanged quarters
+Stored 3409482 no2: 8 new, 222 unchanged quarters
+Stored 3409482 nox: 8 new, 224 unchanged quarters
+Stored 3409482 o3: 8 new, 229 unchanged quarters
+Stored 3409482 pm10: 8 new, 229 unchanged quarters
+Stored 3409482 pm25: 8 new, 229 unchanged quarters
+Stored 3409482 so2: 8 new, 226 unchanged quarters
+Stored 11606 co: 8 new, 244 unchanged quarters
+Stored 11606 no: 8 new, 247 unchanged quarters
+Stored 11606 no2: 8 new, 247 unchanged quarters
+Stored 11606 nox: 8 new, 247 unchanged quarters
+Stored 11606 o3: 8 new, 247 unchanged quarters
+Stored 11606 pm10: 8 new, 247 unchanged quarters
+Stored 11606 pm25: 8 new, 247 unchanged quarters
+Stored 3409510 co: 8 new, 244 unchanged quarters
+Stored 3409510 no: 8 new, 244 unchanged quarters
+Stored 3409510 no2: 8 new, 244 unchanged quarters
+Stored 3409510 nox: 8 new, 244 unchanged quarters
+Stored 3409510 o3: 8 new, 223 unchanged quarters
+Stored 3409510 pm10: 8 new, 244 unchanged quarters
+Stored 3409510 pm25: 8 new, 244 unchanged quarters
+Stored 3409510 so2: 8 new, 236 unchanged quarters
+Stored 12024 co: 8 new, 239 unchanged quarters
+Stored 12024 no: 8 new, 239 unchanged quarters
+Stored 12024 no2: 8 new, 239 unchanged quarters
+Stored 12024 nox: 8 new, 240 unchanged quarters
+Stored 12024 o3: 8 new, 246 unchanged quarters
+Stored 12024 pm10: 8 new, 237 unchanged quarters
+Stored 12024 pm25: 8 new, 237 unchanged quarters
+Stored 12024 so2: 8 new, 233 unchanged quarters
+Stored 12039 co: 8 new, 210 unchanged quarters
+Stored 12039 no: 8 new, 210 unchanged quarters
+Stored 12039 no2: 8 new, 210 unchanged quarters
+Stored 12039 nox: 8 new, 210 unchanged quarters
+Stored 12039 o3: 8 new, 209 unchanged quarters
+Stored 12039 pm10: 8 new, 210 unchanged quarters
+Stored 12039 pm25: 8 new, 210 unchanged quarters
+Stored 12039 so2: 8 new, 210 unchanged quarters
+Stored 6945 co: 0 new, 0 unchanged quarters
+Stored 6945 no: 8 new, 245 unchanged quarters
+Stored 6945 no2: 8 new, 245 unchanged quarters
+Stored 6945 nox: 8 new, 245 unchanged quarters
+Stored 6945 o3: 8 new, 239 unchanged quarters
+Stored 6945 pm10: 8 new, 241 unchanged quarters
+Stored 6945 pm25: 8 new, 247 unchanged quarters
+Stored 6945 so2: 8 new, 241 unchanged quarters
+Stored 11611 co: 8 new, 243 unchanged quarters
+Stored 11611 no: 8 new, 244 unchanged quarters
+Stored 11611 no2: 16 new, 243 unchanged quarters
+Stored 11611 nox: 16 new, 248 unchanged quarters
+Stored 11611 o3: 16 new, 242 unchanged quarters
+Stored 11611 pm10: 16 new, 246 unchanged quarters
+Stored 11611 pm25: 16 new, 246 unchanged quarters
+Stored 11611 so2: 16 new, 232 unchanged quarters
+Stored 3409513 co: 16 new, 249 unchanged quarters
+Stored 3409513 no: 5 new, 129 unchanged quarters
+Stored 3409513 no2: 16 new, 249 unchanged quarters
+Stored 3409513 nox: 16 new, 249 unchanged quarters
+Stored 3409513 o3: 16 new, 249 unchanged quarters
+Stored 3409513 pm10: 16 new, 249 unchanged quarters
+Stored 3409513 pm25: 16 new, 249 unchanged quarters
+Stored 3409513 so2: 16 new, 239 unchanged quarters
+Reconciled 1/22 Kurla, Mumbai - MPCB: {'calculated': 73}
+Reconciled 2/22 Bandra Kurla Complex, Mumbai - MPCB: {'calculated': 65, 'insufficient_data': 8}
+Reconciled 3/22 Colaba, Mumbai - MPCB: {'calculated': 73}
+Reconciled 4/22 Powai, Mumbai - MPCB: {'calculated': 73}
+Reconciled 5/22 Siddharth Nagar-Worli, Mumbai - IITM: {'calculated': 18, 'insufficient_data': 55}
+Reconciled 6/22 Borivali East, Mumbai - MPCB: {'insufficient_data': 36, 'calculated': 37}
+Reconciled 7/22 Sion, Mumbai - MPCB: {'calculated': 18, 'insufficient_data': 55}
+Reconciled 8/22 Borivali East, Mumbai - IITM: {'calculated': 73}
+Reconciled 9/22 Malad West, Mumbai - IITM: {'calculated': 73}
+Reconciled 10/22 Chakala-Andheri East, Mumbai - IITM: {'calculated': 73}
+Reconciled 11/22 Khindipada-Bhandup West, Mumbai - IITM: {'calculated': 59, 'insufficient_data': 14}
+Reconciled 12/22 Mulund West, Mumbai - MPCB: {'insufficient_data': 73}
+Reconciled 13/22 Worli, Mumbai - MPCB: {'calculated': 53, 'insufficient_data': 20}
+Reconciled 14/22 Deonar, Mumbai - IITM: {'calculated': 52, 'insufficient_data': 21}
+Reconciled 15/22 Mindspace-Malad West, Mumbai - MPCB: {'insufficient_data': 73}
+Reconciled 16/22 Chembur, Mumbai - MPCB: {'calculated': 59, 'insufficient_data': 14}
+Reconciled 17/22 Kherwadi_Bandra East, Mumbai - MPCB: {'calculated': 55, 'insufficient_data': 18}
+Reconciled 18/22 Byculla, Mumbai - BMC: {'calculated': 73}
+Reconciled 19/22 Shivaji Nagar, Mumbai - BMC: {'calculated': 55, 'insufficient_data': 18}
+Reconciled 20/22 Kandivali West, Mumbai - BMC: {'calculated': 41, 'insufficient_data': 32}
+Reconciled 21/22 Sewri, Mumbai - BMC: {'calculated': 73}
+Reconciled 22/22 Ghatkopar, Mumbai - BMC: {'calculated': 69, 'insufficient_data': 4}
+Checking exact weather run 2026-12-13 06:00:00
+Stored 96h weather run 19
+Checking exact weather run 2026-12-13 12:00:00
+Weather unavailable 2026-12-13 12:00:00: weather_model_run_unavailable
+{"worker_pid": 27156, "watch_mode": false, "completed_at_utc": "2026-12-13T14:16:38.868847Z", "primary_source": "openaq", "phase": "completed", "native_hourly_collection": {"requested_stations": 22, "requested_feeds": 170, "new_hours": 592, "unchanged_hours": 9630, "successful_feeds": 170, "catchup_pending": 0, "failures": []}, "provider_latest_collection": {"stations": [{"station_id": 1, "station": "Kurla, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 2, "station": "Bandra Kurla Complex, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 3, "station": "Colaba, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 6, "station": "Powai, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 7, "station": "Siddharth Nagar-Worli, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 8, "status": "metadata_not_verified"}, {"station_id": 9, "station": "Sion, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 11, "station": "Borivali East, Mumbai - IITM", "status": "stored", "readings": 11, "rejected": 0}, {"station_id": 12, "station": "Malad West, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 13, "station": "Chakala-Andheri East, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 14, "station": "Khindipada-Bhandup West, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 15, "station": "Mulund West, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 17, "station": "Worli, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 18, "station": "Deonar, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 26, "station": "Mindspace-Malad West, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 27, "station": "Chembur, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 30, "station": "Kherwadi_Bandra East, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 31, "station": "Byculla, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 32, "station": "Shivaji Nagar, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 33, "station": "Kandivali West, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 34, "station": "Sewri, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 35, "station": "Ghatkopar, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}], "mapped_stations": 22, "unresolved_live_mappings": [{"station_id": 37, "name": "Bandra, Mumbai - MPCB"}, {"station_id": 36, "name": "Bandra Kurla Complex, Mumbai - IITM"}, {"station_id": 38, "name": "Mazgaon, Mumbai - IITM"}, {"station_id": 39, "name": "Navy Nagar-Colaba, Mumbai - IITM"}], "policy": "Latest snapshots are display evidence, not complete hourly truth. Location freshness does not imply every pollutant is current. Unresolved stations are not silently linked by neighbourhood or guessed coordinates."}, "weather_collection": [{"initialization": "2026-12-12 18:00:00", "run_id": 17, "status": "already_received"}, {"initialization": "2026-12-13 00:00:00", "run_id": 18, "status": "already_received"}, {"initialization": "2026-12-13 06:00:00", "run_id": 19, "status": "stored", "station_hours": 2112}, {"initialization": "2026-12-13 12:00:00", "status": "unavailable", "error": "weather_model_run_unavailable"}], "cpcb": {"status": "request_failed", "error_type": "TimeoutError"}, "verified_quarter_collection": {"inserted_quarters": 597, "unchanged_quarters": 14557, "failed_feeds": 0, "live_policy_id": 1917, "hourly_rows": 4725}, "live_reconciliation": {"stations": 22, "totals": {"expected_hours": 16320, "recorded_hours": 13475, "missing_hours": 2845, "null_value_hours": 0, "native_strict_hours": 10200, "unresolved_mass_hours": 1832}}, "next_poll_minutes": null}
+Provider snapshots Kurla, Mumbai - MPCB: 12
+Provider snapshots Bandra Kurla Complex, Mumbai - MPCB: 12
+Provider snapshots Colaba, Mumbai - MPCB: 12
+Provider snapshots Powai, Mumbai - MPCB: 12
+Provider snapshots Siddharth Nagar-Worli, Mumbai - IITM: 12
+Provider snapshots Sion, Mumbai - MPCB: 12
+Provider snapshots Borivali East, Mumbai - IITM: 11
+Provider snapshots Malad West, Mumbai - IITM: 12
+Provider snapshots Chakala-Andheri East, Mumbai - IITM: 12
+Provider snapshots Khindipada-Bhandup West, Mumbai - IITM: 12
+Provider snapshots Mulund West, Mumbai - MPCB: 12
+Provider snapshots Worli, Mumbai - MPCB: 12
+Provider snapshots Deonar, Mumbai - IITM: 12
+Provider snapshots Mindspace-Malad West, Mumbai - MPCB: 12
+Provider snapshots Chembur, Mumbai - MPCB: 12
+Provider snapshots Kherwadi_Bandra East, Mumbai - MPCB: 12
+Provider snapshots Byculla, Mumbai - BMC: 12
+Provider snapshots Shivaji Nagar, Mumbai - BMC: 12
+Provider snapshots Kandivali West, Mumbai - BMC: 12
+Provider snapshots Sewri, Mumbai - BMC: 12
+Provider snapshots Ghatkopar, Mumbai - BMC: 12
+Hourly 1/170 6945 co: 0 new, 0 unchanged
+Hourly 2/170 6945 no: 3 new, 63 unchanged
+Hourly 3/170 6945 no2: 3 new, 63 unchanged
+Hourly 4/170 6945 nox: 3 new, 63 unchanged
+Hourly 5/170 6945 o3: 3 new, 63 unchanged
+Hourly 6/170 6945 pm10: 3 new, 63 unchanged
+Hourly 7/170 6945 pm25: 3 new, 63 unchanged
+Hourly 8/170 6945 so2: 3 new, 63 unchanged
+Hourly 9/170 3409482 co: 3 new, 60 unchanged
+Hourly 10/170 3409482 no: 3 new, 60 unchanged
+Hourly 11/170 3409482 no2: 3 new, 60 unchanged
+Hourly 12/170 3409482 nox: 3 new, 60 unchanged
+Hourly 13/170 3409482 o3: 3 new, 60 unchanged
+Hourly 14/170 3409482 pm10: 3 new, 60 unchanged
+Hourly 15/170 3409482 pm25: 3 new, 60 unchanged
+Hourly 16/170 3409482 so2: 3 new, 60 unchanged
+Hourly 17/170 6927 co: 0 new, 0 unchanged
+Hourly 18/170 6927 no: 3 new, 63 unchanged
+Hourly 19/170 6927 no2: 3 new, 63 unchanged
+Hourly 20/170 6927 nox: 3 new, 63 unchanged
+Hourly 21/170 6927 o3: 0 new, 0 unchanged
+Hourly 22/170 6927 pm10: 3 new, 63 unchanged
+Hourly 23/170 6927 pm25: 3 new, 63 unchanged
+Hourly 24/170 6927 so2: 3 new, 63 unchanged
+Hourly 25/170 6956 no: 2 new, 64 unchanged
+Hourly 26/170 6956 no2: 2 new, 64 unchanged
+Hourly 27/170 6956 nox: 3 new, 63 unchanged
+Hourly 28/170 6956 o3: 0 new, 14 unchanged
+Hourly 29/170 6956 pm10: 2 new, 64 unchanged
+Hourly 30/170 6956 pm25: 2 new, 64 unchanged
+Hourly 31/170 6956 so2: 2 new, 64 unchanged
+Hourly 32/170 6959 co: 3 new, 59 unchanged
+Hourly 33/170 6959 no: 3 new, 45 unchanged
+Hourly 34/170 6959 no2: 3 new, 45 unchanged
+Hourly 35/170 6959 nox: 3 new, 58 unchanged
+Hourly 36/170 6959 o3: 3 new, 44 unchanged
+Hourly 37/170 6959 pm10: 3 new, 42 unchanged
+Hourly 38/170 6959 pm25: 3 new, 42 unchanged
+Hourly 39/170 6965 co: 3 new, 53 unchanged
+Hourly 40/170 6965 no: 3 new, 53 unchanged
+Hourly 41/170 6965 no2: 3 new, 53 unchanged
+Hourly 42/170 6965 nox: 3 new, 53 unchanged
+Hourly 43/170 6965 pm10: 3 new, 53 unchanged
+Hourly 44/170 6965 pm25: 3 new, 53 unchanged
+Hourly 45/170 6965 so2: 3 new, 53 unchanged
+Hourly 46/170 6967 co: 2 new, 64 unchanged
+Hourly 47/170 6967 no: 2 new, 64 unchanged
+Hourly 48/170 6967 no2: 2 new, 64 unchanged
+Hourly 49/170 6967 nox: 2 new, 64 unchanged
+Hourly 50/170 6967 pm10: 0 new, 13 unchanged
+Hourly 51/170 6967 pm25: 0 new, 13 unchanged
+Hourly 52/170 6967 so2: 3 new, 63 unchanged
+Hourly 53/170 11606 co: 3 new, 63 unchanged
+Hourly 54/170 11606 no: 3 new, 63 unchanged
+Hourly 55/170 11606 no2: 3 new, 63 unchanged
+Hourly 56/170 11606 nox: 3 new, 63 unchanged
+Hourly 57/170 11606 o3: 3 new, 63 unchanged
+Hourly 58/170 11606 pm10: 3 new, 63 unchanged
+Hourly 59/170 11606 pm25: 3 new, 63 unchanged
+Hourly 60/170 11611 co: 3 new, 63 unchanged
+Hourly 61/170 11611 no: 3 new, 63 unchanged
+Hourly 62/170 11611 no2: 3 new, 63 unchanged
+Hourly 63/170 11611 nox: 3 new, 63 unchanged
+Hourly 64/170 11611 o3: 3 new, 63 unchanged
+Hourly 65/170 11611 pm10: 3 new, 63 unchanged
+Hourly 66/170 11611 pm25: 3 new, 63 unchanged
+Hourly 67/170 11611 so2: 3 new, 62 unchanged
+Hourly 68/170 12024 co: 3 new, 63 unchanged
+Hourly 69/170 12024 no: 3 new, 63 unchanged
+Hourly 70/170 12024 no2: 3 new, 63 unchanged
+Hourly 71/170 12024 nox: 3 new, 63 unchanged
+Hourly 72/170 12024 o3: 3 new, 63 unchanged
+Hourly 73/170 12024 pm10: 3 new, 62 unchanged
+Hourly 74/170 12024 pm25: 3 new, 62 unchanged
+Hourly 75/170 12024 so2: 3 new, 63 unchanged
+Hourly 76/170 12039 co: 3 new, 53 unchanged
+Hourly 77/170 12039 no: 3 new, 53 unchanged
+Hourly 78/170 12039 no2: 3 new, 53 unchanged
+Hourly 79/170 12039 nox: 3 new, 53 unchanged
+Hourly 80/170 12039 o3: 3 new, 53 unchanged
+Hourly 81/170 12039 pm10: 3 new, 53 unchanged
+Hourly 82/170 12039 pm25: 3 new, 53 unchanged
+Hourly 83/170 12039 so2: 3 new, 53 unchanged
+Hourly 84/170 12040 co: 0 new, 4 unchanged
+Hourly 85/170 12040 no: 3 new, 57 unchanged
+Hourly 86/170 12040 no2: 3 new, 57 unchanged
+Hourly 87/170 12040 nox: 3 new, 57 unchanged
+Hourly 88/170 12040 pm10: 0 new, 33 unchanged
+Hourly 89/170 12040 pm25: 3 new, 52 unchanged
+Hourly 90/170 12040 so2: 0 new, 16 unchanged
+Hourly 91/170 3409323 co: 2 new, 64 unchanged
+Hourly 92/170 3409323 no: 2 new, 64 unchanged
+Hourly 93/170 3409323 no2: 3 new, 63 unchanged
+Hourly 94/170 3409323 nox: 2 new, 64 unchanged
+Hourly 95/170 3409323 o3: 2 new, 64 unchanged
+Hourly 96/170 3409323 pm10: 2 new, 64 unchanged
+Hourly 97/170 3409323 pm25: 2 new, 64 unchanged
+Hourly 98/170 3409323 so2: 2 new, 64 unchanged
+Hourly 99/170 3409329 co: 3 new, 63 unchanged
+Hourly 100/170 3409329 no: 3 new, 63 unchanged
+Hourly 101/170 3409329 no2: 3 new, 63 unchanged
+Hourly 102/170 3409329 nox: 3 new, 63 unchanged
+Hourly 103/170 3409329 o3: 0 new, 56 unchanged
+Hourly 104/170 3409329 pm10: 3 new, 63 unchanged
+Hourly 105/170 3409329 pm25: 3 new, 63 unchanged
+Hourly 106/170 3409329 so2: 3 new, 63 unchanged
+Hourly 107/170 3409479 co: 2 new, 55 unchanged
+Hourly 108/170 3409479 no: 2 new, 55 unchanged
+Hourly 109/170 3409479 no2: 2 new, 55 unchanged
+Hourly 110/170 3409479 nox: 2 new, 51 unchanged
+Hourly 111/170 3409479 o3: 2 new, 55 unchanged
+Hourly 112/170 3409479 pm10: 2 new, 54 unchanged
+Hourly 113/170 3409479 pm25: 2 new, 55 unchanged
+Hourly 114/170 3409479 so2: 2 new, 55 unchanged
+Hourly 115/170 3409483 co: 3 new, 59 unchanged
+Hourly 116/170 3409483 no: 3 new, 59 unchanged
+Hourly 117/170 3409483 no2: 3 new, 59 unchanged
+Hourly 118/170 3409483 nox: 3 new, 59 unchanged
+Hourly 119/170 3409483 o3: 3 new, 59 unchanged
+Hourly 120/170 3409483 pm10: 3 new, 59 unchanged
+Hourly 121/170 3409483 pm25: 3 new, 59 unchanged
+Hourly 122/170 3409483 so2: 3 new, 59 unchanged
+Hourly 123/170 3409486 co: 3 new, 63 unchanged
+Hourly 124/170 3409486 no: 3 new, 61 unchanged
+Hourly 125/170 3409486 no2: 3 new, 61 unchanged
+Hourly 126/170 3409486 nox: 3 new, 61 unchanged
+Hourly 127/170 3409486 o3: 3 new, 63 unchanged
+Hourly 128/170 3409486 pm10: 3 new, 63 unchanged
+Hourly 129/170 3409486 pm25: 1 new, 63 unchanged
+Hourly 130/170 3409486 so2: 3 new, 63 unchanged
+Hourly 131/170 3409510 co: 3 new, 63 unchanged
+Hourly 132/170 3409510 no: 3 new, 63 unchanged
+Hourly 133/170 3409510 no2: 3 new, 63 unchanged
+Hourly 134/170 3409510 nox: 3 new, 63 unchanged
+Hourly 135/170 3409510 o3: 3 new, 63 unchanged
+Hourly 136/170 3409510 pm10: 3 new, 63 unchanged
+Hourly 137/170 3409510 pm25: 1 new, 63 unchanged
+Hourly 138/170 3409510 so2: 3 new, 63 unchanged
+Hourly 139/170 3409511 co: 2 new, 46 unchanged
+Hourly 140/170 3409511 no: 2 new, 46 unchanged
+Hourly 141/170 3409511 no2: 2 new, 46 unchanged
+Hourly 142/170 3409511 nox: 2 new, 46 unchanged
+Hourly 143/170 3409511 o3: 2 new, 46 unchanged
+Hourly 144/170 3409511 pm10: 2 new, 43 unchanged
+Hourly 145/170 3409511 pm25: 3 new, 45 unchanged
+Hourly 146/170 3409511 so2: 2 new, 46 unchanged
+Hourly 147/170 3409512 co: 2 new, 62 unchanged
+Hourly 148/170 3409512 no: 2 new, 62 unchanged
+Hourly 149/170 3409512 no2: 2 new, 62 unchanged
+Hourly 150/170 3409512 nox: 3 new, 63 unchanged
+Hourly 151/170 3409512 o3: 2 new, 62 unchanged
+Hourly 152/170 3409512 pm10: 3 new, 60 unchanged
+Hourly 153/170 3409512 pm25: 3 new, 62 unchanged
+Hourly 154/170 3409512 so2: 3 new, 62 unchanged
+Hourly 155/170 3409513 co: 2 new, 64 unchanged
+Hourly 156/170 3409513 no: 2 new, 42 unchanged
+Hourly 157/170 3409513 no2: 2 new, 64 unchanged
+Hourly 158/170 3409513 nox: 2 new, 64 unchanged
+Hourly 159/170 3409513 o3: 2 new, 64 unchanged
+Hourly 160/170 3409513 pm10: 3 new, 63 unchanged
+Hourly 161/170 3409513 pm25: 2 new, 64 unchanged
+Hourly 162/170 3409513 so2: 3 new, 63 unchanged
+Hourly 163/170 3409514 co: 3 new, 63 unchanged
+Hourly 164/170 3409514 no: 0 new, 54 unchanged
+Hourly 165/170 3409514 no2: 3 new, 63 unchanged
+Hourly 166/170 3409514 nox: 3 new, 63 unchanged
+Hourly 167/170 3409514 o3: 3 new, 63 unchanged
+Hourly 168/170 3409514 pm10: 3 new, 63 unchanged
+Hourly 169/170 3409514 pm25: 0 new, 63 unchanged
+Hourly 170/170 3409514 so2: 3 new, 63 unchanged
+Stored 3409482 co: 12 new, 228 unchanged quarters
+Stored 3409482 no: 12 new, 228 unchanged quarters
+Stored 3409482 no2: 12 new, 228 unchanged quarters
+Stored 3409482 nox: 12 new, 228 unchanged quarters
+Stored 3409482 o3: 12 new, 228 unchanged quarters
+Stored 3409482 pm10: 12 new, 228 unchanged quarters
+Stored 3409482 pm25: 12 new, 228 unchanged quarters
+Stored 3409482 so2: 12 new, 228 unchanged quarters
+Stored 11606 co: 12 new, 240 unchanged quarters
+Stored 11606 no: 12 new, 243 unchanged quarters
+Stored 11606 no2: 12 new, 243 unchanged quarters
+Stored 11606 nox: 12 new, 243 unchanged quarters
+Stored 11606 o3: 12 new, 243 unchanged quarters
+Stored 11606 pm10: 12 new, 243 unchanged quarters
+Stored 11606 pm25: 12 new, 243 unchanged quarters
+Stored 3409510 co: 12 new, 241 unchanged quarters
+Stored 3409510 no: 12 new, 241 unchanged quarters
+Stored 3409510 no2: 12 new, 241 unchanged quarters
+Stored 3409510 nox: 12 new, 241 unchanged quarters
+Stored 3409510 o3: 12 new, 220 unchanged quarters
+Stored 3409510 pm10: 12 new, 241 unchanged quarters
+Stored 3409510 pm25: 4 new, 241 unchanged quarters
+Stored 3409510 so2: 12 new, 233 unchanged quarters
+Stored 12024 co: 11 new, 236 unchanged quarters
+Stored 12024 no: 11 new, 242 unchanged quarters
+Stored 12024 no2: 11 new, 242 unchanged quarters
+Stored 12024 nox: 12 new, 243 unchanged quarters
+Stored 12024 o3: 11 new, 243 unchanged quarters
+Stored 12024 pm10: 11 new, 234 unchanged quarters
+Stored 12024 pm25: 11 new, 234 unchanged quarters
+Stored 12024 so2: 11 new, 237 unchanged quarters
+Stored 12039 co: 12 new, 206 unchanged quarters
+Stored 12039 no: 12 new, 206 unchanged quarters
+Stored 12039 no2: 12 new, 206 unchanged quarters
+Stored 12039 nox: 12 new, 206 unchanged quarters
+Stored 12039 o3: 12 new, 205 unchanged quarters
+Stored 12039 pm10: 12 new, 206 unchanged quarters
+Stored 12039 pm25: 12 new, 206 unchanged quarters
+Stored 12039 so2: 12 new, 206 unchanged quarters
+Stored 6945 co: 0 new, 0 unchanged quarters
+Stored 6945 no: 11 new, 241 unchanged quarters
+Stored 6945 no2: 11 new, 241 unchanged quarters
+Stored 6945 nox: 11 new, 241 unchanged quarters
+Stored 6945 o3: 11 new, 235 unchanged quarters
+Stored 6945 pm10: 11 new, 237 unchanged quarters
+Stored 6945 pm25: 12 new, 243 unchanged quarters
+Stored 6945 so2: 11 new, 237 unchanged quarters
+Stored 11611 co: 12 new, 240 unchanged quarters
+Stored 11611 no: 12 new, 241 unchanged quarters
+Stored 11611 no2: 4 new, 248 unchanged quarters
+Stored 11611 nox: 4 new, 252 unchanged quarters
+Stored 11611 o3: 4 new, 247 unchanged quarters
+Stored 11611 pm10: 4 new, 251 unchanged quarters
+Stored 11611 pm25: 4 new, 251 unchanged quarters
+Stored 11611 so2: 4 new, 241 unchanged quarters
+Stored 3409513 co: 4 new, 253 unchanged quarters
+Stored 3409513 no: 4 new, 132 unchanged quarters
+Stored 3409513 no2: 4 new, 253 unchanged quarters
+Stored 3409513 nox: 4 new, 253 unchanged quarters
+Stored 3409513 o3: 4 new, 253 unchanged quarters
+Stored 3409513 pm10: 4 new, 253 unchanged quarters
+Stored 3409513 pm25: 4 new, 253 unchanged quarters
+Stored 3409513 so2: 4 new, 243 unchanged quarters
+Reconciled 1/22 Kurla, Mumbai - MPCB: {'calculated': 73}
+Reconciled 2/22 Bandra Kurla Complex, Mumbai - MPCB: {'calculated': 65, 'insufficient_data': 8}
+Reconciled 3/22 Colaba, Mumbai - MPCB: {'calculated': 73}
+Reconciled 4/22 Powai, Mumbai - MPCB: {'calculated': 73}
+Reconciled 5/22 Siddharth Nagar-Worli, Mumbai - IITM: {'calculated': 19, 'insufficient_data': 54}
+Reconciled 6/22 Borivali East, Mumbai - MPCB: {'insufficient_data': 35, 'calculated': 38}
+Reconciled 7/22 Sion, Mumbai - MPCB: {'calculated': 17, 'insufficient_data': 56}
+Reconciled 8/22 Borivali East, Mumbai - IITM: {'calculated': 73}
+Reconciled 9/22 Malad West, Mumbai - IITM: {'calculated': 73}
+Reconciled 10/22 Chakala-Andheri East, Mumbai - IITM: {'calculated': 73}
+Reconciled 11/22 Khindipada-Bhandup West, Mumbai - IITM: {'calculated': 58, 'insufficient_data': 15}
+Reconciled 12/22 Mulund West, Mumbai - MPCB: {'insufficient_data': 73}
+Reconciled 13/22 Worli, Mumbai - MPCB: {'calculated': 53, 'insufficient_data': 20}
+Reconciled 14/22 Deonar, Mumbai - IITM: {'calculated': 52, 'insufficient_data': 21}
+Reconciled 15/22 Mindspace-Malad West, Mumbai - MPCB: {'insufficient_data': 73}
+Reconciled 16/22 Chembur, Mumbai - MPCB: {'calculated': 60, 'insufficient_data': 13}
+Reconciled 17/22 Kherwadi_Bandra East, Mumbai - MPCB: {'calculated': 55, 'insufficient_data': 18}
+Reconciled 18/22 Byculla, Mumbai - BMC: {'calculated': 73}
+Reconciled 19/22 Shivaji Nagar, Mumbai - BMC: {'calculated': 54, 'insufficient_data': 19}
+Reconciled 20/22 Kandivali West, Mumbai - BMC: {'calculated': 41, 'insufficient_data': 32}
+Reconciled 21/22 Sewri, Mumbai - BMC: {'calculated': 73}
+Reconciled 22/22 Ghatkopar, Mumbai - BMC: {'calculated': 69, 'insufficient_data': 4}
+Checking exact weather run 2026-12-13 12:00:00
+Weather unavailable 2026-12-13 12:00:00: weather_model_run_unavailable
+{"worker_pid": 26776, "watch_mode": false, "completed_at_utc": "2026-12-13T15:27:24.696251Z", "primary_source": "openaq", "phase": "completed", "native_hourly_collection": {"requested_stations": 22, "requested_feeds": 170, "new_hours": 429, "unchanged_hours": 9652, "successful_feeds": 170, "catchup_pending": 0, "failures": []}, "provider_latest_collection": {"stations": [{"station_id": 1, "station": "Kurla, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 2, "station": "Bandra Kurla Complex, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 3, "station": "Colaba, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 6, "station": "Powai, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 7, "station": "Siddharth Nagar-Worli, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 8, "status": "metadata_not_verified"}, {"station_id": 9, "station": "Sion, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 11, "station": "Borivali East, Mumbai - IITM", "status": "stored", "readings": 11, "rejected": 0}, {"station_id": 12, "station": "Malad West, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 13, "station": "Chakala-Andheri East, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 14, "station": "Khindipada-Bhandup West, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 15, "station": "Mulund West, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 17, "station": "Worli, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 18, "station": "Deonar, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 26, "station": "Mindspace-Malad West, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 27, "station": "Chembur, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 30, "station": "Kherwadi_Bandra East, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 31, "station": "Byculla, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 32, "station": "Shivaji Nagar, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 33, "station": "Kandivali West, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 34, "station": "Sewri, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 35, "station": "Ghatkopar, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}], "mapped_stations": 22, "unresolved_live_mappings": [{"station_id": 37, "name": "Bandra, Mumbai - MPCB"}, {"station_id": 36, "name": "Bandra Kurla Complex, Mumbai - IITM"}, {"station_id": 38, "name": "Mazgaon, Mumbai - IITM"}, {"station_id": 39, "name": "Navy Nagar-Colaba, Mumbai - IITM"}], "policy": "Latest snapshots are display evidence, not complete hourly truth. Location freshness does not imply every pollutant is current. Unresolved stations are not silently linked by neighbourhood or guessed coordinates."}, "weather_collection": [{"initialization": "2026-12-12 18:00:00", "run_id": 17, "status": "already_received"}, {"initialization": "2026-12-13 00:00:00", "run_id": 18, "status": "already_received"}, {"initialization": "2026-12-13 06:00:00", "run_id": 19, "status": "already_received"}, {"initialization": "2026-12-13 12:00:00", "status": "unavailable", "error": "weather_model_run_unavailable"}], "cpcb": {"status": "request_failed", "error_type": "TimeoutError"}, "verified_quarter_collection": {"inserted_quarters": 611, "unchanged_quarters": 14518, "failed_feeds": 0, "live_policy_id": 1962, "hourly_rows": 4599}, "live_reconciliation": {"stations": 22, "totals": {"expected_hours": 16320, "recorded_hours": 13634, "missing_hours": 2686, "null_value_hours": 0, "native_strict_hours": 10328, "unresolved_mass_hours": 1855}}, "next_poll_minutes": null}
+{"feeds": [{"source": "VIIRS_NOAA20_NRT", "status": "stored", "observations": 4, "document_id": 2043, "confirmed_incidents": 0}, {"source": "VIIRS_NOAA21_NRT", "status": "stored", "observations": 2, "document_id": 1997, "confirmed_incidents": 0}], "policy": "Thermal observations, not confirmed fires or waste burning. Known industrial sources are context, never blanket-deleted. No detection does not establish no fire."}
+Provider snapshots Kurla, Mumbai - MPCB: 12
+Provider snapshots Bandra Kurla Complex, Mumbai - MPCB: 12
+Provider snapshots Colaba, Mumbai - MPCB: 12
+Provider snapshots Powai, Mumbai - MPCB: 12
+Provider snapshots Siddharth Nagar-Worli, Mumbai - IITM: 12
+Provider snapshots Sion, Mumbai - MPCB: 12
+Provider snapshots Borivali East, Mumbai - IITM: 11
+Provider snapshots Malad West, Mumbai - IITM: 12
+Provider snapshots Chakala-Andheri East, Mumbai - IITM: 12
+Provider snapshots Khindipada-Bhandup West, Mumbai - IITM: 12
+Provider snapshots Mulund West, Mumbai - MPCB: 12
+Provider snapshots Worli, Mumbai - MPCB: 12
+Provider snapshots Deonar, Mumbai - IITM: 12
+Provider snapshots Mindspace-Malad West, Mumbai - MPCB: 12
+Provider snapshots Chembur, Mumbai - MPCB: 12
+Provider snapshots Kherwadi_Bandra East, Mumbai - MPCB: 12
+Provider snapshots Byculla, Mumbai - BMC: 12
+Provider snapshots Shivaji Nagar, Mumbai - BMC: 12
+Provider snapshots Kandivali West, Mumbai - BMC: 12
+Provider snapshots Sewri, Mumbai - BMC: 12
+Provider snapshots Ghatkopar, Mumbai - BMC: 12
+Hourly 1/170 6945 co: 0 new, 0 unchanged
+Hourly 2/170 6945 no: 3 new, 63 unchanged
+Hourly 3/170 6945 no2: 2 new, 64 unchanged
+Hourly 4/170 6945 nox: 3 new, 63 unchanged
+Hourly 5/170 6945 o3: 3 new, 63 unchanged
+Hourly 6/170 6945 pm10: 4 new, 62 unchanged
+Hourly 7/170 6945 pm25: 4 new, 62 unchanged
+Hourly 8/170 6945 so2: 2 new, 64 unchanged
+Hourly 9/170 3409482 co: 2 new, 61 unchanged
+Hourly 10/170 3409482 no: 3 new, 60 unchanged
+Hourly 11/170 3409482 no2: 2 new, 61 unchanged
+Hourly 12/170 3409482 nox: 3 new, 60 unchanged
+Hourly 13/170 3409482 o3: 3 new, 60 unchanged
+Hourly 14/170 3409482 pm10: 3 new, 60 unchanged
+Hourly 15/170 3409482 pm25: 2 new, 61 unchanged
+Hourly 16/170 3409482 so2: 2 new, 61 unchanged
+Hourly 17/170 6927 co: 0 new, 0 unchanged
+Hourly 18/170 6927 no: 2 new, 64 unchanged
+Hourly 19/170 6927 no2: 2 new, 64 unchanged
+Hourly 20/170 6927 nox: 2 new, 64 unchanged
+Hourly 21/170 6927 o3: 0 new, 0 unchanged
+Hourly 22/170 6927 pm10: 3 new, 63 unchanged
+Hourly 23/170 6927 pm25: 2 new, 64 unchanged
+Hourly 24/170 6927 so2: 2 new, 64 unchanged
+Hourly 25/170 6956 no: 3 new, 63 unchanged
+Hourly 26/170 6956 no2: 2 new, 64 unchanged
+Hourly 27/170 6956 nox: 3 new, 63 unchanged
+Hourly 28/170 6956 o3: 0 new, 14 unchanged
+Hourly 29/170 6956 pm10: 1 new, 65 unchanged
+Hourly 30/170 6956 pm25: 3 new, 63 unchanged
+Hourly 31/170 6956 so2: 1 new, 65 unchanged
+Hourly 32/170 6959 co: 2 new, 60 unchanged
+Hourly 33/170 6959 no: 4 new, 44 unchanged
+Hourly 34/170 6959 no2: 2 new, 46 unchanged
+Hourly 35/170 6959 nox: 3 new, 58 unchanged
+Hourly 36/170 6959 o3: 2 new, 45 unchanged
+Hourly 37/170 6959 pm10: 2 new, 43 unchanged
+Hourly 38/170 6959 pm25: 2 new, 43 unchanged
+Hourly 39/170 6965 co: 2 new, 55 unchanged
+Hourly 40/170 6965 no: 2 new, 55 unchanged
+Hourly 41/170 6965 no2: 2 new, 55 unchanged
+Hourly 42/170 6965 nox: 2 new, 55 unchanged
+Hourly 43/170 6965 pm10: 2 new, 55 unchanged
+Hourly 44/170 6965 pm25: 3 new, 54 unchanged
+Hourly 45/170 6965 so2: 2 new, 55 unchanged
+Hourly 46/170 6967 co: 1 new, 65 unchanged
+Hourly 47/170 6967 no: 2 new, 64 unchanged
+Hourly 48/170 6967 no2: 2 new, 64 unchanged
+Hourly 49/170 6967 nox: 4 new, 62 unchanged
+Hourly 50/170 6967 pm10: 0 new, 12 unchanged
+Hourly 51/170 6967 pm25: 0 new, 12 unchanged
+Hourly 52/170 6967 so2: 2 new, 64 unchanged
+Hourly 53/170 11606 co: 2 new, 64 unchanged
+Hourly 54/170 11606 no: 2 new, 64 unchanged
+Hourly 55/170 11606 no2: 3 new, 63 unchanged
+Hourly 56/170 11606 nox: 2 new, 64 unchanged
+Hourly 57/170 11606 o3: 2 new, 64 unchanged
+Hourly 58/170 11606 pm10: 2 new, 64 unchanged
+Hourly 59/170 11606 pm25: 2 new, 64 unchanged
+Hourly 60/170 11611 co: 2 new, 64 unchanged
+Hourly 61/170 11611 no: 2 new, 64 unchanged
+Hourly 62/170 11611 no2: 2 new, 64 unchanged
+Hourly 63/170 11611 nox: 2 new, 64 unchanged
+Hourly 64/170 11611 o3: 2 new, 64 unchanged
+Hourly 65/170 11611 pm10: 3 new, 63 unchanged
+Hourly 66/170 11611 pm25: 3 new, 63 unchanged
+Hourly 67/170 11611 so2: 3 new, 62 unchanged
+Hourly 68/170 12024 co: 2 new, 64 unchanged
+Hourly 69/170 12024 no: 3 new, 63 unchanged
+Hourly 70/170 12024 no2: 2 new, 64 unchanged
+Hourly 71/170 12024 nox: 2 new, 64 unchanged
+Hourly 72/170 12024 o3: 2 new, 64 unchanged
+Hourly 73/170 12024 pm10: 2 new, 63 unchanged
+Hourly 74/170 12024 pm25: 2 new, 63 unchanged
+Hourly 75/170 12024 so2: 2 new, 64 unchanged
+Hourly 76/170 12039 co: 2 new, 54 unchanged
+Hourly 77/170 12039 no: 3 new, 53 unchanged
+Hourly 78/170 12039 no2: 2 new, 54 unchanged
+Hourly 79/170 12039 nox: 3 new, 53 unchanged
+Hourly 80/170 12039 o3: 2 new, 54 unchanged
+Hourly 81/170 12039 pm10: 2 new, 54 unchanged
+Hourly 82/170 12039 pm25: 2 new, 54 unchanged
+Hourly 83/170 12039 so2: 3 new, 53 unchanged
+Hourly 84/170 12040 co: 0 new, 4 unchanged
+Hourly 85/170 12040 no: 2 new, 58 unchanged
+Hourly 86/170 12040 no2: 2 new, 58 unchanged
+Hourly 87/170 12040 nox: 2 new, 58 unchanged
+Hourly 88/170 12040 pm10: 0 new, 32 unchanged
+Hourly 89/170 12040 pm25: 2 new, 53 unchanged
+Hourly 90/170 12040 so2: 0 new, 16 unchanged
+Hourly 91/170 3409323 co: 1 new, 65 unchanged
+Hourly 92/170 3409323 no: 2 new, 64 unchanged
+Hourly 93/170 3409323 no2: 2 new, 64 unchanged
+Hourly 94/170 3409323 nox: 1 new, 65 unchanged
+Hourly 95/170 3409323 o3: 2 new, 64 unchanged
+Hourly 96/170 3409323 pm10: 1 new, 65 unchanged
+Hourly 97/170 3409323 pm25: 1 new, 65 unchanged
+Hourly 98/170 3409323 so2: 4 new, 62 unchanged
+Hourly 99/170 3409329 co: 2 new, 64 unchanged
+Hourly 100/170 3409329 no: 2 new, 64 unchanged
+Hourly 101/170 3409329 no2: 3 new, 63 unchanged
+Hourly 102/170 3409329 nox: 2 new, 64 unchanged
+Hourly 103/170 3409329 o3: 0 new, 55 unchanged
+Hourly 104/170 3409329 pm10: 3 new, 63 unchanged
+Hourly 105/170 3409329 pm25: 2 new, 64 unchanged
+Hourly 106/170 3409329 so2: 3 new, 63 unchanged
+Hourly 107/170 3409479 co: 2 new, 55 unchanged
+Hourly 108/170 3409479 no: 2 new, 55 unchanged
+Hourly 109/170 3409479 no2: 2 new, 55 unchanged
+Hourly 110/170 3409479 nox: 1 new, 51 unchanged
+Hourly 111/170 3409479 o3: 2 new, 55 unchanged
+Hourly 112/170 3409479 pm10: 2 new, 54 unchanged
+Hourly 113/170 3409479 pm25: 2 new, 55 unchanged
+Hourly 114/170 3409479 so2: 2 new, 55 unchanged
+Hourly 115/170 3409483 co: 2 new, 60 unchanged
+Hourly 116/170 3409483 no: 3 new, 59 unchanged
+Hourly 117/170 3409483 no2: 2 new, 60 unchanged
+Hourly 118/170 3409483 nox: 3 new, 59 unchanged
+Hourly 119/170 3409483 o3: 2 new, 60 unchanged
+Hourly 120/170 3409483 pm10: 4 new, 58 unchanged
+Hourly 121/170 3409483 pm25: 2 new, 60 unchanged
+Hourly 122/170 3409483 so2: 3 new, 59 unchanged
+Hourly 123/170 3409486 co: 2 new, 64 unchanged
+Hourly 124/170 3409486 no: 2 new, 62 unchanged
+Hourly 125/170 3409486 no2: 2 new, 62 unchanged
+Hourly 126/170 3409486 nox: 2 new, 62 unchanged
+Hourly 127/170 3409486 o3: 3 new, 63 unchanged
+Hourly 128/170 3409486 pm10: 2 new, 64 unchanged
+Hourly 129/170 3409486 pm25: 1 new, 63 unchanged
+Hourly 130/170 3409486 so2: 3 new, 63 unchanged
+Hourly 131/170 3409510 co: 2 new, 64 unchanged
+Hourly 132/170 3409510 no: 4 new, 62 unchanged
+Hourly 133/170 3409510 no2: 2 new, 64 unchanged
+Hourly 134/170 3409510 nox: 2 new, 64 unchanged
+Hourly 135/170 3409510 o3: 4 new, 62 unchanged
+Hourly 136/170 3409510 pm10: 3 new, 63 unchanged
+Hourly 137/170 3409510 pm25: 1 new, 63 unchanged
+Hourly 138/170 3409510 so2: 2 new, 64 unchanged
+Hourly 139/170 3409511 co: 1 new, 47 unchanged
+Hourly 140/170 3409511 no: 2 new, 46 unchanged
+Hourly 141/170 3409511 no2: 2 new, 46 unchanged
+Hourly 142/170 3409511 nox: 1 new, 47 unchanged
+Hourly 143/170 3409511 o3: 1 new, 47 unchanged
+Hourly 144/170 3409511 pm10: 1 new, 44 unchanged
+Hourly 145/170 3409511 pm25: 2 new, 46 unchanged
+Hourly 146/170 3409511 so2: 2 new, 46 unchanged
+Hourly 147/170 3409512 co: 2 new, 63 unchanged
+Hourly 148/170 3409512 no: 2 new, 63 unchanged
+Hourly 149/170 3409512 no2: 2 new, 63 unchanged
+Hourly 150/170 3409512 nox: 2 new, 64 unchanged
+Hourly 151/170 3409512 o3: 2 new, 63 unchanged
+Hourly 152/170 3409512 pm10: 2 new, 61 unchanged
+Hourly 153/170 3409512 pm25: 2 new, 63 unchanged
+Hourly 154/170 3409512 so2: 3 new, 62 unchanged
+Hourly 155/170 3409513 co: 1 new, 65 unchanged
+Hourly 156/170 3409513 no: 2 new, 42 unchanged
+Hourly 157/170 3409513 no2: 1 new, 65 unchanged
+Hourly 158/170 3409513 nox: 2 new, 64 unchanged
+Hourly 159/170 3409513 o3: 1 new, 65 unchanged
+Hourly 160/170 3409513 pm10: 1 new, 65 unchanged
+Hourly 161/170 3409513 pm25: 2 new, 64 unchanged
+Hourly 162/170 3409513 so2: 2 new, 64 unchanged
+Hourly 163/170 3409514 co: 2 new, 64 unchanged
+Hourly 164/170 3409514 no: 0 new, 54 unchanged
+Hourly 165/170 3409514 no2: 2 new, 64 unchanged
+Hourly 166/170 3409514 nox: 2 new, 64 unchanged
+Hourly 167/170 3409514 o3: 2 new, 64 unchanged
+Hourly 168/170 3409514 pm10: 2 new, 64 unchanged
+Hourly 169/170 3409514 pm25: 0 new, 62 unchanged
+Hourly 170/170 3409514 so2: 3 new, 63 unchanged
+Stored 3409482 co: 3 new, 236 unchanged quarters
+Stored 3409482 no: 3 new, 236 unchanged quarters
+Stored 3409482 no2: 3 new, 236 unchanged quarters
+Stored 3409482 nox: 3 new, 236 unchanged quarters
+Stored 3409482 o3: 3 new, 236 unchanged quarters
+Stored 3409482 pm10: 3 new, 236 unchanged quarters
+Stored 3409482 pm25: 3 new, 236 unchanged quarters
+Stored 3409482 so2: 3 new, 236 unchanged quarters
+Stored 11606 co: 4 new, 248 unchanged quarters
+Stored 11606 no: 4 new, 251 unchanged quarters
+Stored 11606 no2: 4 new, 251 unchanged quarters
+Stored 11606 nox: 4 new, 251 unchanged quarters
+Stored 11606 o3: 4 new, 251 unchanged quarters
+Stored 11606 pm10: 4 new, 251 unchanged quarters
+Stored 11606 pm25: 4 new, 251 unchanged quarters
+Stored 3409510 co: 4 new, 249 unchanged quarters
+Stored 3409510 no: 4 new, 249 unchanged quarters
+Stored 3409510 no2: 4 new, 249 unchanged quarters
+Stored 3409510 nox: 4 new, 249 unchanged quarters
+Stored 3409510 o3: 4 new, 228 unchanged quarters
+Stored 3409510 pm10: 4 new, 249 unchanged quarters
+Stored 3409510 pm25: 4 new, 241 unchanged quarters
+Stored 3409510 so2: 4 new, 241 unchanged quarters
+Stored 12024 co: 4 new, 243 unchanged quarters
+Stored 12024 no: 4 new, 250 unchanged quarters
+Stored 12024 no2: 4 new, 250 unchanged quarters
+Stored 12024 nox: 4 new, 252 unchanged quarters
+Stored 12024 o3: 4 new, 250 unchanged quarters
+Stored 12024 pm10: 4 new, 241 unchanged quarters
+Stored 12024 pm25: 4 new, 241 unchanged quarters
+Stored 12024 so2: 4 new, 244 unchanged quarters
+Stored 12039 co: 4 new, 214 unchanged quarters
+Stored 12039 no: 4 new, 214 unchanged quarters
+Stored 12039 no2: 4 new, 214 unchanged quarters
+Stored 12039 nox: 4 new, 214 unchanged quarters
+Stored 12039 o3: 4 new, 213 unchanged quarters
+Stored 12039 pm10: 4 new, 214 unchanged quarters
+Stored 12039 pm25: 4 new, 214 unchanged quarters
+Stored 12039 so2: 4 new, 214 unchanged quarters
+Stored 6945 co: 0 new, 0 unchanged quarters
+Stored 6945 no: 4 new, 248 unchanged quarters
+Stored 6945 no2: 4 new, 248 unchanged quarters
+Stored 6945 nox: 4 new, 248 unchanged quarters
+Stored 6945 o3: 3 new, 242 unchanged quarters
+Stored 6945 pm10: 4 new, 244 unchanged quarters
+Stored 6945 pm25: 4 new, 251 unchanged quarters
+Stored 6945 so2: 4 new, 244 unchanged quarters
+Stored 11611 co: 4 new, 248 unchanged quarters
+Stored 11611 no: 4 new, 249 unchanged quarters
+Stored 11611 no2: 4 new, 248 unchanged quarters
+Stored 11611 nox: 4 new, 252 unchanged quarters
+Stored 11611 o3: 4 new, 247 unchanged quarters
+Stored 11611 pm10: 4 new, 251 unchanged quarters
+Stored 11611 pm25: 4 new, 251 unchanged quarters
+Stored 11611 so2: 4 new, 241 unchanged quarters
+Stored 3409513 co: 4 new, 253 unchanged quarters
+Stored 3409513 no: 3 new, 132 unchanged quarters
+Stored 3409513 no2: 4 new, 253 unchanged quarters
+Stored 3409513 nox: 4 new, 253 unchanged quarters
+Stored 3409513 o3: 4 new, 253 unchanged quarters
+Stored 3409513 pm10: 4 new, 253 unchanged quarters
+Stored 3409513 pm25: 4 new, 253 unchanged quarters
+Stored 3409513 so2: 4 new, 243 unchanged quarters
+Reconciled 1/22 Kurla, Mumbai - MPCB: {'calculated': 73}
+Reconciled 2/22 Bandra Kurla Complex, Mumbai - MPCB: {'calculated': 65, 'insufficient_data': 8}
+Reconciled 3/22 Colaba, Mumbai - MPCB: {'calculated': 73}
+Reconciled 4/22 Powai, Mumbai - MPCB: {'calculated': 73}
+Reconciled 5/22 Siddharth Nagar-Worli, Mumbai - IITM: {'calculated': 18, 'insufficient_data': 55}
+Reconciled 6/22 Borivali East, Mumbai - MPCB: {'insufficient_data': 33, 'calculated': 40}
+Reconciled 7/22 Sion, Mumbai - MPCB: {'calculated': 15, 'insufficient_data': 58}
+Reconciled 8/22 Borivali East, Mumbai - IITM: {'calculated': 73}
+Reconciled 9/22 Malad West, Mumbai - IITM: {'calculated': 73}
+Reconciled 10/22 Chakala-Andheri East, Mumbai - IITM: {'calculated': 73}
+Reconciled 11/22 Khindipada-Bhandup West, Mumbai - IITM: {'calculated': 56, 'insufficient_data': 17}
+Reconciled 12/22 Mulund West, Mumbai - MPCB: {'insufficient_data': 73}
+Reconciled 13/22 Worli, Mumbai - MPCB: {'calculated': 53, 'insufficient_data': 20}
+Reconciled 14/22 Deonar, Mumbai - IITM: {'calculated': 52, 'insufficient_data': 21}
+Reconciled 15/22 Mindspace-Malad West, Mumbai - MPCB: {'insufficient_data': 73}
+Reconciled 16/22 Chembur, Mumbai - MPCB: {'calculated': 59, 'insufficient_data': 14}
+Reconciled 17/22 Kherwadi_Bandra East, Mumbai - MPCB: {'calculated': 55, 'insufficient_data': 18}
+Reconciled 18/22 Byculla, Mumbai - BMC: {'calculated': 73}
+Reconciled 19/22 Shivaji Nagar, Mumbai - BMC: {'calculated': 52, 'insufficient_data': 21}
+Reconciled 20/22 Kandivali West, Mumbai - BMC: {'calculated': 41, 'insufficient_data': 32}
+Reconciled 21/22 Sewri, Mumbai - BMC: {'calculated': 73}
+Reconciled 22/22 Ghatkopar, Mumbai - BMC: {'calculated': 69, 'insufficient_data': 4}
+Checking exact weather run 2026-12-13 12:00:00
+Weather unavailable 2026-12-13 12:00:00: weather_model_run_unavailable
+{"worker_pid": 6872, "watch_mode": false, "completed_at_utc": "2026-12-13T16:39:26.030727Z", "primary_source": "openaq", "phase": "completed", "native_hourly_collection": {"requested_stations": 22, "requested_feeds": 170, "new_hours": 346, "unchanged_hours": 9740, "successful_feeds": 170, "catchup_pending": 0, "failures": []}, "provider_latest_collection": {"stations": [{"station_id": 1, "station": "Kurla, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 2, "station": "Bandra Kurla Complex, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 3, "station": "Colaba, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 6, "station": "Powai, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 7, "station": "Siddharth Nagar-Worli, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 8, "status": "metadata_not_verified"}, {"station_id": 9, "station": "Sion, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 11, "station": "Borivali East, Mumbai - IITM", "status": "stored", "readings": 11, "rejected": 0}, {"station_id": 12, "station": "Malad West, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 13, "station": "Chakala-Andheri East, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 14, "station": "Khindipada-Bhandup West, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 15, "station": "Mulund West, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 17, "station": "Worli, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 18, "station": "Deonar, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 26, "station": "Mindspace-Malad West, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 27, "station": "Chembur, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 30, "station": "Kherwadi_Bandra East, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 31, "station": "Byculla, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 32, "station": "Shivaji Nagar, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 33, "station": "Kandivali West, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 34, "station": "Sewri, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 35, "station": "Ghatkopar, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}], "mapped_stations": 22, "unresolved_live_mappings": [{"station_id": 37, "name": "Bandra, Mumbai - MPCB"}, {"station_id": 36, "name": "Bandra Kurla Complex, Mumbai - IITM"}, {"station_id": 38, "name": "Mazgaon, Mumbai - IITM"}, {"station_id": 39, "name": "Navy Nagar-Colaba, Mumbai - IITM"}], "policy": "Latest snapshots are display evidence, not complete hourly truth. Location freshness does not imply every pollutant is current. Unresolved stations are not silently linked by neighbourhood or guessed coordinates."}, "weather_collection": [{"initialization": "2026-12-12 18:00:00", "run_id": 17, "status": "already_received"}, {"initialization": "2026-12-13 00:00:00", "run_id": 18, "status": "already_received"}, {"initialization": "2026-12-13 06:00:00", "run_id": 19, "status": "already_received"}, {"initialization": "2026-12-13 12:00:00", "status": "unavailable", "error": "weather_model_run_unavailable"}], "cpcb": {"status": "request_failed", "error_type": "TimeoutError"}, "verified_quarter_collection": {"inserted_quarters": 238, "unchanged_quarters": 14884, "failed_feeds": 0, "live_policy_id": 2007, "hourly_rows": 4662}, "live_reconciliation": {"stations": 22, "totals": {"expected_hours": 16320, "recorded_hours": 13471, "missing_hours": 2849, "null_value_hours": 0, "native_strict_hours": 10193, "unresolved_mass_hours": 1832}}, "next_poll_minutes": null}
+Provider snapshots Kurla, Mumbai - MPCB: 12
+Provider snapshots Bandra Kurla Complex, Mumbai - MPCB: 12
+Provider snapshots Colaba, Mumbai - MPCB: 12
+Provider snapshots Powai, Mumbai - MPCB: 12
+Provider snapshots Siddharth Nagar-Worli, Mumbai - IITM: 12
+Provider snapshots Sion, Mumbai - MPCB: 12
+Provider snapshots Borivali East, Mumbai - IITM: 11
+Provider snapshots Malad West, Mumbai - IITM: 12
+Provider snapshots Chakala-Andheri East, Mumbai - IITM: 12
+Provider snapshots Khindipada-Bhandup West, Mumbai - IITM: 12
+Provider snapshots Mulund West, Mumbai - MPCB: 12
+Provider snapshots Worli, Mumbai - MPCB: 12
+Provider snapshots Deonar, Mumbai - IITM: 12
+Provider snapshots Mindspace-Malad West, Mumbai - MPCB: 12
+Provider snapshots Chembur, Mumbai - MPCB: 12
+Provider snapshots Kherwadi_Bandra East, Mumbai - MPCB: 12
+Provider snapshots Byculla, Mumbai - BMC: 12
+Provider snapshots Shivaji Nagar, Mumbai - BMC: 12
+Provider snapshots Kandivali West, Mumbai - BMC: 12
+Provider snapshots Sewri, Mumbai - BMC: 12
+Provider snapshots Ghatkopar, Mumbai - BMC: 12
+Hourly 1/170 6945 co: 0 new, 0 unchanged
+Hourly 2/170 6945 no: 3 new, 62 unchanged
+Hourly 3/170 6945 no2: 2 new, 63 unchanged
+Hourly 4/170 6945 nox: 2 new, 63 unchanged
+Hourly 5/170 6945 o3: 3 new, 62 unchanged
+Hourly 6/170 6945 pm10: 2 new, 63 unchanged
+Hourly 7/170 6945 pm25: 2 new, 63 unchanged
+Hourly 8/170 6945 so2: 2 new, 63 unchanged
+Hourly 9/170 3409482 co: 2 new, 60 unchanged
+Hourly 10/170 3409482 no: 2 new, 60 unchanged
+Hourly 11/170 3409482 no2: 2 new, 60 unchanged
+Hourly 12/170 3409482 nox: 3 new, 59 unchanged
+Hourly 13/170 3409482 o3: 3 new, 59 unchanged
+Hourly 14/170 3409482 pm10: 2 new, 60 unchanged
+Hourly 15/170 3409482 pm25: 2 new, 60 unchanged
+Hourly 16/170 3409482 so2: 2 new, 60 unchanged
+Hourly 17/170 6927 co: 0 new, 0 unchanged
+Hourly 18/170 6927 no: 2 new, 63 unchanged
+Hourly 19/170 6927 no2: 2 new, 63 unchanged
+Hourly 20/170 6927 nox: 2 new, 63 unchanged
+Hourly 21/170 6927 o3: 0 new, 0 unchanged
+Hourly 22/170 6927 pm10: 3 new, 62 unchanged
+Hourly 23/170 6927 pm25: 2 new, 63 unchanged
+Hourly 24/170 6927 so2: 2 new, 63 unchanged
+Hourly 25/170 6956 no: 1 new, 64 unchanged
+Hourly 26/170 6956 no2: 2 new, 63 unchanged
+Hourly 27/170 6956 nox: 1 new, 64 unchanged
+Hourly 28/170 6956 o3: 0 new, 14 unchanged
+Hourly 29/170 6956 pm10: 1 new, 64 unchanged
+Hourly 30/170 6956 pm25: 1 new, 64 unchanged
+Hourly 31/170 6956 so2: 1 new, 64 unchanged
+Hourly 32/170 6959 co: 2 new, 59 unchanged
+Hourly 33/170 6959 no: 2 new, 45 unchanged
+Hourly 34/170 6959 no2: 3 new, 44 unchanged
+Hourly 35/170 6959 nox: 2 new, 58 unchanged
+Hourly 36/170 6959 o3: 2 new, 44 unchanged
+Hourly 37/170 6959 pm10: 2 new, 42 unchanged
+Hourly 38/170 6959 pm25: 2 new, 42 unchanged
+Hourly 39/170 6965 co: 2 new, 56 unchanged
+Hourly 40/170 6965 no: 3 new, 55 unchanged
+Hourly 41/170 6965 no2: 2 new, 56 unchanged
+Hourly 42/170 6965 nox: 2 new, 56 unchanged
+Hourly 43/170 6965 pm10: 2 new, 56 unchanged
+Hourly 44/170 6965 pm25: 2 new, 56 unchanged
+Hourly 45/170 6965 so2: 2 new, 56 unchanged
+Hourly 46/170 6967 co: 1 new, 64 unchanged
+Hourly 47/170 6967 no: 1 new, 64 unchanged
+Hourly 48/170 6967 no2: 1 new, 64 unchanged
+Hourly 49/170 6967 nox: 1 new, 64 unchanged
+Hourly 50/170 6967 pm10: 0 new, 10 unchanged
+Hourly 51/170 6967 pm25: 0 new, 10 unchanged
+Hourly 52/170 6967 so2: 2 new, 63 unchanged
+Hourly 53/170 11606 co: 2 new, 63 unchanged
+Hourly 54/170 11606 no: 2 new, 63 unchanged
+Hourly 55/170 11606 no2: 2 new, 63 unchanged
+Hourly 56/170 11606 nox: 2 new, 63 unchanged
+Hourly 57/170 11606 o3: 2 new, 63 unchanged
+Hourly 58/170 11606 pm10: 2 new, 63 unchanged
+Hourly 59/170 11606 pm25: 2 new, 63 unchanged
+Hourly 60/170 11611 co: 2 new, 63 unchanged
+Hourly 61/170 11611 no: 2 new, 63 unchanged
+Hourly 62/170 11611 no2: 2 new, 63 unchanged
+Hourly 63/170 11611 nox: 2 new, 63 unchanged
+Hourly 64/170 11611 o3: 2 new, 63 unchanged
+Hourly 65/170 11611 pm10: 2 new, 63 unchanged
+Hourly 66/170 11611 pm25: 2 new, 63 unchanged
+Hourly 67/170 11611 so2: 3 new, 61 unchanged
+Hourly 68/170 12024 co: 2 new, 63 unchanged
+Hourly 69/170 12024 no: 2 new, 63 unchanged
+Hourly 70/170 12024 no2: 2 new, 63 unchanged
+Hourly 71/170 12024 nox: 2 new, 63 unchanged
+Hourly 72/170 12024 o3: 2 new, 63 unchanged
+Hourly 73/170 12024 pm10: 2 new, 62 unchanged
+Hourly 74/170 12024 pm25: 2 new, 62 unchanged
+Hourly 75/170 12024 so2: 2 new, 63 unchanged
+Hourly 76/170 12039 co: 2 new, 53 unchanged
+Hourly 77/170 12039 no: 2 new, 53 unchanged
+Hourly 78/170 12039 no2: 3 new, 52 unchanged
+Hourly 79/170 12039 nox: 3 new, 52 unchanged
+Hourly 80/170 12039 o3: 2 new, 53 unchanged
+Hourly 81/170 12039 pm10: 2 new, 53 unchanged
+Hourly 82/170 12039 pm25: 2 new, 53 unchanged
+Hourly 83/170 12039 so2: 2 new, 53 unchanged
+Hourly 84/170 12040 co: 0 new, 4 unchanged
+Hourly 85/170 12040 no: 2 new, 57 unchanged
+Hourly 86/170 12040 no2: 2 new, 57 unchanged
+Hourly 87/170 12040 nox: 2 new, 57 unchanged
+Hourly 88/170 12040 pm10: 0 new, 30 unchanged
+Hourly 89/170 12040 pm25: 2 new, 52 unchanged
+Hourly 90/170 12040 so2: 0 new, 16 unchanged
+Hourly 91/170 3409323 co: 1 new, 64 unchanged
+Hourly 92/170 3409323 no: 1 new, 64 unchanged
+Hourly 93/170 3409323 no2: 1 new, 64 unchanged
+Hourly 94/170 3409323 nox: 2 new, 63 unchanged
+Hourly 95/170 3409323 o3: 2 new, 63 unchanged
+Hourly 96/170 3409323 pm10: 1 new, 64 unchanged
+Hourly 97/170 3409323 pm25: 1 new, 64 unchanged
+Hourly 98/170 3409323 so2: 1 new, 64 unchanged
+Hourly 99/170 3409329 co: 2 new, 63 unchanged
+Hourly 100/170 3409329 no: 2 new, 63 unchanged
+Hourly 101/170 3409329 no2: 3 new, 62 unchanged
+Hourly 102/170 3409329 nox: 2 new, 63 unchanged
+Hourly 103/170 3409329 o3: 0 new, 53 unchanged
+Hourly 104/170 3409329 pm10: 3 new, 62 unchanged
+Hourly 105/170 3409329 pm25: 2 new, 63 unchanged
+Hourly 106/170 3409329 so2: 2 new, 63 unchanged
+Hourly 107/170 3409479 co: 0 new, 55 unchanged
+Hourly 108/170 3409479 no: 0 new, 55 unchanged
+Hourly 109/170 3409479 no2: 0 new, 55 unchanged
+Hourly 110/170 3409479 nox: 0 new, 50 unchanged
+Hourly 111/170 3409479 o3: 0 new, 55 unchanged
+Hourly 112/170 3409479 pm10: 0 new, 54 unchanged
+Hourly 113/170 3409479 pm25: 0 new, 55 unchanged
+Hourly 114/170 3409479 so2: 0 new, 55 unchanged
+Hourly 115/170 3409483 co: 2 new, 59 unchanged
+Hourly 116/170 3409483 no: 2 new, 59 unchanged
+Hourly 117/170 3409483 no2: 3 new, 58 unchanged
+Hourly 118/170 3409483 nox: 2 new, 59 unchanged
+Hourly 119/170 3409483 o3: 2 new, 59 unchanged
+Hourly 120/170 3409483 pm10: 3 new, 58 unchanged
+Hourly 121/170 3409483 pm25: 3 new, 58 unchanged
+Hourly 122/170 3409483 so2: 2 new, 59 unchanged
+Hourly 123/170 3409486 co: 2 new, 63 unchanged
+Hourly 124/170 3409486 no: 2 new, 61 unchanged
+Hourly 125/170 3409486 no2: 2 new, 61 unchanged
+Hourly 126/170 3409486 nox: 2 new, 61 unchanged
+Hourly 127/170 3409486 o3: 2 new, 63 unchanged
+Hourly 128/170 3409486 pm10: 2 new, 63 unchanged
+Hourly 129/170 3409486 pm25: 2 new, 61 unchanged
+Hourly 130/170 3409486 so2: 2 new, 63 unchanged
+Hourly 131/170 3409510 co: 2 new, 63 unchanged
+Hourly 132/170 3409510 no: 2 new, 63 unchanged
+Hourly 133/170 3409510 no2: 2 new, 63 unchanged
+Hourly 134/170 3409510 nox: 2 new, 63 unchanged
+Hourly 135/170 3409510 o3: 2 new, 63 unchanged
+Hourly 136/170 3409510 pm10: 2 new, 63 unchanged
+Hourly 137/170 3409510 pm25: 2 new, 61 unchanged
+Hourly 138/170 3409510 so2: 3 new, 62 unchanged
+Hourly 139/170 3409511 co: 1 new, 46 unchanged
+Hourly 140/170 3409511 no: 1 new, 46 unchanged
+Hourly 141/170 3409511 no2: 1 new, 46 unchanged
+Hourly 142/170 3409511 nox: 1 new, 46 unchanged
+Hourly 143/170 3409511 o3: 2 new, 45 unchanged
+Hourly 144/170 3409511 pm10: 1 new, 43 unchanged
+Hourly 145/170 3409511 pm25: 2 new, 45 unchanged
+Hourly 146/170 3409511 so2: 1 new, 46 unchanged
+Hourly 147/170 3409512 co: 2 new, 62 unchanged
+Hourly 148/170 3409512 no: 2 new, 62 unchanged
+Hourly 149/170 3409512 no2: 2 new, 62 unchanged
+Hourly 150/170 3409512 nox: 3 new, 62 unchanged
+Hourly 151/170 3409512 o3: 2 new, 62 unchanged
+Hourly 152/170 3409512 pm10: 2 new, 60 unchanged
+Hourly 153/170 3409512 pm25: 2 new, 62 unchanged
+Hourly 154/170 3409512 so2: 2 new, 62 unchanged
+Hourly 155/170 3409513 co: 1 new, 64 unchanged
+Hourly 156/170 3409513 no: 2 new, 42 unchanged
+Hourly 157/170 3409513 no2: 3 new, 62 unchanged
+Hourly 158/170 3409513 nox: 1 new, 64 unchanged
+Hourly 159/170 3409513 o3: 1 new, 64 unchanged
+Hourly 160/170 3409513 pm10: 1 new, 64 unchanged
+Hourly 161/170 3409513 pm25: 1 new, 64 unchanged
+Hourly 162/170 3409513 so2: 2 new, 63 unchanged
+Hourly 163/170 3409514 co: 2 new, 63 unchanged
+Hourly 164/170 3409514 no: 1 new, 52 unchanged
+Hourly 165/170 3409514 no2: 3 new, 62 unchanged
+Hourly 166/170 3409514 nox: 3 new, 62 unchanged
+Hourly 167/170 3409514 o3: 2 new, 63 unchanged
+Hourly 168/170 3409514 pm10: 2 new, 63 unchanged
+Hourly 169/170 3409514 pm25: 1 new, 60 unchanged
+Hourly 170/170 3409514 so2: 2 new, 63 unchanged
+Stored 3409482 co: 5 new, 231 unchanged quarters
+Stored 3409482 no: 5 new, 231 unchanged quarters
+Stored 3409482 no2: 5 new, 231 unchanged quarters
+Stored 3409482 nox: 5 new, 231 unchanged quarters
+Stored 3409482 o3: 5 new, 231 unchanged quarters
+Stored 3409482 pm10: 5 new, 231 unchanged quarters
+Stored 3409482 pm25: 5 new, 231 unchanged quarters
+Stored 3409482 so2: 5 new, 231 unchanged quarters
+Stored 11606 co: 4 new, 244 unchanged quarters
+Stored 11606 no: 4 new, 247 unchanged quarters
+Stored 11606 no2: 4 new, 247 unchanged quarters
+Stored 11606 nox: 4 new, 247 unchanged quarters
+Stored 11606 o3: 4 new, 247 unchanged quarters
+Stored 11606 pm10: 4 new, 247 unchanged quarters
+Stored 11606 pm25: 4 new, 247 unchanged quarters
+Stored 3409510 co: 4 new, 245 unchanged quarters
+Stored 3409510 no: 4 new, 245 unchanged quarters
+Stored 3409510 no2: 4 new, 245 unchanged quarters
+Stored 3409510 nox: 4 new, 245 unchanged quarters
+Stored 3409510 o3: 4 new, 224 unchanged quarters
+Stored 3409510 pm10: 4 new, 245 unchanged quarters
+Stored 3409510 pm25: 4 new, 237 unchanged quarters
+Stored 3409510 so2: 4 new, 237 unchanged quarters
+Stored 12024 co: 4 new, 239 unchanged quarters
+Stored 12024 no: 4 new, 246 unchanged quarters
+Stored 12024 no2: 4 new, 246 unchanged quarters
+Stored 12024 nox: 4 new, 248 unchanged quarters
+Stored 12024 o3: 4 new, 246 unchanged quarters
+Stored 12024 pm10: 4 new, 237 unchanged quarters
+Stored 12024 pm25: 4 new, 237 unchanged quarters
+Stored 12024 so2: 4 new, 240 unchanged quarters
+Stored 12039 co: 4 new, 210 unchanged quarters
+Stored 12039 no: 4 new, 210 unchanged quarters
+Stored 12039 no2: 4 new, 210 unchanged quarters
+Stored 12039 nox: 4 new, 210 unchanged quarters
+Stored 12039 o3: 4 new, 209 unchanged quarters
+Stored 12039 pm10: 4 new, 210 unchanged quarters
+Stored 12039 pm25: 4 new, 210 unchanged quarters
+Stored 12039 so2: 4 new, 210 unchanged quarters
+Stored 6945 co: 0 new, 0 unchanged quarters
+Stored 6945 no: 4 new, 244 unchanged quarters
+Stored 6945 no2: 4 new, 244 unchanged quarters
+Stored 6945 nox: 4 new, 244 unchanged quarters
+Stored 6945 o3: 4 new, 237 unchanged quarters
+Stored 6945 pm10: 4 new, 240 unchanged quarters
+Stored 6945 pm25: 4 new, 247 unchanged quarters
+Stored 6945 so2: 4 new, 240 unchanged quarters
+Stored 11611 co: 4 new, 245 unchanged quarters
+Stored 11611 no: 4 new, 246 unchanged quarters
+Stored 11611 no2: 4 new, 245 unchanged quarters
+Stored 11611 nox: 4 new, 248 unchanged quarters
+Stored 11611 o3: 4 new, 244 unchanged quarters
+Stored 11611 pm10: 4 new, 247 unchanged quarters
+Stored 11611 pm25: 4 new, 247 unchanged quarters
+Stored 11611 so2: 4 new, 238 unchanged quarters
+Stored 3409513 co: 4 new, 249 unchanged quarters
+Stored 3409513 no: 3 new, 131 unchanged quarters
+Stored 3409513 no2: 4 new, 249 unchanged quarters
+Stored 3409513 nox: 4 new, 249 unchanged quarters
+Stored 3409513 o3: 4 new, 249 unchanged quarters
+Stored 3409513 pm10: 4 new, 249 unchanged quarters
+Stored 3409513 pm25: 4 new, 249 unchanged quarters
+Stored 3409513 so2: 4 new, 239 unchanged quarters
+Reconciled 1/22 Kurla, Mumbai - MPCB: {'calculated': 73}
+Reconciled 2/22 Bandra Kurla Complex, Mumbai - MPCB: {'calculated': 65, 'insufficient_data': 8}
+Reconciled 3/22 Colaba, Mumbai - MPCB: {'calculated': 73}
+Reconciled 4/22 Powai, Mumbai - MPCB: {'calculated': 73}
+Reconciled 5/22 Siddharth Nagar-Worli, Mumbai - IITM: {'calculated': 18, 'insufficient_data': 55}
+Reconciled 6/22 Borivali East, Mumbai - MPCB: {'insufficient_data': 32, 'calculated': 41}
+Reconciled 7/22 Sion, Mumbai - MPCB: {'calculated': 14, 'insufficient_data': 59}
+Reconciled 8/22 Borivali East, Mumbai - IITM: {'calculated': 73}
+Reconciled 9/22 Malad West, Mumbai - IITM: {'calculated': 73}
+Reconciled 10/22 Chakala-Andheri East, Mumbai - IITM: {'calculated': 73}
+Reconciled 11/22 Khindipada-Bhandup West, Mumbai - IITM: {'calculated': 57, 'insufficient_data': 16}
+Reconciled 12/22 Mulund West, Mumbai - MPCB: {'insufficient_data': 73}
+Reconciled 13/22 Worli, Mumbai - MPCB: {'calculated': 53, 'insufficient_data': 20}
+Reconciled 14/22 Deonar, Mumbai - IITM: {'calculated': 52, 'insufficient_data': 21}
+Reconciled 15/22 Mindspace-Malad West, Mumbai - MPCB: {'insufficient_data': 73}
+Reconciled 16/22 Chembur, Mumbai - MPCB: {'calculated': 59, 'insufficient_data': 14}
+Reconciled 17/22 Kherwadi_Bandra East, Mumbai - MPCB: {'calculated': 55, 'insufficient_data': 18}
+Reconciled 18/22 Byculla, Mumbai - BMC: {'calculated': 73}
+Reconciled 19/22 Shivaji Nagar, Mumbai - BMC: {'calculated': 51, 'insufficient_data': 22}
+Reconciled 20/22 Kandivali West, Mumbai - BMC: {'calculated': 41, 'insufficient_data': 32}
+Reconciled 21/22 Sewri, Mumbai - BMC: {'calculated': 73}
+Reconciled 22/22 Ghatkopar, Mumbai - BMC: {'calculated': 69, 'insufficient_data': 4}
+Checking exact weather run 2026-12-13 12:00:00
+Weather unavailable 2026-12-13 12:00:00: Incomplete current-to-24h forecast fields
+{"worker_pid": 21728, "watch_mode": false, "completed_at_utc": "2026-12-13T17:50:46.298135Z", "primary_source": "openaq", "phase": "completed", "native_hourly_collection": {"requested_stations": 22, "requested_feeds": 170, "new_hours": 296, "unchanged_hours": 9629, "successful_feeds": 170, "catchup_pending": 0, "failures": []}, "provider_latest_collection": {"stations": [{"station_id": 1, "station": "Kurla, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 2, "station": "Bandra Kurla Complex, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 3, "station": "Colaba, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 6, "station": "Powai, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 7, "station": "Siddharth Nagar-Worli, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 8, "status": "metadata_not_verified"}, {"station_id": 9, "station": "Sion, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 11, "station": "Borivali East, Mumbai - IITM", "status": "stored", "readings": 11, "rejected": 0}, {"station_id": 12, "station": "Malad West, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 13, "station": "Chakala-Andheri East, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 14, "station": "Khindipada-Bhandup West, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 15, "station": "Mulund West, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 17, "station": "Worli, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 18, "station": "Deonar, Mumbai - IITM", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 26, "station": "Mindspace-Malad West, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 27, "station": "Chembur, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 30, "station": "Kherwadi_Bandra East, Mumbai - MPCB", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 31, "station": "Byculla, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 32, "station": "Shivaji Nagar, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 33, "station": "Kandivali West, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 34, "station": "Sewri, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}, {"station_id": 35, "station": "Ghatkopar, Mumbai - BMC", "status": "stored", "readings": 12, "rejected": 0}], "mapped_stations": 22, "unresolved_live_mappings": [{"station_id": 37, "name": "Bandra, Mumbai - MPCB"}, {"station_id": 36, "name": "Bandra Kurla Complex, Mumbai - IITM"}, {"station_id": 38, "name": "Mazgaon, Mumbai - IITM"}, {"station_id": 39, "name": "Navy Nagar-Colaba, Mumbai - IITM"}], "policy": "Latest snapshots are display evidence, not complete hourly truth. Location freshness does not imply every pollutant is current. Unresolved stations are not silently linked by neighbourhood or guessed coordinates."}, "weather_collection": [{"initialization": "2026-12-12 18:00:00", "run_id": 17, "status": "already_received"}, {"initialization": "2026-12-13 00:00:00", "run_id": 18, "status": "already_received"}, {"initialization": "2026-12-13 06:00:00", "run_id": 19, "status": "already_received"}, {"initialization": "2026-12-13 12:00:00", "status": "unavailable", "error": "Incomplete current-to-24h forecast fields"}], "cpcb": {"status": "request_failed", "error_type": "TimeoutError"}, "verified_quarter_collection": {"inserted_quarters": 255, "unchanged_quarters": 14635, "failed_feeds": 0, "live_policy_id": 2052, "hourly_rows": 4599}, "live_reconciliation": {"stations": 22, "totals": {"expected_hours": 16320, "recorded_hours": 13460, "missing_hours": 2860, "null_value_hours": 0, "native_strict_hours": 10193, "unresolved_mass_hours": 1831}}, "next_poll_minutes": null}

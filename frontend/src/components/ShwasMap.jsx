@@ -20,7 +20,7 @@ import * as maplibregl from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import { loadWardData } from '../data/wardData';
 import { computeWardAqi } from '../utils/geo';
-import { getAQIColor, getCategory, describeHotspot } from '../utils/aqi';
+import { getAQIColor, getAQIColorSmooth, getCategory, describeHotspot } from '../utils/aqi';
 import {ist} from '../utils/coreApi';
 import { airMassBounds } from '../utils/airMass';
 import { addAirMassLayers, setAirMass } from '../utils/airMassLayer';
@@ -128,7 +128,7 @@ function traceWardPath(ctx, wardsGeoJSON, bounds) {
 // ── AQI colour → [r, g, b] (cached) ───────────────────────────────
 const rgbCache = {};
 function aqiRgb(aqi) {
-  const hex = getAQIColor(aqi);
+  const hex = getAQIColorSmooth(aqi);
   if (!rgbCache[hex]) {
     rgbCache[hex] = [
       parseInt(hex.slice(1, 3), 16),
@@ -644,10 +644,10 @@ export default function ShwasMap({
         visibility: layersRef.current.stations ? 'visible' : 'none',
         'text-field': ['get', 'reading_label'],
         'text-font': ['Noto Sans Bold'],
-        'text-size': 11,
+        'text-size': ['interpolate', ['linear'], ['zoom'], 10.5, 9, 14, 12],
         'text-anchor': 'center',
-        'text-allow-overlap': true,
-        'text-ignore-placement': true,
+        'text-allow-overlap': false,
+        'symbol-sort-key': ['*', -1, ['coalesce', ['get', 'aqi'], 0]],
       },
       paint: {
         'text-color': '#FFFFFF',
@@ -801,7 +801,7 @@ export default function ShwasMap({
         type: 'Feature',
         properties: {
           id: s.id, name: s.name, agency: s.agency,
-          ward: s.ward, aqi: s.aqi, color: s.aqi==null?'#87958f':getAQIColor(s.aqi),
+          ward: s.ward, aqi: s.aqi, color: getAQIColorSmooth(s.aqi),
           reading_label:s.aqi==null?'—':String(s.aqi),
           historical:s.display_aqi?.kind==='historical',
           reading_basis:s.display_aqi?.label??'Latest station record',
@@ -906,7 +906,7 @@ export default function ShwasMap({
       const feature = wardGeoRef.current?.features.find(f => (f.properties.wardCode ?? f.properties.name) === wardId);
       if (feature) popupRef.current.setHTML(wardTooltipHtml(feature.properties, wardAqi[wardId]));
     }
-    const colorStops = Object.entries(wardAqi).flatMap(([code, data]) => [code, getAQIColor(data.aqi)]);
+    const colorStops = Object.entries(wardAqi).flatMap(([code, data]) => [code, getAQIColorSmooth(data.aqi)]);
     if (colorStops.length) {
       try {
         map.setPaintProperty('wards-aqi', 'fill-color', [
@@ -961,7 +961,7 @@ export default function ShwasMap({
       // 3. Recolour wards choropleth
       if (wardsSource) {
         const wardAQI = offset > 0 ? computeWardAqi(currentWardGeoJSON, adjusted) : wardAqiRef.current;
-        const colorStops = Object.entries(wardAQI).flatMap(([code, data]) => [code, getAQIColor(data.aqi)]);
+        const colorStops = Object.entries(wardAQI).flatMap(([code, data]) => [code, getAQIColorSmooth(data.aqi)]);
         if (colorStops.length) {
           try {
             map.setPaintProperty('wards-aqi', 'fill-color', [
@@ -1096,6 +1096,13 @@ export default function ShwasMap({
       el.addEventListener('click',()=>marker.togglePopup());
       sensorMarkersRef.current.push(marker);
     });
+    const syncVisibility = () => {
+      const hidden = map.getZoom() < 11;
+      sensorMarkersRef.current.forEach(m => { m.getElement().style.display = hidden ? 'none' : ''; });
+    };
+    map.on('zoom', syncVisibility);
+    syncVisibility();
+    return () => { map.off('zoom', syncVisibility); };
   }, [sensorSites, layers.sensors, evidenceMapReady]);
 
   useEffect(() => {

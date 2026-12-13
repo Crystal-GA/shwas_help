@@ -6,12 +6,12 @@ import {aqiDisplay} from './availability.js';
 
 let catalog=null;
 async function displayData(path,file,signal){
- try{return await coreApi(path,signal?AbortSignal.any([signal,AbortSignal.timeout(5000)]):AbortSignal.timeout(5000));}
+ try{const live=await coreApi(path,signal?AbortSignal.any([signal,AbortSignal.timeout(20000)]):AbortSignal.timeout(20000));live.__source='live';return live;}
  catch(error){
   if(signal?.aborted)throw error;
   const response=await fetch(`/data/${file}`,{signal});
   if(!response.ok)throw error;
-  return response.json();
+  const snapshot=await response.json();snapshot.__source='snapshot';return snapshot;
  }
 }
 function datedCatalog(data){
@@ -42,7 +42,7 @@ function chart(rows){return (rows||[]).map(r=>({timestamp:r.target_time_utc,aqi:
 export async function checkHealth(signal){return {data:await coreApi('/health',signal),timestamp:catalog?.input_captured_at_utc};}
 export async function fetchLiveStations(signal){
  catalog=datedCatalog(await displayData('/stations/latest-records','station-bulletins.json',signal));let wards=[];try{wards=(await loadWardData()).geojson.features;}catch{}
- return catalog.stations.map(s=>{const display=s.display_aqi?.value==null&&s.display_reference?s.display_reference:aqiDisplay(s);return ({
+ const mapped=catalog.stations.map(s=>{const display=s.display_aqi?.value==null&&s.display_reference?s.display_reference:aqiDisplay(s);return ({
   ...s,id:s.id,lat:s.latitude,lon:s.longitude,full_name:s.name,
   name:s.name.replace(/\s*-\s*(MPCB|IITM|BMC|CPCB|SAFAR)\s*$/i,'').replace(/,\s*Mumbai\s*$/i,'').replace(/_/g,', '),
   agency:s.name.match(/-\s*(MPCB|IITM|BMC|CPCB|SAFAR)$/i)?.[1],
@@ -52,6 +52,8 @@ export async function fetchLiveStations(signal){
   updated_at:display.as_of_utc??s.latest_observed_at_utc,
   ...Object.fromEntries(Object.entries(s.current_pollutants||{}).map(([p,v])=>[p,v.value])),
  });});
+ mapped.source=catalog.__source;mapped.capturedAt=catalog.input_captured_at_utc;
+ return mapped;
 }
 export function stationHistory(id){return coreApi(`/history/${id}`);}
 export async function forecastStation(id){const data=await coreApi(`/forecast/${id}`);return {...data,forecast:chart(data.chart)};}

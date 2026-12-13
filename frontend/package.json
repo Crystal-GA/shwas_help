@@ -11,17 +11,14 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@turf/boolean-point-in-polygon": "^7.4.0",
-    "@turf/turf": "^7.4.0",
-    "framer-motion": "^14.14.0",
-    "leaflet": "^1.9.4",
+    
     "maplibre-gl": "^6.20.0",
     "papaparse": "^5.7.1",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
-    "react-leaflet": "^5.0.0",
-    "recharts": "^3.10.1",
-    "topojson-client": "^3.1.0"
+    
+    "recharts": "^3.10.1"
+    
   },
   "devDependencies": {
     "@types/react": "^19.2.18",

@@ -1,0 +1,49 @@
+.wpb{height:calc(100vh - var(--topbar-h, 68px));overflow:auto;padding:24px;background:#f3f7f4;color:#183e33;font-family:var(--font, Arial, sans-serif)}
+.wpb-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:18px}
+.wpb h1{font-family:var(--font-head, Georgia, serif);font-size:28px;margin:0 0 4px}
+.wpb p{margin:0;font-size:14px;line-height:1.5}
+.wpb button,.wpb select,.wpb input{font:inherit;font-size:14px}
+.wpb-export{background:#17634b;color:#fff;border:0;border-radius:8px;padding:10px 16px;cursor:pointer;font-weight:600}
+.wpb-export:disabled{opacity:.5;cursor:not-allowed}
+.wpb-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.wpb-card{background:#fff;border:1px solid #d6e3db;border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:2px}
+.wpb-card small{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:#5b7367}
+.wpb-card strong{font-size:30px;line-height:1.1}
+.wpb-card span{font-size:12px;color:#5b7367}
+.wpb-card--act{border-left:5px solid #c4483f}
+.wpb-card--watch{border-left:5px solid #e0b341}
+.wpb-asof{grid-column:1/-1;font-size:12px;color:#5b7367}
+.wpb-controls{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin-bottom:14px}
+.wpb-chips{display:flex;gap:6px;flex-wrap:wrap;margin-right:auto}
+.wpb-chips button{background:#fff;color:#17634b;border:1px solid #a9c7b8;border-radius:999px;padding:7px 14px;cursor:pointer}
+.wpb-chips button[aria-pressed=true]{background:#17634b;color:#fff;border-color:#17634b}
+.wpb-search,.wpb-sort{display:flex;flex-direction:column;gap:4px;font-size:12px;color:#5b7367}
+.wpb-search input,.wpb-sort select{padding:8px 10px;border:1px solid #adc5b7;border-radius:6px;background:#fff;color:#183e33;min-width:150px}
+.wpb-scroll{overflow-x:auto;background:#fff;border:1px solid #d6e3db;border-radius:12px}
+.wpb-table{width:100%;border-collapse:collapse;font-size:14px;min-width:640px}
+.wpb-table th,.wpb-table td{text-align:left;padding:10px 12px;border-bottom:1px solid #e2eae5;vertical-align:middle}
+.wpb-table thead th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:#5b7367;background:#f8fbf9;position:sticky;top:0}
+.wpb-rank{color:#5b7367;width:36px}
+.wpb-num{font-variant-numeric:tabular-nums}
+.wpb-expand{background:none;border:0;padding:0;color:#17634b;font-weight:700;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.wpb-expand:focus-visible,.wpb-chips button:focus-visible,.wpb-export:focus-visible{outline:3px solid #2b8c6b;outline-offset:2px}
+.wpb-aqi{display:inline-block;min-width:44px;text-align:center;padding:3px 8px;border-radius:6px;color:#fff;font-weight:700;text-shadow:0 1px 1px #0005}
+.wpb-bar{display:inline-block;width:90px;height:8px;background:#e6eee9;border-radius:4px;overflow:hidden;vertical-align:middle;margin-right:8px}
+.wpb-bar i{display:block;height:100%;background:#17634b}
+.wpb-pill{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:700}
+.wpb-pill--act{background:#fbe3e0;color:#8c2e21}
+.wpb-pill--watch{background:#fff0d4;color:#815100}
+.wpb-pill--routine{background:#e4f3e8;color:#17634b}
+.wpb-pill--nodata{background:#edf2ef;color:#5b7367}
+.wpb-muted{color:#5b7367;font-size:12px}
+.wpb-detail td{background:#f8fbf9}
+.wpb-detail__grid{display:grid;grid-template-columns:2fr 1fr;gap:20px;padding:6px 0}
+.wpb-detail h3{margin:0 0 6px;font-size:14px}
+.wpb-detail ul{margin:0 0 8px;padding-left:20px;line-height:1.6}
+.wpb-empty{padding:28px;text-align:center;background:#fff;border:1px dashed #adc5b7;border-radius:12px}
+.wpb-foot{margin-top:12px!important;font-size:12px!important;color:#5b7367}
+.wpb-skeleton{height:320px;border-radius:12px;background:linear-gradient(90deg,#e6eee9,#f3f7f4,#e6eee9);background-size:200% 100%;animation:wpb-shimmer 1.4s infinite}
+.wpb-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@keyframes wpb-shimmer{to{background-position:-200% 0}}
+@media(max-width:800px){.wpb{padding:14px}.wpb-summary{grid-template-columns:repeat(2,minmax(0,1fr))}.wpb-detail__grid{grid-template-columns:1fr}.wpb-head{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){.wpb-skeleton{animation:none}}

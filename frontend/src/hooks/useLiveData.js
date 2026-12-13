@@ -26,6 +26,7 @@ export function useLiveData() {
   const [forecastDetails, setForecastDetails] = useState({});
   const [lastUpdated, setLastUpdated] = useState(null);
   const [backendDown, setBackendDown] = useState(false);
+  const [dataSource, setDataSource] = useState(null);
   const [featureStatus,setFeatureStatus]=useState({sensors:{available:true},wasteBurn:{available:true}});
   const [loading, setLoading] = useState(true);
 
@@ -41,6 +42,7 @@ export function useLiveData() {
       // The display adapter can retain dated records while the API is busy.
       const live = await fetchLiveStations();
       const valid = live;
+      setDataSource({kind:live.source??'live',fetchedAt:new Date().toISOString(),capturedAt:live.capturedAt??null});
       readingHistory.current=trackReadingChanges(readingHistory.current,valid);
       setReadingChanges(readingHistory.current);
       setStations(valid);
@@ -71,7 +73,7 @@ export function useLiveData() {
         setLastUpdated(live.map(s => s.updated_at).filter(Boolean).sort().at(-1) || null);
       }
 
-      setBackendDown(false);
+      setBackendDown(live.source==='snapshot');
       coreApi('/situation').then(setSituation).catch(()=>{});
 
       // Hotspots depend on live readings, so they refresh every cycle
@@ -105,8 +107,10 @@ export function useLiveData() {
 
   useEffect(() => {
     fetchLiveData(true);
-    const interval = setInterval(() => fetchLiveData(false), REFRESH_MS);
-    return () => clearInterval(interval);
+    const interval = setInterval(() => { if (!document.hidden) fetchLiveData(false); }, REFRESH_MS);
+    const onVisible = () => { if (!document.hidden) fetchLiveData(false); };
+    document.addEventListener('visibilitychange', onVisible);
+    return () => { clearInterval(interval); document.removeEventListener('visibilitychange', onVisible); };
   }, [fetchLiveData]);
 
   const retry = useCallback(() => {
@@ -196,5 +200,6 @@ export function useLiveData() {
     attributionError,
     fetchAttributionFor,
     fetchForecastFor,
+    dataSource,
   };
 }

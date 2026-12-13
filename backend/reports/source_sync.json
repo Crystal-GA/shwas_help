@@ -1,14 +1,14 @@
 {
-  "worker_pid": 29240,
+  "worker_pid": 21728,
   "watch_mode": false,
-  "completed_at_utc": "2026-12-13T09:47:34.156045Z",
+  "completed_at_utc": "2026-12-13T17:50:46.298135Z",
   "primary_source": "openaq",
   "phase": "completed",
   "native_hourly_collection": {
     "requested_stations": 22,
     "requested_feeds": 170,
-    "new_hours": 319,
-    "unchanged_hours": 9742,
+    "new_hours": 296,
+    "unchanged_hours": 9629,
     "successful_feeds": 170,
     "catchup_pending": 0,
     "failures": []
@@ -190,11 +190,6 @@
   },
   "weather_collection": [
     {
-      "initialization": "2026-12-12 12:00:00",
-      "status": "unavailable",
-      "error": "Incomplete current-to-24h forecast fields"
-    },
-    {
       "initialization": "2026-12-12 18:00:00",
       "run_id": 17,
       "status": "already_received"
@@ -206,8 +201,13 @@
     },
     {
       "initialization": "2026-12-13 06:00:00",
+      "run_id": 19,
+      "status": "already_received"
+    },
+    {
+      "initialization": "2026-12-13 12:00:00",
       "status": "unavailable",
-      "error": "weather_model_run_unavailable"
+      "error": "Incomplete current-to-24h forecast fields"
     }
   ],
   "cpcb": {
@@ -215,21 +215,21 @@
     "error_type": "TimeoutError"
   },
   "verified_quarter_collection": {
-    "inserted_quarters": 244,
-    "unchanged_quarters": 14490,
+    "inserted_quarters": 255,
+    "unchanged_quarters": 14635,
     "failed_feeds": 0,
-    "live_policy_id": 1827,
+    "live_policy_id": 2052,
     "hourly_rows": 4599
   },
   "live_reconciliation": {
     "stations": 22,
     "totals": {
       "expected_hours": 16320,
-      "recorded_hours": 13448,
-      "missing_hours": 2872,
+      "recorded_hours": 13460,
+      "missing_hours": 2860,
       "null_value_hours": 0,
-      "native_strict_hours": 10131,
-      "unresolved_mass_hours": 1827
+      "native_strict_hours": 10193,
+      "unresolved_mass_hours": 1831
     }
   },
   "next_poll_minutes": null

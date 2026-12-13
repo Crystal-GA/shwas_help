@@ -16,8 +16,8 @@ import './components/ShwasMap.css';
 import TopBar from './components/TopBar';
 import LeftPanel, { Legend } from './components/LeftPanel';
 import RightPanel from './components/RightPanel';
-import ShwasMap from './components/ShwasMap';
-const WardOperations = React.lazy(() => import('./components/WardOperations'));
+const WardPriorityBoard = React.lazy(() => import('./components/WardPriorityBoard'));
+const ShwasMap = React.lazy(() => import('./components/ShwasMap'));
 const LocalityReport = React.lazy(() => import('./components/LocalityReport'));
 
 import { getCategory } from './utils/aqi';
@@ -34,8 +34,8 @@ const DEFAULT_LAYERS = {
   population: false,
   slums: false,
   windFires: false,
-  hotspots: true,
-  sensors: true,
+  hotspots: false,
+  sensors: false,
   wasteBurn: false,
 };
 
@@ -84,6 +84,7 @@ export default function App() {
     allForecasts,
     forecastDetails,
     lastUpdated,
+    dataSource,
     backendDown,
     loading,
     retry,
@@ -211,11 +212,11 @@ export default function App() {
     ? forecastLoadingId === selectedStation.id && !stationForecast
     : pointForecastLoading;
 
-  if (view === 'operations') return <div className="app"><TopBar lastUpdated={lastUpdated} view={view} onNavigate={setView}/><React.Suspense fallback={<main>Loading ward operations…</main>}><WardOperations/></React.Suspense></div>;
+  if (view === 'operations') return <div className="app"><TopBar lastUpdated={lastUpdated} dataSource={dataSource} view={view} onNavigate={setView}/><React.Suspense fallback={<main className="wpb"><div className="wpb-skeleton"/></main>}><WardPriorityBoard wards={exposure?.wards ?? []} stations={stations} lastUpdated={lastUpdated} loading={loading}/></React.Suspense></div>;
 
   if (view === 'report') return (
     <div className="app">
-      <TopBar lastUpdated={lastUpdated} view={view} onNavigate={setView} />
+      <TopBar lastUpdated={lastUpdated} dataSource={dataSource} view={view} onNavigate={setView} />
       <React.Suspense fallback={<main className="loc-report"><div className="loc-report__skeleton" /></main>}>
         <LocalityReport
           wards={exposure?.wards ?? []}
@@ -230,7 +231,7 @@ export default function App() {
 
   return (
     <div className="app">
-      <TopBar lastUpdated={lastUpdated} view={view} onNavigate={setView} />
+      <TopBar lastUpdated={lastUpdated} dataSource={dataSource} view={view} onNavigate={setView} />
 
       {/* Backend-unreachable banner */}
       {backendDown && (
@@ -268,6 +269,7 @@ export default function App() {
 
         {/* Map + overlays */}
         <main className="app__map" aria-label="Mumbai AQI map">
+          <React.Suspense fallback={<div role="status">Loading map…</div>}>
           <ShwasMap
             wardAqi={wardAqi}
             layers={effectiveLayers}
@@ -288,6 +290,8 @@ export default function App() {
             sensorSites={sensorSites}
             wasteBurning={wasteBurning}
           />
+          </React.Suspense>
+          
 
 
           <Legend />

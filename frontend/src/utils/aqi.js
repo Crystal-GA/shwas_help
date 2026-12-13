@@ -17,6 +17,27 @@ export function getAQIColor(aqi) {
   return getCategory(aqi).color;
 }
 
+
+export const AQI_RAMP = [
+  [0, '#3E9C78'], [50, '#3E9C78'], [100, '#A3B94F'], [150, '#E0B341'],
+  [200, '#E8913A'], [300, '#D9602F'], [400, '#C4483F'], [500, '#7A2E3A'],
+];
+const hexToRgb = hex => [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16));
+const rgbToHex = rgb => '#' + rgb.map(v => Math.round(v).toString(16).padStart(2, '0')).join('');
+export function getAQIColorSmooth(aqi) {
+  if (!Number.isFinite(aqi)) return '#87958F';
+  const v = Math.max(0, Math.min(500, aqi));
+  for (let i = 1; i < AQI_RAMP.length; i++) {
+    const [hi, hiColor] = AQI_RAMP[i];
+    if (v <= hi) {
+      const [lo, loColor] = AQI_RAMP[i - 1];
+      const t = hi === lo ? 1 : (v - lo) / (hi - lo);
+      const a = hexToRgb(loColor), b = hexToRgb(hiColor);
+      return rgbToHex(a.map((c, k) => c + (b[k] - c) * t));
+    }
+  }
+  return AQI_RAMP.at(-1)[1];
+}
 // ── CPCB sub-index breakpoints (same table as backend/app/aqi/breakpoints.py)
 // Each band: [concLow, concHigh, indexLow, indexHigh]
 const BREAKPOINTS = {
