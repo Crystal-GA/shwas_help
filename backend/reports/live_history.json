@@ -1,11 +1,11 @@
 {
-  "start_utc": "2026-12-09T08:30:00",
-  "end_exclusive_utc": "2026-12-13T08:30:00",
+  "start_utc": "2026-12-09T09:30:00",
+  "end_exclusive_utc": "2026-12-13T09:30:00",
   "stations": [
     {
       "location_id": 6945,
       "station": "Kurla, Mumbai - MPCB",
-      "native_policy_id": 1783,
+      "native_policy_id": 1828,
       "feeds": [
         {
           "parameter": "co",
@@ -15,8 +15,8 @@
           "recorded_hours": 0,
           "longest_missing_runs": [
             {
-              "start_utc": "2026-12-09T08:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-09T09:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 96
             }
           ],
@@ -35,7 +35,7 @@
           "upstream_sensor_id": 12235830,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 83,
+          "recorded_hours": 85,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -43,24 +43,24 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-09T08:30:00",
+              "start_utc": "2026-12-09T09:30:00",
               "end_exclusive_utc": "2026-12-09T12:30:00",
-              "hours": 4
+              "hours": 3
             },
             {
-              "start_utc": "2026-12-13T05:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 3
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
             }
           ],
           "first_recorded_start_utc": "2026-12-09T12:30:00",
-          "last_recorded_end_utc": "2026-12-13T05:30:00",
-          "missing_hours": 13,
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 11,
           "null_value_hours": 0,
-          "native_strict_hours": 44,
+          "native_strict_hours": 46,
           "unresolved_mass_hours": 0,
           "flags": {
-            "missing_hour": 13,
+            "missing_hour": 11,
             "provider_flagged": 32,
             "partial_hour": 12
           }
@@ -70,7 +70,7 @@
           "upstream_sensor_id": 12235831,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 83,
+          "recorded_hours": 85,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -78,24 +78,24 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-09T08:30:00",
+              "start_utc": "2026-12-09T09:30:00",
               "end_exclusive_utc": "2026-12-09T12:30:00",
-              "hours": 4
+              "hours": 3
             },
             {
-              "start_utc": "2026-12-13T05:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 3
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
             }
           ],
           "first_recorded_start_utc": "2026-12-09T12:30:00",
-          "last_recorded_end_utc": "2026-12-13T05:30:00",
-          "missing_hours": 13,
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 11,
           "null_value_hours": 0,
-          "native_strict_hours": 44,
+          "native_strict_hours": 46,
           "unresolved_mass_hours": 0,
           "flags": {
-            "missing_hour": 13,
+            "missing_hour": 11,
             "provider_flagged": 32,
             "partial_hour": 12
           }
@@ -105,7 +105,7 @@
           "upstream_sensor_id": 14340922,
           "reported_unit": "ppb",
           "expected_hours": 96,
-          "recorded_hours": 83,
+          "recorded_hours": 85,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -113,24 +113,24 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-09T08:30:00",
+              "start_utc": "2026-12-09T09:30:00",
               "end_exclusive_utc": "2026-12-09T12:30:00",
-              "hours": 4
+              "hours": 3
             },
             {
-              "start_utc": "2026-12-13T05:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 3
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
             }
           ],
           "first_recorded_start_utc": "2026-12-09T12:30:00",
-          "last_recorded_end_utc": "2026-12-13T05:30:00",
-          "missing_hours": 13,
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 11,
           "null_value_hours": 0,
-          "native_strict_hours": 44,
-          "unresolved_mass_hours": 83,
+          "native_strict_hours": 46,
+          "unresolved_mass_hours": 85,
           "flags": {
-            "missing_hour": 13,
+            "missing_hour": 11,
             "provider_flagged": 32,
             "partial_hour": 12
           }
@@ -140,7 +140,7 @@
           "upstream_sensor_id": 12235832,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 83,
+          "recorded_hours": 85,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -148,24 +148,24 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-09T08:30:00",
+              "start_utc": "2026-12-09T09:30:00",
               "end_exclusive_utc": "2026-12-09T12:30:00",
-              "hours": 4
+              "hours": 3
             },
             {
-              "start_utc": "2026-12-13T05:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 3
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
             }
           ],
           "first_recorded_start_utc": "2026-12-09T12:30:00",
-          "last_recorded_end_utc": "2026-12-13T05:30:00",
-          "missing_hours": 13,
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 11,
           "null_value_hours": 0,
-          "native_strict_hours": 65,
+          "native_strict_hours": 67,
           "unresolved_mass_hours": 0,
           "flags": {
-            "missing_hour": 13,
+            "missing_hour": 11,
             "partial_hour": 18
           }
         },
@@ -174,7 +174,7 @@
           "upstream_sensor_id": 12235833,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 83,
+          "recorded_hours": 85,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -182,24 +182,24 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-09T08:30:00",
+              "start_utc": "2026-12-09T09:30:00",
               "end_exclusive_utc": "2026-12-09T12:30:00",
-              "hours": 4
+              "hours": 3
             },
             {
-              "start_utc": "2026-12-13T05:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 3
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
             }
           ],
           "first_recorded_start_utc": "2026-12-09T12:30:00",
-          "last_recorded_end_utc": "2026-12-13T05:30:00",
-          "missing_hours": 13,
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 11,
           "null_value_hours": 0,
-          "native_strict_hours": 67,
+          "native_strict_hours": 69,
           "unresolved_mass_hours": 0,
           "flags": {
-            "missing_hour": 13,
+            "missing_hour": 11,
             "partial_hour": 16
           }
         },
@@ -208,7 +208,7 @@
           "upstream_sensor_id": 12235834,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 83,
+          "recorded_hours": 85,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -216,24 +216,24 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-09T08:30:00",
+              "start_utc": "2026-12-09T09:30:00",
               "end_exclusive_utc": "2026-12-09T12:30:00",
-              "hours": 4
+              "hours": 3
             },
             {
-              "start_utc": "2026-12-13T05:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 3
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
             }
           ],
           "first_recorded_start_utc": "2026-12-09T12:30:00",
-          "last_recorded_end_utc": "2026-12-13T05:30:00",
-          "missing_hours": 13,
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 11,
           "null_value_hours": 0,
-          "native_strict_hours": 74,
+          "native_strict_hours": 76,
           "unresolved_mass_hours": 0,
           "flags": {
-            "missing_hour": 13,
+            "missing_hour": 11,
             "partial_hour": 9
           }
         },
@@ -242,7 +242,7 @@
           "upstream_sensor_id": 12289836,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 83,
+          "recorded_hours": 85,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -250,40 +250,40 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-09T08:30:00",
+              "start_utc": "2026-12-09T09:30:00",
               "end_exclusive_utc": "2026-12-09T12:30:00",
-              "hours": 4
+              "hours": 3
             },
             {
-              "start_utc": "2026-12-13T05:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 3
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
             }
           ],
           "first_recorded_start_utc": "2026-12-09T12:30:00",
-          "last_recorded_end_utc": "2026-12-13T05:30:00",
-          "missing_hours": 13,
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 11,
           "null_value_hours": 0,
-          "native_strict_hours": 67,
+          "native_strict_hours": 69,
           "unresolved_mass_hours": 0,
           "flags": {
-            "missing_hour": 13,
+            "missing_hour": 11,
             "partial_hour": 16
           }
         }
       ],
       "selection": {
-        "policy_id": 1784,
+        "policy_id": 1829,
         "inserted": 768,
         "unchanged": 0,
         "source_counts": {
-          "unavailable": 173,
+          "unavailable": 166,
           "openaq_native_hourly": 96,
-          "openaq_reconstructed": 499
+          "openaq_reconstructed": 506
         }
       },
       "aqi": {
-        "run_id": 885,
+        "run_id": 907,
         "new_pollutant_windows": 511,
         "new_station_results": 73
       },
@@ -294,14 +294,14 @@
     {
       "location_id": 3409482,
       "station": "Bandra Kurla Complex, Mumbai - MPCB",
-      "native_policy_id": 1785,
+      "native_policy_id": 1830,
       "feeds": [
         {
           "parameter": "co",
           "upstream_sensor_id": 12238370,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 81,
+          "recorded_hours": 82,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -314,13 +314,13 @@
               "hours": 3
             },
             {
-              "start_utc": "2026-12-13T05:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 3
-            },
-            {
               "start_utc": "2026-12-10T08:30:00",
               "end_exclusive_utc": "2026-12-10T10:30:00",
+              "hours": 2
+            },
+            {
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -329,16 +329,16 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T05:30:00",
-          "missing_hours": 15,
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 14,
           "null_value_hours": 0,
-          "native_strict_hours": 56,
+          "native_strict_hours": 57,
           "unresolved_mass_hours": 0,
           "flags": {
             "partial_hour": 19,
-            "suspect_flatline_12h": 8,
-            "missing_hour": 15
+            "missing_hour": 14,
+            "suspect_flatline_12h": 7
           }
         },
         {
@@ -346,7 +346,7 @@
           "upstream_sensor_id": 12238371,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 80,
+          "recorded_hours": 81,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -364,9 +364,9 @@
               "hours": 3
             },
             {
-              "start_utc": "2026-12-13T05:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 3
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
             },
             {
               "start_utc": "2026-12-09T20:30:00",
@@ -374,15 +374,15 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T05:30:00",
-          "missing_hours": 16,
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 15,
           "null_value_hours": 0,
-          "native_strict_hours": 60,
+          "native_strict_hours": 61,
           "unresolved_mass_hours": 0,
           "flags": {
             "partial_hour": 20,
-            "missing_hour": 16
+            "missing_hour": 15
           }
         },
         {
@@ -390,7 +390,7 @@
           "upstream_sensor_id": 12238372,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 80,
+          "recorded_hours": 81,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -408,9 +408,9 @@
               "hours": 3
             },
             {
-              "start_utc": "2026-12-13T05:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 3
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
             },
             {
               "start_utc": "2026-12-09T20:30:00",
@@ -418,15 +418,15 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T05:30:00",
-          "missing_hours": 16,
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 15,
           "null_value_hours": 0,
-          "native_strict_hours": 60,
+          "native_strict_hours": 61,
           "unresolved_mass_hours": 0,
           "flags": {
             "partial_hour": 20,
-            "missing_hour": 16
+            "missing_hour": 15
           }
         },
         {
@@ -434,7 +434,7 @@
           "upstream_sensor_id": 14341573,
           "reported_unit": "ppb",
           "expected_hours": 96,
-          "recorded_hours": 80,
+          "recorded_hours": 81,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -452,9 +452,9 @@
               "hours": 3
             },
             {
-              "start_utc": "2026-12-13T05:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 3
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
             },
             {
               "start_utc": "2026-12-09T20:30:00",
@@ -462,15 +462,15 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T05:30:00",
-          "missing_hours": 16,
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 15,
           "null_value_hours": 0,
-          "native_strict_hours": 61,
-          "unresolved_mass_hours": 80,
+          "native_strict_hours": 62,
+          "unresolved_mass_hours": 81,
           "flags": {
             "partial_hour": 19,
-            "missing_hour": 16
+            "missing_hour": 15
           }
         },
         {
@@ -478,7 +478,7 @@
           "upstream_sensor_id": 12238373,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 81,
+          "recorded_hours": 82,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -491,13 +491,13 @@
               "hours": 3
             },
             {
-              "start_utc": "2026-12-13T05:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 3
-            },
-            {
               "start_utc": "2026-12-10T08:30:00",
               "end_exclusive_utc": "2026-12-10T10:30:00",
+              "hours": 2
+            },
+            {
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -506,15 +506,15 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T05:30:00",
-          "missing_hours": 15,
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 14,
           "null_value_hours": 0,
-          "native_strict_hours": 62,
+          "native_strict_hours": 63,
           "unresolved_mass_hours": 0,
           "flags": {
             "partial_hour": 19,
-            "missing_hour": 15
+            "missing_hour": 14
           }
         },
         {
@@ -522,7 +522,7 @@
           "upstream_sensor_id": 12238374,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 81,
+          "recorded_hours": 82,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -535,13 +535,13 @@
               "hours": 3
             },
             {
-              "start_utc": "2026-12-13T05:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 3
-            },
-            {
               "start_utc": "2026-12-10T08:30:00",
               "end_exclusive_utc": "2026-12-10T10:30:00",
+              "hours": 2
+            },
+            {
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -550,15 +550,15 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T05:30:00",
-          "missing_hours": 15,
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 14,
           "null_value_hours": 0,
-          "native_strict_hours": 62,
+          "native_strict_hours": 63,
           "unresolved_mass_hours": 0,
           "flags": {
             "partial_hour": 19,
-            "missing_hour": 15
+            "missing_hour": 14
           }
         },
         {
@@ -584,8 +584,8 @@
               "hours": 2
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -594,8 +594,8 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 14,
           "null_value_hours": 0,
           "native_strict_hours": 63,
@@ -628,8 +628,8 @@
               "hours": 3
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -638,8 +638,8 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 15,
           "null_value_hours": 0,
           "native_strict_hours": 62,
@@ -651,17 +651,17 @@
         }
       ],
       "selection": {
-        "policy_id": 1786,
+        "policy_id": 1831,
         "inserted": 768,
         "unchanged": 0,
         "source_counts": {
-          "openaq_native_hourly": 18,
-          "openaq_reconstructed": 642,
+          "openaq_native_hourly": 17,
+          "openaq_reconstructed": 643,
           "unavailable": 108
         }
       },
       "aqi": {
-        "run_id": 886,
+        "run_id": 908,
         "new_pollutant_windows": 511,
         "new_station_results": 73
       },
@@ -673,7 +673,7 @@
     {
       "location_id": 6927,
       "station": "Colaba, Mumbai - MPCB",
-      "native_policy_id": 1787,
+      "native_policy_id": 1832,
       "feeds": [
         {
           "parameter": "co",
@@ -683,8 +683,8 @@
           "recorded_hours": 0,
           "longest_missing_runs": [
             {
-              "start_utc": "2026-12-09T08:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-09T09:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 96
             }
           ],
@@ -711,20 +711,20 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 9,
           "unresolved_mass_hours": 0,
           "flags": {
-            "partial_hour": 10,
-            "provider_flagged": 36,
+            "provider_flagged": 35,
+            "partial_hour": 9,
             "suspect_flatline_12h": 66,
             "missing_hour": 8
           }
@@ -742,20 +742,20 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 9,
           "unresolved_mass_hours": 0,
           "flags": {
-            "partial_hour": 10,
-            "provider_flagged": 36,
+            "provider_flagged": 35,
+            "partial_hour": 9,
             "suspect_flatline_12h": 66,
             "missing_hour": 8
           }
@@ -773,21 +773,21 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
-          "native_strict_hours": 29,
+          "native_strict_hours": 30,
           "unresolved_mass_hours": 88,
           "flags": {
-            "partial_hour": 10,
-            "provider_flagged": 36,
-            "suspect_flatline_12h": 45,
+            "provider_flagged": 35,
+            "partial_hour": 9,
+            "suspect_flatline_12h": 44,
             "missing_hour": 8
           }
         },
@@ -799,8 +799,8 @@
           "recorded_hours": 0,
           "longest_missing_runs": [
             {
-              "start_utc": "2026-12-09T08:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-09T09:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 96
             }
           ],
@@ -827,19 +827,19 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
-          "native_strict_hours": 78,
+          "native_strict_hours": 79,
           "unresolved_mass_hours": 0,
           "flags": {
-            "partial_hour": 10,
+            "partial_hour": 9,
             "missing_hour": 8
           }
         },
@@ -856,19 +856,19 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
-          "native_strict_hours": 78,
+          "native_strict_hours": 79,
           "unresolved_mass_hours": 0,
           "flags": {
-            "partial_hour": 10,
+            "partial_hour": 9,
             "missing_hour": 8
           }
         },
@@ -885,25 +885,25 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
-          "native_strict_hours": 78,
+          "native_strict_hours": 79,
           "unresolved_mass_hours": 0,
           "flags": {
-            "partial_hour": 10,
+            "partial_hour": 9,
             "missing_hour": 8
           }
         }
       ],
       "selection": {
-        "policy_id": 1788,
+        "policy_id": 1833,
         "inserted": 768,
         "unchanged": 0,
         "source_counts": {
@@ -912,7 +912,7 @@
         }
       },
       "aqi": {
-        "run_id": 887,
+        "run_id": 909,
         "new_pollutant_windows": 511,
         "new_station_results": 73
       },
@@ -923,7 +923,7 @@
     {
       "location_id": 6956,
       "station": "Powai, Mumbai - MPCB",
-      "native_policy_id": 1789,
+      "native_policy_id": 1834,
       "feeds": [
         {
           "parameter": "no",
@@ -938,19 +938,19 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
-          "native_strict_hours": 45,
+          "native_strict_hours": 46,
           "unresolved_mass_hours": 0,
           "flags": {
-            "provider_flagged": 36,
+            "provider_flagged": 35,
             "partial_hour": 8,
             "missing_hour": 8,
             "suspect_flatline_12h": 4
@@ -969,19 +969,19 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
-          "native_strict_hours": 48,
+          "native_strict_hours": 49,
           "unresolved_mass_hours": 0,
           "flags": {
-            "provider_flagged": 36,
+            "provider_flagged": 35,
             "partial_hour": 8,
             "missing_hour": 8
           }
@@ -999,19 +999,19 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
-          "native_strict_hours": 48,
+          "native_strict_hours": 49,
           "unresolved_mass_hours": 88,
           "flags": {
-            "provider_flagged": 36,
+            "provider_flagged": 35,
             "partial_hour": 8,
             "missing_hour": 8
           }
@@ -1021,12 +1021,12 @@
           "upstream_sensor_id": 12235894,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 38,
+          "recorded_hours": 37,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-11T20:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 36
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 37
             },
             {
               "start_utc": "2026-12-10T08:30:00",
@@ -1034,15 +1034,15 @@
               "hours": 22
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
           "last_recorded_end_utc": "2026-12-11T20:30:00",
-          "missing_hours": 58,
+          "missing_hours": 59,
           "null_value_hours": 0,
-          "native_strict_hours": 32,
+          "native_strict_hours": 31,
           "unresolved_mass_hours": 0,
           "flags": {
             "partial_hour": 6,
-            "missing_hour": 58
+            "missing_hour": 59
           }
         },
         {
@@ -1058,13 +1058,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 80,
@@ -1087,13 +1087,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 80,
@@ -1116,13 +1116,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 80,
@@ -1134,16 +1134,16 @@
         }
       ],
       "selection": {
-        "policy_id": 1790,
+        "policy_id": 1835,
         "inserted": 672,
         "unchanged": 0,
         "source_counts": {
-          "openaq_native_hourly": 566,
-          "unavailable": 106
+          "openaq_native_hourly": 565,
+          "unavailable": 107
         }
       },
       "aqi": {
-        "run_id": 888,
+        "run_id": 910,
         "new_pollutant_windows": 511,
         "new_station_results": 73
       },
@@ -1154,7 +1154,7 @@
     {
       "location_id": 6959,
       "station": "Siddharth Nagar-Worli, Mumbai - IITM",
-      "native_policy_id": 1791,
+      "native_policy_id": 1836,
       "feeds": [
         {
           "parameter": "co",
@@ -1169,20 +1169,20 @@
               "hours": 10
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 12,
           "null_value_hours": 0,
-          "native_strict_hours": 63,
+          "native_strict_hours": 62,
           "unresolved_mass_hours": 0,
           "flags": {
             "partial_hour": 16,
-            "suspect_flatline_12h": 7,
+            "suspect_flatline_12h": 8,
             "missing_hour": 12
           }
         },
@@ -1204,13 +1204,13 @@
               "hours": 10
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 26,
           "null_value_hours": 0,
           "native_strict_hours": 55,
@@ -1243,13 +1243,13 @@
               "hours": 2
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 28,
           "null_value_hours": 0,
           "native_strict_hours": 50,
@@ -1272,13 +1272,13 @@
               "hours": 11
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 13,
           "null_value_hours": 0,
           "native_strict_hours": 69,
@@ -1307,13 +1307,13 @@
               "hours": 10
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 27,
           "null_value_hours": 0,
           "native_strict_hours": 56,
@@ -1341,8 +1341,8 @@
               "hours": 10
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -1351,8 +1351,8 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 27,
           "null_value_hours": 0,
           "native_strict_hours": 53,
@@ -1380,8 +1380,8 @@
               "hours": 10
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -1390,8 +1390,8 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 27,
           "null_value_hours": 0,
           "native_strict_hours": 52,
@@ -1403,7 +1403,7 @@
         }
       ],
       "selection": {
-        "policy_id": 1792,
+        "policy_id": 1837,
         "inserted": 672,
         "unchanged": 0,
         "source_counts": {
@@ -1412,7 +1412,7 @@
         }
       },
       "aqi": {
-        "run_id": 889,
+        "run_id": 911,
         "new_pollutant_windows": 511,
         "new_station_results": 73
       },
@@ -1424,7 +1424,7 @@
     {
       "location_id": 6965,
       "station": "Borivali East, Mumbai - MPCB",
-      "native_policy_id": 1793,
+      "native_policy_id": 1838,
       "feeds": [
         {
           "parameter": "co",
@@ -1439,13 +1439,13 @@
               "hours": 29
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 31,
           "null_value_hours": 0,
           "native_strict_hours": 49,
@@ -1468,19 +1468,19 @@
               "hours": 29
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 31,
           "null_value_hours": 0,
           "native_strict_hours": 10,
           "unresolved_mass_hours": 0,
           "flags": {
-            "provider_flagged": 16,
+            "provider_flagged": 15,
             "partial_hour": 11,
             "suspect_flatline_12h": 43,
             "missing_hour": 31
@@ -1499,19 +1499,19 @@
               "hours": 29
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 31,
           "null_value_hours": 0,
           "native_strict_hours": 10,
           "unresolved_mass_hours": 0,
           "flags": {
-            "provider_flagged": 16,
+            "provider_flagged": 15,
             "partial_hour": 11,
             "suspect_flatline_12h": 43,
             "missing_hour": 31
@@ -1530,19 +1530,19 @@
               "hours": 29
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 31,
           "null_value_hours": 0,
           "native_strict_hours": 10,
           "unresolved_mass_hours": 65,
           "flags": {
-            "provider_flagged": 16,
+            "provider_flagged": 15,
             "partial_hour": 11,
             "suspect_flatline_12h": 43,
             "missing_hour": 31
@@ -1561,13 +1561,13 @@
               "hours": 29
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 31,
           "null_value_hours": 0,
           "native_strict_hours": 52,
@@ -1590,13 +1590,13 @@
               "hours": 29
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 31,
           "null_value_hours": 0,
           "native_strict_hours": 56,
@@ -1619,13 +1619,13 @@
               "hours": 29
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 31,
           "null_value_hours": 0,
           "native_strict_hours": 52,
@@ -1637,7 +1637,7 @@
         }
       ],
       "selection": {
-        "policy_id": 1794,
+        "policy_id": 1839,
         "inserted": 672,
         "unchanged": 0,
         "source_counts": {
@@ -1646,19 +1646,19 @@
         }
       },
       "aqi": {
-        "run_id": 890,
+        "run_id": 912,
         "new_pollutant_windows": 511,
         "new_station_results": 73
       },
       "aqi_status_counts": {
-        "insufficient_data": 41,
-        "calculated": 32
+        "insufficient_data": 40,
+        "calculated": 33
       }
     },
     {
       "location_id": 6967,
       "station": "Sion, Mumbai - MPCB",
-      "native_policy_id": 1795,
+      "native_policy_id": 1840,
       "feeds": [
         {
           "parameter": "co",
@@ -1673,13 +1673,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 79,
@@ -1702,19 +1702,19 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
-          "native_strict_hours": 48,
+          "native_strict_hours": 49,
           "unresolved_mass_hours": 0,
           "flags": {
-            "provider_flagged": 36,
+            "provider_flagged": 35,
             "partial_hour": 9,
             "missing_hour": 8
           }
@@ -1732,19 +1732,19 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
-          "native_strict_hours": 48,
+          "native_strict_hours": 49,
           "unresolved_mass_hours": 0,
           "flags": {
-            "provider_flagged": 36,
+            "provider_flagged": 35,
             "partial_hour": 9,
             "missing_hour": 8
           }
@@ -1762,19 +1762,19 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
-          "native_strict_hours": 48,
+          "native_strict_hours": 49,
           "unresolved_mass_hours": 88,
           "flags": {
-            "provider_flagged": 36,
+            "provider_flagged": 35,
             "partial_hour": 9,
             "missing_hour": 8
           }
@@ -1784,12 +1784,12 @@
           "upstream_sensor_id": 12243929,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 42,
+          "recorded_hours": 41,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-11T08:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 48
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 49
             },
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -1797,15 +1797,15 @@
               "hours": 6
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
           "last_recorded_end_utc": "2026-12-11T08:30:00",
-          "missing_hours": 54,
+          "missing_hours": 55,
           "null_value_hours": 0,
-          "native_strict_hours": 37,
+          "native_strict_hours": 36,
           "unresolved_mass_hours": 0,
           "flags": {
             "partial_hour": 5,
-            "missing_hour": 54
+            "missing_hour": 55
           }
         },
         {
@@ -1813,12 +1813,12 @@
           "upstream_sensor_id": 12243930,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 42,
+          "recorded_hours": 41,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-11T08:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 48
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 49
             },
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -1826,15 +1826,15 @@
               "hours": 6
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
           "last_recorded_end_utc": "2026-12-11T08:30:00",
-          "missing_hours": 54,
+          "missing_hours": 55,
           "null_value_hours": 0,
-          "native_strict_hours": 37,
+          "native_strict_hours": 36,
           "unresolved_mass_hours": 0,
           "flags": {
             "partial_hour": 5,
-            "missing_hour": 54
+            "missing_hour": 55
           }
         },
         {
@@ -1850,13 +1850,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 79,
@@ -1868,35 +1868,35 @@
         }
       ],
       "selection": {
-        "policy_id": 1796,
+        "policy_id": 1841,
         "inserted": 672,
         "unchanged": 0,
         "source_counts": {
-          "openaq_native_hourly": 524,
-          "unavailable": 148
+          "openaq_native_hourly": 522,
+          "unavailable": 150
         }
       },
       "aqi": {
-        "run_id": 891,
+        "run_id": 913,
         "new_pollutant_windows": 511,
         "new_station_results": 73
       },
       "aqi_status_counts": {
-        "calculated": 23,
-        "insufficient_data": 50
+        "calculated": 22,
+        "insufficient_data": 51
       }
     },
     {
       "location_id": 11606,
       "station": "Borivali East, Mumbai - IITM",
-      "native_policy_id": 1797,
+      "native_policy_id": 1842,
       "feeds": [
         {
           "parameter": "co",
           "upstream_sensor_id": 12236413,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 87,
+          "recorded_hours": 88,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -1904,20 +1904,20 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T05:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 3
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T05:30:00",
-          "missing_hours": 9,
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 8,
           "null_value_hours": 0,
-          "native_strict_hours": 75,
+          "native_strict_hours": 76,
           "unresolved_mass_hours": 0,
           "flags": {
             "partial_hour": 12,
-            "missing_hour": 9
+            "missing_hour": 8
           }
         },
         {
@@ -1925,7 +1925,7 @@
           "upstream_sensor_id": 12236414,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 87,
+          "recorded_hours": 88,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -1933,20 +1933,20 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T05:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 3
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T05:30:00",
-          "missing_hours": 9,
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 8,
           "null_value_hours": 0,
-          "native_strict_hours": 78,
+          "native_strict_hours": 79,
           "unresolved_mass_hours": 0,
           "flags": {
             "partial_hour": 9,
-            "missing_hour": 9
+            "missing_hour": 8
           }
         },
         {
@@ -1954,7 +1954,7 @@
           "upstream_sensor_id": 12236415,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 87,
+          "recorded_hours": 88,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -1962,20 +1962,20 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T05:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 3
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T05:30:00",
-          "missing_hours": 9,
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 8,
           "null_value_hours": 0,
-          "native_strict_hours": 78,
+          "native_strict_hours": 79,
           "unresolved_mass_hours": 0,
           "flags": {
             "partial_hour": 9,
-            "missing_hour": 9
+            "missing_hour": 8
           }
         },
         {
@@ -1983,7 +1983,7 @@
           "upstream_sensor_id": 14341020,
           "reported_unit": "ppb",
           "expected_hours": 96,
-          "recorded_hours": 87,
+          "recorded_hours": 88,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -1991,20 +1991,20 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T05:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 3
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T05:30:00",
-          "missing_hours": 9,
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 8,
           "null_value_hours": 0,
-          "native_strict_hours": 78,
-          "unresolved_mass_hours": 87,
+          "native_strict_hours": 79,
+          "unresolved_mass_hours": 88,
           "flags": {
             "partial_hour": 9,
-            "missing_hour": 9
+            "missing_hour": 8
           }
         },
         {
@@ -2012,7 +2012,7 @@
           "upstream_sensor_id": 12236416,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 87,
+          "recorded_hours": 88,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -2020,20 +2020,20 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T05:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 3
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T05:30:00",
-          "missing_hours": 9,
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 8,
           "null_value_hours": 0,
-          "native_strict_hours": 78,
+          "native_strict_hours": 79,
           "unresolved_mass_hours": 0,
           "flags": {
             "partial_hour": 9,
-            "missing_hour": 9
+            "missing_hour": 8
           }
         },
         {
@@ -2041,7 +2041,7 @@
           "upstream_sensor_id": 12236417,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 87,
+          "recorded_hours": 88,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -2049,20 +2049,20 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T05:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 3
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T05:30:00",
-          "missing_hours": 9,
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 8,
           "null_value_hours": 0,
-          "native_strict_hours": 78,
+          "native_strict_hours": 79,
           "unresolved_mass_hours": 0,
           "flags": {
             "partial_hour": 9,
-            "missing_hour": 9
+            "missing_hour": 8
           }
         },
         {
@@ -2070,7 +2070,7 @@
           "upstream_sensor_id": 12236418,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 87,
+          "recorded_hours": 88,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -2078,25 +2078,25 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T05:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 3
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T05:30:00",
-          "missing_hours": 9,
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 8,
           "null_value_hours": 0,
-          "native_strict_hours": 78,
+          "native_strict_hours": 79,
           "unresolved_mass_hours": 0,
           "flags": {
             "partial_hour": 9,
-            "missing_hour": 9
+            "missing_hour": 8
           }
         }
       ],
       "selection": {
-        "policy_id": 1798,
+        "policy_id": 1843,
         "inserted": 672,
         "unchanged": 0,
         "source_counts": {
@@ -2105,7 +2105,7 @@
         }
       },
       "aqi": {
-        "run_id": 892,
+        "run_id": 914,
         "new_pollutant_windows": 511,
         "new_station_results": 73
       },
@@ -2116,7 +2116,7 @@
     {
       "location_id": 11611,
       "station": "Malad West, Mumbai - IITM",
-      "native_policy_id": 1799,
+      "native_policy_id": 1844,
       "feeds": [
         {
           "parameter": "co",
@@ -2131,13 +2131,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 73,
@@ -2160,13 +2160,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 73,
@@ -2189,13 +2189,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 73,
@@ -2218,13 +2218,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 78,
@@ -2247,13 +2247,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 72,
@@ -2276,8 +2276,8 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -2286,8 +2286,8 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 9,
           "null_value_hours": 0,
           "native_strict_hours": 76,
@@ -2310,8 +2310,8 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -2320,8 +2320,8 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 9,
           "null_value_hours": 0,
           "native_strict_hours": 76,
@@ -2349,8 +2349,8 @@
               "hours": 5
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -2359,8 +2359,8 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 14,
           "null_value_hours": 0,
           "native_strict_hours": 64,
@@ -2372,7 +2372,7 @@
         }
       ],
       "selection": {
-        "policy_id": 1800,
+        "policy_id": 1845,
         "inserted": 768,
         "unchanged": 0,
         "source_counts": {
@@ -2382,7 +2382,7 @@
         }
       },
       "aqi": {
-        "run_id": 893,
+        "run_id": 915,
         "new_pollutant_windows": 511,
         "new_station_results": 73
       },
@@ -2393,14 +2393,14 @@
     {
       "location_id": 12024,
       "station": "Chakala-Andheri East, Mumbai - IITM",
-      "native_policy_id": 1801,
+      "native_policy_id": 1846,
       "feeds": [
         {
           "parameter": "co",
           "upstream_sensor_id": 12236406,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 87,
+          "recorded_hours": 88,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -2408,109 +2408,26 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
-            },
-            {
-              "start_utc": "2026-12-09T08:30:00",
-              "end_exclusive_utc": "2026-12-09T09:30:00",
-              "hours": 1
             }
           ],
           "first_recorded_start_utc": "2026-12-09T09:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
-          "missing_hours": 9,
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 8,
           "null_value_hours": 0,
-          "native_strict_hours": 68,
+          "native_strict_hours": 69,
           "unresolved_mass_hours": 0,
           "flags": {
-            "missing_hour": 9,
-            "partial_hour": 19
+            "partial_hour": 19,
+            "missing_hour": 8
           }
         },
         {
           "parameter": "no",
           "upstream_sensor_id": 12236407,
           "reported_unit": "\u00b5g/m\u00b3",
-          "expected_hours": 96,
-          "recorded_hours": 84,
-          "longest_missing_runs": [
-            {
-              "start_utc": "2026-12-10T18:30:00",
-              "end_exclusive_utc": "2026-12-11T00:30:00",
-              "hours": 6
-            },
-            {
-              "start_utc": "2026-12-09T08:30:00",
-              "end_exclusive_utc": "2026-12-09T10:30:00",
-              "hours": 2
-            },
-            {
-              "start_utc": "2026-12-10T11:30:00",
-              "end_exclusive_utc": "2026-12-10T13:30:00",
-              "hours": 2
-            },
-            {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 2
-            }
-          ],
-          "first_recorded_start_utc": "2026-12-09T10:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
-          "missing_hours": 12,
-          "null_value_hours": 0,
-          "native_strict_hours": 71,
-          "unresolved_mass_hours": 0,
-          "flags": {
-            "missing_hour": 12,
-            "partial_hour": 13
-          }
-        },
-        {
-          "parameter": "no2",
-          "upstream_sensor_id": 12236408,
-          "reported_unit": "\u00b5g/m\u00b3",
-          "expected_hours": 96,
-          "recorded_hours": 84,
-          "longest_missing_runs": [
-            {
-              "start_utc": "2026-12-10T18:30:00",
-              "end_exclusive_utc": "2026-12-11T00:30:00",
-              "hours": 6
-            },
-            {
-              "start_utc": "2026-12-09T08:30:00",
-              "end_exclusive_utc": "2026-12-09T10:30:00",
-              "hours": 2
-            },
-            {
-              "start_utc": "2026-12-10T11:30:00",
-              "end_exclusive_utc": "2026-12-10T13:30:00",
-              "hours": 2
-            },
-            {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 2
-            }
-          ],
-          "first_recorded_start_utc": "2026-12-09T10:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
-          "missing_hours": 12,
-          "null_value_hours": 0,
-          "native_strict_hours": 71,
-          "unresolved_mass_hours": 0,
-          "flags": {
-            "missing_hour": 12,
-            "partial_hour": 13
-          }
-        },
-        {
-          "parameter": "nox",
-          "upstream_sensor_id": 14341017,
-          "reported_unit": "ppb",
           "expected_hours": 96,
           "recorded_hours": 85,
           "longest_missing_runs": [
@@ -2525,33 +2442,33 @@
               "hours": 2
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
-              "start_utc": "2026-12-09T08:30:00",
-              "end_exclusive_utc": "2026-12-09T09:30:00",
+              "start_utc": "2026-12-09T09:30:00",
+              "end_exclusive_utc": "2026-12-09T10:30:00",
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T09:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T10:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 11,
           "null_value_hours": 0,
-          "native_strict_hours": 73,
-          "unresolved_mass_hours": 85,
+          "native_strict_hours": 72,
+          "unresolved_mass_hours": 0,
           "flags": {
             "missing_hour": 11,
-            "partial_hour": 12
+            "partial_hour": 13
           }
         },
         {
-          "parameter": "o3",
-          "upstream_sensor_id": 12236409,
+          "parameter": "no2",
+          "upstream_sensor_id": 12236408,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 87,
+          "recorded_hours": 85,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -2559,25 +2476,93 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-10T11:30:00",
+              "end_exclusive_utc": "2026-12-10T13:30:00",
               "hours": 2
             },
             {
-              "start_utc": "2026-12-09T08:30:00",
-              "end_exclusive_utc": "2026-12-09T09:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
+            },
+            {
+              "start_utc": "2026-12-09T09:30:00",
+              "end_exclusive_utc": "2026-12-09T10:30:00",
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T09:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
-          "missing_hours": 9,
+          "first_recorded_start_utc": "2026-12-09T10:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 11,
           "null_value_hours": 0,
           "native_strict_hours": 72,
           "unresolved_mass_hours": 0,
           "flags": {
-            "missing_hour": 9,
-            "partial_hour": 15
+            "missing_hour": 11,
+            "partial_hour": 13
+          }
+        },
+        {
+          "parameter": "nox",
+          "upstream_sensor_id": 14341017,
+          "reported_unit": "ppb",
+          "expected_hours": 96,
+          "recorded_hours": 86,
+          "longest_missing_runs": [
+            {
+              "start_utc": "2026-12-10T18:30:00",
+              "end_exclusive_utc": "2026-12-11T00:30:00",
+              "hours": 6
+            },
+            {
+              "start_utc": "2026-12-10T11:30:00",
+              "end_exclusive_utc": "2026-12-10T13:30:00",
+              "hours": 2
+            },
+            {
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
+            }
+          ],
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 10,
+          "null_value_hours": 0,
+          "native_strict_hours": 74,
+          "unresolved_mass_hours": 86,
+          "flags": {
+            "partial_hour": 12,
+            "missing_hour": 10
+          }
+        },
+        {
+          "parameter": "o3",
+          "upstream_sensor_id": 12236409,
+          "reported_unit": "\u00b5g/m\u00b3",
+          "expected_hours": 96,
+          "recorded_hours": 88,
+          "longest_missing_runs": [
+            {
+              "start_utc": "2026-12-10T18:30:00",
+              "end_exclusive_utc": "2026-12-11T00:30:00",
+              "hours": 6
+            },
+            {
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
+            }
+          ],
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 8,
+          "null_value_hours": 0,
+          "native_strict_hours": 73,
+          "unresolved_mass_hours": 0,
+          "flags": {
+            "partial_hour": 15,
+            "missing_hour": 8
           }
         },
         {
@@ -2585,7 +2570,7 @@
           "upstream_sensor_id": 12442195,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 84,
+          "recorded_hours": 85,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -2598,14 +2583,9 @@
               "hours": 2
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
-            },
-            {
-              "start_utc": "2026-12-09T08:30:00",
-              "end_exclusive_utc": "2026-12-09T09:30:00",
-              "hours": 1
             },
             {
               "start_utc": "2026-12-13T00:30:00",
@@ -2614,14 +2594,14 @@
             }
           ],
           "first_recorded_start_utc": "2026-12-09T09:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
-          "missing_hours": 12,
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 11,
           "null_value_hours": 0,
-          "native_strict_hours": 67,
+          "native_strict_hours": 68,
           "unresolved_mass_hours": 0,
           "flags": {
-            "missing_hour": 12,
-            "partial_hour": 17
+            "partial_hour": 17,
+            "missing_hour": 11
           }
         },
         {
@@ -2629,7 +2609,7 @@
           "upstream_sensor_id": 12442196,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 79,
+          "recorded_hours": 80,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-09T10:30:00",
@@ -2642,14 +2622,9 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
-            },
-            {
-              "start_utc": "2026-12-09T08:30:00",
-              "end_exclusive_utc": "2026-12-09T09:30:00",
-              "hours": 1
             },
             {
               "start_utc": "2026-12-13T00:30:00",
@@ -2658,14 +2633,14 @@
             }
           ],
           "first_recorded_start_utc": "2026-12-09T09:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
-          "missing_hours": 17,
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 16,
           "null_value_hours": 0,
-          "native_strict_hours": 63,
+          "native_strict_hours": 64,
           "unresolved_mass_hours": 0,
           "flags": {
-            "missing_hour": 17,
-            "partial_hour": 16
+            "partial_hour": 16,
+            "missing_hour": 16
           }
         },
         {
@@ -2673,7 +2648,7 @@
           "upstream_sensor_id": 12236411,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 84,
+          "recorded_hours": 85,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -2686,14 +2661,9 @@
               "hours": 2
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
-            },
-            {
-              "start_utc": "2026-12-09T08:30:00",
-              "end_exclusive_utc": "2026-12-09T09:30:00",
-              "hours": 1
             },
             {
               "start_utc": "2026-12-10T02:30:00",
@@ -2702,29 +2672,29 @@
             }
           ],
           "first_recorded_start_utc": "2026-12-09T09:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
-          "missing_hours": 12,
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 11,
           "null_value_hours": 0,
-          "native_strict_hours": 60,
+          "native_strict_hours": 61,
           "unresolved_mass_hours": 0,
           "flags": {
-            "missing_hour": 12,
-            "partial_hour": 24
+            "partial_hour": 24,
+            "missing_hour": 11
           }
         }
       ],
       "selection": {
-        "policy_id": 1802,
+        "policy_id": 1847,
         "inserted": 768,
         "unchanged": 0,
         "source_counts": {
-          "unavailable": 81,
-          "openaq_reconstructed": 684,
+          "openaq_reconstructed": 692,
+          "unavailable": 73,
           "openaq_native_hourly": 3
         }
       },
       "aqi": {
-        "run_id": 894,
+        "run_id": 916,
         "new_pollutant_windows": 511,
         "new_station_results": 73
       },
@@ -2735,7 +2705,7 @@
     {
       "location_id": 12039,
       "station": "Khindipada-Bhandup West, Mumbai - IITM",
-      "native_policy_id": 1803,
+      "native_policy_id": 1848,
       "feeds": [
         {
           "parameter": "co",
@@ -2755,13 +2725,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 18,
           "null_value_hours": 0,
           "native_strict_hours": 70,
@@ -2789,13 +2759,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 18,
           "null_value_hours": 0,
           "native_strict_hours": 70,
@@ -2823,13 +2793,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 18,
           "null_value_hours": 0,
           "native_strict_hours": 70,
@@ -2857,13 +2827,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 18,
           "null_value_hours": 0,
           "native_strict_hours": 70,
@@ -2891,13 +2861,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 18,
           "null_value_hours": 0,
           "native_strict_hours": 70,
@@ -2925,13 +2895,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 18,
           "null_value_hours": 0,
           "native_strict_hours": 70,
@@ -2959,13 +2929,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 18,
           "null_value_hours": 0,
           "native_strict_hours": 70,
@@ -2993,13 +2963,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 18,
           "null_value_hours": 0,
           "native_strict_hours": 70,
@@ -3011,7 +2981,7 @@
         }
       ],
       "selection": {
-        "policy_id": 1804,
+        "policy_id": 1849,
         "inserted": 768,
         "unchanged": 0,
         "source_counts": {
@@ -3021,19 +2991,19 @@
         }
       },
       "aqi": {
-        "run_id": 895,
+        "run_id": 917,
         "new_pollutant_windows": 511,
         "new_station_results": 73
       },
       "aqi_status_counts": {
-        "calculated": 64,
-        "insufficient_data": 9
+        "calculated": 63,
+        "insufficient_data": 10
       }
     },
     {
       "location_id": 12040,
       "station": "Mulund West, Mumbai - MPCB",
-      "native_policy_id": 1805,
+      "native_policy_id": 1850,
       "feeds": [
         {
           "parameter": "co",
@@ -3043,14 +3013,14 @@
           "recorded_hours": 4,
           "longest_missing_runs": [
             {
-              "start_utc": "2026-12-09T08:30:00",
+              "start_utc": "2026-12-09T09:30:00",
               "end_exclusive_utc": "2026-12-12T04:30:00",
-              "hours": 68
+              "hours": 67
             },
             {
               "start_utc": "2026-12-12T15:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 17
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 18
             },
             {
               "start_utc": "2026-12-12T06:30:00",
@@ -3092,8 +3062,8 @@
               "hours": 5
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -3102,14 +3072,14 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 24,
           "null_value_hours": 0,
-          "native_strict_hours": 8,
+          "native_strict_hours": 9,
           "unresolved_mass_hours": 0,
           "flags": {
-            "partial_hour": 64,
+            "partial_hour": 63,
             "missing_hour": 24
           }
         },
@@ -3136,8 +3106,8 @@
               "hours": 5
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -3146,14 +3116,14 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 24,
           "null_value_hours": 0,
-          "native_strict_hours": 8,
+          "native_strict_hours": 9,
           "unresolved_mass_hours": 0,
           "flags": {
-            "partial_hour": 64,
+            "partial_hour": 63,
             "missing_hour": 24
           }
         },
@@ -3180,8 +3150,8 @@
               "hours": 5
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -3190,14 +3160,14 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 24,
           "null_value_hours": 0,
-          "native_strict_hours": 8,
+          "native_strict_hours": 9,
           "unresolved_mass_hours": 72,
           "flags": {
-            "partial_hour": 64,
+            "partial_hour": 63,
             "missing_hour": 24
           }
         },
@@ -3206,7 +3176,7 @@
           "upstream_sensor_id": 12236480,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 40,
+          "recorded_hours": 41,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-12T08:30:00",
@@ -3234,30 +3204,30 @@
               "hours": 5
             },
             {
-              "start_utc": "2026-12-09T08:30:00",
-              "end_exclusive_utc": "2026-12-09T12:30:00",
-              "hours": 4
-            },
-            {
               "start_utc": "2026-12-10T09:30:00",
               "end_exclusive_utc": "2026-12-10T13:30:00",
               "hours": 4
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-09T09:30:00",
+              "end_exclusive_utc": "2026-12-09T12:30:00",
+              "hours": 3
+            },
+            {
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
           "first_recorded_start_utc": "2026-12-09T12:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
-          "missing_hours": 56,
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 55,
           "null_value_hours": 0,
           "native_strict_hours": 0,
           "unresolved_mass_hours": 0,
           "flags": {
-            "missing_hour": 56,
-            "partial_hour": 40
+            "missing_hour": 55,
+            "partial_hour": 41
           }
         },
         {
@@ -3288,8 +3258,8 @@
               "hours": 2
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -3303,8 +3273,8 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 29,
           "null_value_hours": 0,
           "native_strict_hours": 55,
@@ -3319,7 +3289,7 @@
           "upstream_sensor_id": 12236483,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 12,
+          "recorded_hours": 14,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T09:30:00",
@@ -3327,14 +3297,14 @@
               "hours": 26
             },
             {
-              "start_utc": "2026-12-09T08:30:00",
+              "start_utc": "2026-12-09T09:30:00",
               "end_exclusive_utc": "2026-12-10T08:30:00",
-              "hours": 24
+              "hours": 23
             },
             {
               "start_utc": "2026-12-12T15:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 17
+              "end_exclusive_utc": "2026-12-13T05:30:00",
+              "hours": 14
             },
             {
               "start_utc": "2026-12-11T15:30:00",
@@ -3345,31 +3315,36 @@
               "start_utc": "2026-12-12T09:30:00",
               "end_exclusive_utc": "2026-12-12T13:30:00",
               "hours": 4
+            },
+            {
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
             }
           ],
           "first_recorded_start_utc": "2026-12-10T08:30:00",
-          "last_recorded_end_utc": "2026-12-12T15:30:00",
-          "missing_hours": 84,
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
+          "missing_hours": 82,
           "null_value_hours": 0,
           "native_strict_hours": 0,
           "unresolved_mass_hours": 0,
           "flags": {
-            "missing_hour": 84,
-            "partial_hour": 12
+            "missing_hour": 82,
+            "partial_hour": 14
           }
         }
       ],
       "selection": {
-        "policy_id": 1806,
+        "policy_id": 1851,
         "inserted": 672,
         "unchanged": 0,
         "source_counts": {
-          "unavailable": 333,
-          "openaq_native_hourly": 339
+          "unavailable": 330,
+          "openaq_native_hourly": 342
         }
       },
       "aqi": {
-        "run_id": 896,
+        "run_id": 918,
         "new_pollutant_windows": 511,
         "new_station_results": 73
       },
@@ -3380,7 +3355,7 @@
     {
       "location_id": 3409323,
       "station": "Worli, Mumbai - MPCB",
-      "native_policy_id": 1807,
+      "native_policy_id": 1852,
       "feeds": [
         {
           "parameter": "co",
@@ -3395,13 +3370,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 74,
@@ -3424,13 +3399,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 74,
@@ -3453,13 +3428,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 74,
@@ -3482,13 +3457,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 74,
@@ -3511,13 +3486,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 72,
@@ -3540,13 +3515,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 78,
@@ -3569,13 +3544,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 78,
@@ -3598,13 +3573,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 74,
@@ -3616,7 +3591,7 @@
         }
       ],
       "selection": {
-        "policy_id": 1808,
+        "policy_id": 1853,
         "inserted": 768,
         "unchanged": 0,
         "source_counts": {
@@ -3625,7 +3600,7 @@
         }
       },
       "aqi": {
-        "run_id": 897,
+        "run_id": 919,
         "new_pollutant_windows": 511,
         "new_station_results": 73
       },
@@ -3637,7 +3612,7 @@
     {
       "location_id": 3409329,
       "station": "Deonar, Mumbai - IITM",
-      "native_policy_id": 1809,
+      "native_policy_id": 1854,
       "feeds": [
         {
           "parameter": "co",
@@ -3652,13 +3627,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 73,
@@ -3681,13 +3656,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 72,
@@ -3710,13 +3685,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 73,
@@ -3739,13 +3714,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 79,
@@ -3760,7 +3735,7 @@
           "upstream_sensor_id": 12236383,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 85,
+          "recorded_hours": 84,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -3769,19 +3744,19 @@
             },
             {
               "start_utc": "2026-12-13T03:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 5
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 6
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
           "last_recorded_end_utc": "2026-12-13T03:30:00",
-          "missing_hours": 11,
+          "missing_hours": 12,
           "null_value_hours": 0,
-          "native_strict_hours": 71,
+          "native_strict_hours": 70,
           "unresolved_mass_hours": 0,
           "flags": {
             "partial_hour": 14,
-            "missing_hour": 11
+            "missing_hour": 12
           }
         },
         {
@@ -3797,13 +3772,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 77,
@@ -3826,13 +3801,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 76,
@@ -3855,13 +3830,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 71,
@@ -3873,16 +3848,16 @@
         }
       ],
       "selection": {
-        "policy_id": 1810,
+        "policy_id": 1855,
         "inserted": 768,
         "unchanged": 0,
         "source_counts": {
-          "openaq_native_hourly": 701,
-          "unavailable": 67
+          "openaq_native_hourly": 700,
+          "unavailable": 68
         }
       },
       "aqi": {
-        "run_id": 898,
+        "run_id": 920,
         "new_pollutant_windows": 511,
         "new_station_results": 73
       },
@@ -3894,14 +3869,14 @@
     {
       "location_id": 3409479,
       "station": "Mindspace-Malad West, Mumbai - MPCB",
-      "native_policy_id": 1811,
+      "native_policy_id": 1856,
       "feeds": [
         {
           "parameter": "co",
           "upstream_sensor_id": 12238343,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 78,
+          "recorded_hours": 77,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -3915,8 +3890,8 @@
             },
             {
               "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 2
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 3
             },
             {
               "start_utc": "2026-12-09T09:30:00",
@@ -3949,15 +3924,15 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
+          "first_recorded_start_utc": "2026-12-09T10:30:00",
           "last_recorded_end_utc": "2026-12-13T06:30:00",
-          "missing_hours": 18,
+          "missing_hours": 19,
           "null_value_hours": 0,
           "native_strict_hours": 9,
           "unresolved_mass_hours": 0,
           "flags": {
-            "partial_hour": 65,
-            "missing_hour": 18,
+            "missing_hour": 19,
+            "partial_hour": 64,
             "suspect_flatline_12h": 15
           }
         },
@@ -3966,7 +3941,7 @@
           "upstream_sensor_id": 12238344,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 78,
+          "recorded_hours": 77,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -3980,8 +3955,8 @@
             },
             {
               "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 2
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 3
             },
             {
               "start_utc": "2026-12-09T09:30:00",
@@ -4014,15 +3989,15 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
+          "first_recorded_start_utc": "2026-12-09T10:30:00",
           "last_recorded_end_utc": "2026-12-13T06:30:00",
-          "missing_hours": 18,
+          "missing_hours": 19,
           "null_value_hours": 0,
           "native_strict_hours": 13,
           "unresolved_mass_hours": 0,
           "flags": {
-            "partial_hour": 65,
-            "missing_hour": 18
+            "missing_hour": 19,
+            "partial_hour": 64
           }
         },
         {
@@ -4030,7 +4005,7 @@
           "upstream_sensor_id": 12238345,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 78,
+          "recorded_hours": 77,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -4044,8 +4019,8 @@
             },
             {
               "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 2
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 3
             },
             {
               "start_utc": "2026-12-09T09:30:00",
@@ -4078,15 +4053,15 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
+          "first_recorded_start_utc": "2026-12-09T10:30:00",
           "last_recorded_end_utc": "2026-12-13T06:30:00",
-          "missing_hours": 18,
+          "missing_hours": 19,
           "null_value_hours": 0,
           "native_strict_hours": 13,
           "unresolved_mass_hours": 0,
           "flags": {
-            "partial_hour": 65,
-            "missing_hour": 18
+            "missing_hour": 19,
+            "partial_hour": 64
           }
         },
         {
@@ -4112,14 +4087,14 @@
               "hours": 4
             },
             {
-              "start_utc": "2026-12-09T08:30:00",
-              "end_exclusive_utc": "2026-12-09T10:30:00",
-              "hours": 2
+              "start_utc": "2026-12-13T06:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 3
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 2
+              "start_utc": "2026-12-09T09:30:00",
+              "end_exclusive_utc": "2026-12-09T10:30:00",
+              "hours": 1
             },
             {
               "start_utc": "2026-12-09T11:30:00",
@@ -4153,7 +4128,7 @@
           "upstream_sensor_id": 12238346,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 78,
+          "recorded_hours": 77,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -4167,8 +4142,8 @@
             },
             {
               "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 2
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 3
             },
             {
               "start_utc": "2026-12-09T09:30:00",
@@ -4201,15 +4176,15 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
+          "first_recorded_start_utc": "2026-12-09T10:30:00",
           "last_recorded_end_utc": "2026-12-13T06:30:00",
-          "missing_hours": 18,
+          "missing_hours": 19,
           "null_value_hours": 0,
           "native_strict_hours": 13,
           "unresolved_mass_hours": 0,
           "flags": {
-            "partial_hour": 65,
-            "missing_hour": 18
+            "missing_hour": 19,
+            "partial_hour": 64
           }
         },
         {
@@ -4217,7 +4192,7 @@
           "upstream_sensor_id": 12238347,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 77,
+          "recorded_hours": 76,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -4231,8 +4206,8 @@
             },
             {
               "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 2
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 3
             },
             {
               "start_utc": "2026-12-09T09:30:00",
@@ -4270,15 +4245,15 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
+          "first_recorded_start_utc": "2026-12-09T10:30:00",
           "last_recorded_end_utc": "2026-12-13T06:30:00",
-          "missing_hours": 19,
+          "missing_hours": 20,
           "null_value_hours": 0,
           "native_strict_hours": 13,
           "unresolved_mass_hours": 0,
           "flags": {
-            "partial_hour": 64,
-            "missing_hour": 19
+            "missing_hour": 20,
+            "partial_hour": 63
           }
         },
         {
@@ -4286,7 +4261,7 @@
           "upstream_sensor_id": 12238348,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 78,
+          "recorded_hours": 77,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -4300,8 +4275,8 @@
             },
             {
               "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 2
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 3
             },
             {
               "start_utc": "2026-12-09T09:30:00",
@@ -4334,15 +4309,15 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
+          "first_recorded_start_utc": "2026-12-09T10:30:00",
           "last_recorded_end_utc": "2026-12-13T06:30:00",
-          "missing_hours": 18,
+          "missing_hours": 19,
           "null_value_hours": 0,
           "native_strict_hours": 13,
           "unresolved_mass_hours": 0,
           "flags": {
-            "partial_hour": 65,
-            "missing_hour": 18
+            "missing_hour": 19,
+            "partial_hour": 64
           }
         },
         {
@@ -4350,7 +4325,7 @@
           "upstream_sensor_id": 12238350,
           "reported_unit": "\u00b5g/m\u00b3",
           "expected_hours": 96,
-          "recorded_hours": 78,
+          "recorded_hours": 77,
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-10T18:30:00",
@@ -4364,8 +4339,8 @@
             },
             {
               "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 2
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 3
             },
             {
               "start_utc": "2026-12-09T09:30:00",
@@ -4398,29 +4373,29 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
+          "first_recorded_start_utc": "2026-12-09T10:30:00",
           "last_recorded_end_utc": "2026-12-13T06:30:00",
-          "missing_hours": 18,
+          "missing_hours": 19,
           "null_value_hours": 0,
           "native_strict_hours": 13,
           "unresolved_mass_hours": 0,
           "flags": {
-            "partial_hour": 65,
-            "missing_hour": 18
+            "missing_hour": 19,
+            "partial_hour": 64
           }
         }
       ],
       "selection": {
-        "policy_id": 1812,
+        "policy_id": 1857,
         "inserted": 768,
         "unchanged": 0,
         "source_counts": {
-          "openaq_native_hourly": 618,
-          "unavailable": 150
+          "unavailable": 157,
+          "openaq_native_hourly": 611
         }
       },
       "aqi": {
-        "run_id": 899,
+        "run_id": 921,
         "new_pollutant_windows": 511,
         "new_station_results": 73
       },
@@ -4431,7 +4406,7 @@
     {
       "location_id": 3409483,
       "station": "Chembur, Mumbai - MPCB",
-      "native_policy_id": 1813,
+      "native_policy_id": 1858,
       "feeds": [
         {
           "parameter": "co",
@@ -4466,13 +4441,13 @@
               "hours": 2
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 17,
           "null_value_hours": 0,
           "native_strict_hours": 62,
@@ -4510,8 +4485,8 @@
               "hours": 2
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -4520,8 +4495,8 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 15,
           "null_value_hours": 0,
           "native_strict_hours": 65,
@@ -4559,8 +4534,8 @@
               "hours": 2
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -4569,8 +4544,8 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 15,
           "null_value_hours": 0,
           "native_strict_hours": 65,
@@ -4608,8 +4583,8 @@
               "hours": 2
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -4618,8 +4593,8 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 15,
           "null_value_hours": 0,
           "native_strict_hours": 65,
@@ -4657,8 +4632,8 @@
               "hours": 2
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -4667,8 +4642,8 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 15,
           "null_value_hours": 0,
           "native_strict_hours": 65,
@@ -4706,13 +4681,13 @@
               "hours": 2
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 14,
           "null_value_hours": 0,
           "native_strict_hours": 67,
@@ -4750,13 +4725,13 @@
               "hours": 2
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 14,
           "null_value_hours": 0,
           "native_strict_hours": 67,
@@ -4799,13 +4774,13 @@
               "hours": 2
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 16,
           "null_value_hours": 0,
           "native_strict_hours": 63,
@@ -4817,7 +4792,7 @@
         }
       ],
       "selection": {
-        "policy_id": 1814,
+        "policy_id": 1859,
         "inserted": 768,
         "unchanged": 0,
         "source_counts": {
@@ -4826,7 +4801,7 @@
         }
       },
       "aqi": {
-        "run_id": 900,
+        "run_id": 922,
         "new_pollutant_windows": 511,
         "new_station_results": 73
       },
@@ -4838,7 +4813,7 @@
     {
       "location_id": 3409486,
       "station": "Kherwadi_Bandra East, Mumbai - MPCB",
-      "native_policy_id": 1815,
+      "native_policy_id": 1860,
       "feeds": [
         {
           "parameter": "co",
@@ -4853,13 +4828,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 71,
@@ -4887,13 +4862,13 @@
               "hours": 2
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 10,
           "null_value_hours": 0,
           "native_strict_hours": 71,
@@ -4921,13 +4896,13 @@
               "hours": 2
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 10,
           "null_value_hours": 0,
           "native_strict_hours": 71,
@@ -4955,13 +4930,13 @@
               "hours": 2
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 10,
           "null_value_hours": 0,
           "native_strict_hours": 71,
@@ -4984,13 +4959,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 69,
@@ -5013,13 +4988,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 74,
@@ -5042,13 +5017,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 74,
@@ -5071,13 +5046,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 71,
@@ -5089,7 +5064,7 @@
         }
       ],
       "selection": {
-        "policy_id": 1816,
+        "policy_id": 1861,
         "inserted": 768,
         "unchanged": 0,
         "source_counts": {
@@ -5098,7 +5073,7 @@
         }
       },
       "aqi": {
-        "run_id": 901,
+        "run_id": 923,
         "new_pollutant_windows": 511,
         "new_station_results": 73
       },
@@ -5110,7 +5085,7 @@
     {
       "location_id": 3409510,
       "station": "Byculla, Mumbai - BMC",
-      "native_policy_id": 1817,
+      "native_policy_id": 1862,
       "feeds": [
         {
           "parameter": "co",
@@ -5125,8 +5100,8 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -5135,8 +5110,8 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T10:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 9,
           "null_value_hours": 0,
           "native_strict_hours": 74,
@@ -5159,8 +5134,8 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -5169,8 +5144,8 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T10:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 9,
           "null_value_hours": 0,
           "native_strict_hours": 74,
@@ -5193,8 +5168,8 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -5203,8 +5178,8 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T10:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 9,
           "null_value_hours": 0,
           "native_strict_hours": 74,
@@ -5227,8 +5202,8 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -5237,8 +5212,8 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T10:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 9,
           "null_value_hours": 0,
           "native_strict_hours": 74,
@@ -5261,8 +5236,8 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -5281,8 +5256,8 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T10:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 11,
           "null_value_hours": 0,
           "native_strict_hours": 57,
@@ -5305,8 +5280,8 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -5315,8 +5290,8 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T10:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 9,
           "null_value_hours": 0,
           "native_strict_hours": 74,
@@ -5339,8 +5314,8 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -5349,8 +5324,8 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T10:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 9,
           "null_value_hours": 0,
           "native_strict_hours": 74,
@@ -5373,8 +5348,8 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -5383,8 +5358,8 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T10:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 9,
           "null_value_hours": 0,
           "native_strict_hours": 68,
@@ -5396,7 +5371,7 @@
         }
       ],
       "selection": {
-        "policy_id": 1818,
+        "policy_id": 1863,
         "inserted": 768,
         "unchanged": 0,
         "source_counts": {
@@ -5406,7 +5381,7 @@
         }
       },
       "aqi": {
-        "run_id": 902,
+        "run_id": 924,
         "new_pollutant_windows": 511,
         "new_station_results": 73
       },
@@ -5417,7 +5392,7 @@
     {
       "location_id": 3409511,
       "station": "Shivaji Nagar, Mumbai - BMC",
-      "native_policy_id": 1819,
+      "native_policy_id": 1864,
       "feeds": [
         {
           "parameter": "co",
@@ -5428,23 +5403,28 @@
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-12T12:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 20
+              "end_exclusive_utc": "2026-12-13T06:30:00",
+              "hours": 18
             },
             {
               "start_utc": "2026-12-10T18:30:00",
               "end_exclusive_utc": "2026-12-11T00:30:00",
               "hours": 6
+            },
+            {
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-12T12:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 26,
           "null_value_hours": 0,
-          "native_strict_hours": 63,
+          "native_strict_hours": 62,
           "unresolved_mass_hours": 0,
           "flags": {
-            "partial_hour": 7,
+            "partial_hour": 8,
             "missing_hour": 26
           }
         },
@@ -5457,23 +5437,28 @@
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-12T12:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 20
+              "end_exclusive_utc": "2026-12-13T06:30:00",
+              "hours": 18
             },
             {
               "start_utc": "2026-12-10T18:30:00",
               "end_exclusive_utc": "2026-12-11T00:30:00",
               "hours": 6
+            },
+            {
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-12T12:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 26,
           "null_value_hours": 0,
-          "native_strict_hours": 63,
+          "native_strict_hours": 62,
           "unresolved_mass_hours": 0,
           "flags": {
-            "partial_hour": 7,
+            "partial_hour": 8,
             "missing_hour": 26
           }
         },
@@ -5486,23 +5471,28 @@
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-12T12:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 20
+              "end_exclusive_utc": "2026-12-13T06:30:00",
+              "hours": 18
             },
             {
               "start_utc": "2026-12-10T18:30:00",
               "end_exclusive_utc": "2026-12-11T00:30:00",
               "hours": 6
+            },
+            {
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-12T12:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 26,
           "null_value_hours": 0,
-          "native_strict_hours": 63,
+          "native_strict_hours": 62,
           "unresolved_mass_hours": 0,
           "flags": {
-            "partial_hour": 7,
+            "partial_hour": 8,
             "missing_hour": 26
           }
         },
@@ -5515,23 +5505,28 @@
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-12T12:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 20
+              "end_exclusive_utc": "2026-12-13T06:30:00",
+              "hours": 18
             },
             {
               "start_utc": "2026-12-10T18:30:00",
               "end_exclusive_utc": "2026-12-11T00:30:00",
               "hours": 6
+            },
+            {
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-12T12:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 26,
           "null_value_hours": 0,
-          "native_strict_hours": 63,
+          "native_strict_hours": 62,
           "unresolved_mass_hours": 70,
           "flags": {
-            "partial_hour": 7,
+            "partial_hour": 8,
             "missing_hour": 26
           }
         },
@@ -5544,23 +5539,28 @@
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-12T12:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 20
+              "end_exclusive_utc": "2026-12-13T06:30:00",
+              "hours": 18
             },
             {
               "start_utc": "2026-12-10T18:30:00",
               "end_exclusive_utc": "2026-12-11T00:30:00",
               "hours": 6
+            },
+            {
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-12T12:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 26,
           "null_value_hours": 0,
-          "native_strict_hours": 63,
+          "native_strict_hours": 62,
           "unresolved_mass_hours": 0,
           "flags": {
-            "partial_hour": 7,
+            "partial_hour": 8,
             "missing_hour": 26
           }
         },
@@ -5573,8 +5573,8 @@
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-12T12:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 20
+              "end_exclusive_utc": "2026-12-13T06:30:00",
+              "hours": 18
             },
             {
               "start_utc": "2026-12-10T16:30:00",
@@ -5587,20 +5587,25 @@
               "hours": 3
             },
             {
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
+            },
+            {
               "start_utc": "2026-12-11T03:30:00",
               "end_exclusive_utc": "2026-12-11T04:30:00",
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-12T12:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 32,
           "null_value_hours": 0,
-          "native_strict_hours": 57,
+          "native_strict_hours": 56,
           "unresolved_mass_hours": 0,
           "flags": {
             "missing_hour": 32,
-            "partial_hour": 7
+            "partial_hour": 8
           }
         },
         {
@@ -5612,23 +5617,28 @@
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-12T12:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 20
+              "end_exclusive_utc": "2026-12-13T06:30:00",
+              "hours": 18
             },
             {
               "start_utc": "2026-12-10T18:30:00",
               "end_exclusive_utc": "2026-12-11T00:30:00",
               "hours": 6
+            },
+            {
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-12T12:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 26,
           "null_value_hours": 0,
-          "native_strict_hours": 63,
+          "native_strict_hours": 62,
           "unresolved_mass_hours": 0,
           "flags": {
-            "partial_hour": 7,
+            "partial_hour": 8,
             "missing_hour": 26
           }
         },
@@ -5641,29 +5651,34 @@
           "longest_missing_runs": [
             {
               "start_utc": "2026-12-12T12:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 20
+              "end_exclusive_utc": "2026-12-13T06:30:00",
+              "hours": 18
             },
             {
               "start_utc": "2026-12-10T18:30:00",
               "end_exclusive_utc": "2026-12-11T00:30:00",
               "hours": 6
+            },
+            {
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-12T12:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 26,
           "null_value_hours": 0,
-          "native_strict_hours": 63,
+          "native_strict_hours": 62,
           "unresolved_mass_hours": 0,
           "flags": {
-            "partial_hour": 7,
+            "partial_hour": 8,
             "missing_hour": 26
           }
         }
       ],
       "selection": {
-        "policy_id": 1820,
+        "policy_id": 1865,
         "inserted": 768,
         "unchanged": 0,
         "source_counts": {
@@ -5672,19 +5687,19 @@
         }
       },
       "aqi": {
-        "run_id": 903,
+        "run_id": 925,
         "new_pollutant_windows": 511,
         "new_station_results": 73
       },
       "aqi_status_counts": {
-        "calculated": 60,
-        "insufficient_data": 13
+        "calculated": 59,
+        "insufficient_data": 14
       }
     },
     {
       "location_id": 3409512,
       "station": "Kandivali West, Mumbai - BMC",
-      "native_policy_id": 1821,
+      "native_policy_id": 1866,
       "feeds": [
         {
           "parameter": "co",
@@ -5699,8 +5714,8 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -5709,8 +5724,8 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 9,
           "null_value_hours": 0,
           "native_strict_hours": 72,
@@ -5733,8 +5748,8 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -5743,8 +5758,8 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 9,
           "null_value_hours": 0,
           "native_strict_hours": 71,
@@ -5767,8 +5782,8 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -5777,8 +5792,8 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 9,
           "null_value_hours": 0,
           "native_strict_hours": 70,
@@ -5801,13 +5816,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 74,
@@ -5830,8 +5845,8 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -5840,8 +5855,8 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 9,
           "null_value_hours": 0,
           "native_strict_hours": 72,
@@ -5869,8 +5884,8 @@
               "hours": 2
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -5879,8 +5894,8 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 11,
           "null_value_hours": 0,
           "native_strict_hours": 61,
@@ -5903,8 +5918,8 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -5913,8 +5928,8 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 9,
           "null_value_hours": 0,
           "native_strict_hours": 69,
@@ -5937,8 +5952,8 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             },
             {
@@ -5947,8 +5962,8 @@
               "hours": 1
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 9,
           "null_value_hours": 0,
           "native_strict_hours": 64,
@@ -5960,7 +5975,7 @@
         }
       ],
       "selection": {
-        "policy_id": 1822,
+        "policy_id": 1867,
         "inserted": 768,
         "unchanged": 0,
         "source_counts": {
@@ -5969,7 +5984,7 @@
         }
       },
       "aqi": {
-        "run_id": 904,
+        "run_id": 926,
         "new_pollutant_windows": 511,
         "new_station_results": 73
       },
@@ -5981,7 +5996,7 @@
     {
       "location_id": 3409513,
       "station": "Sewri, Mumbai - BMC",
-      "native_policy_id": 1823,
+      "native_policy_id": 1868,
       "feeds": [
         {
           "parameter": "co",
@@ -5996,13 +6011,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 80,
@@ -6025,14 +6040,14 @@
               "hours": 8
             },
             {
-              "start_utc": "2026-12-09T08:30:00",
-              "end_exclusive_utc": "2026-12-09T15:30:00",
-              "hours": 7
-            },
-            {
               "start_utc": "2026-12-10T18:30:00",
               "end_exclusive_utc": "2026-12-11T01:30:00",
               "hours": 7
+            },
+            {
+              "start_utc": "2026-12-09T09:30:00",
+              "end_exclusive_utc": "2026-12-09T15:30:00",
+              "hours": 6
             },
             {
               "start_utc": "2026-12-11T06:30:00",
@@ -6056,8 +6071,8 @@
             },
             {
               "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
-              "hours": 2
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 3
             },
             {
               "start_utc": "2026-12-09T18:30:00",
@@ -6094,13 +6109,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 80,
@@ -6123,13 +6138,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 80,
@@ -6152,13 +6167,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 80,
@@ -6181,13 +6196,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 80,
@@ -6210,13 +6225,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 80,
@@ -6239,13 +6254,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 71,
@@ -6257,7 +6272,7 @@
         }
       ],
       "selection": {
-        "policy_id": 1824,
+        "policy_id": 1869,
         "inserted": 768,
         "unchanged": 0,
         "source_counts": {
@@ -6267,7 +6282,7 @@
         }
       },
       "aqi": {
-        "run_id": 905,
+        "run_id": 927,
         "new_pollutant_windows": 511,
         "new_station_results": 73
       },
@@ -6278,7 +6293,7 @@
     {
       "location_id": 3409514,
       "station": "Ghatkopar, Mumbai - BMC",
-      "native_policy_id": 1825,
+      "native_policy_id": 1870,
       "feeds": [
         {
           "parameter": "co",
@@ -6293,13 +6308,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 79,
@@ -6322,9 +6337,9 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-09T08:30:00",
+              "start_utc": "2026-12-09T09:30:00",
               "end_exclusive_utc": "2026-12-09T13:30:00",
-              "hours": 5
+              "hours": 4
             },
             {
               "start_utc": "2026-12-10T10:30:00",
@@ -6332,13 +6347,13 @@
               "hours": 4
             },
             {
-              "start_utc": "2026-12-12T07:30:00",
-              "end_exclusive_utc": "2026-12-12T10:30:00",
-              "hours": 3
+              "start_utc": "2026-12-13T05:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
+              "hours": 4
             },
             {
-              "start_utc": "2026-12-13T05:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-12T07:30:00",
+              "end_exclusive_utc": "2026-12-12T10:30:00",
               "hours": 3
             },
             {
@@ -6371,13 +6386,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 79,
@@ -6400,13 +6415,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 79,
@@ -6429,13 +6444,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 79,
@@ -6458,13 +6473,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 78,
@@ -6492,13 +6507,13 @@
               "hours": 2
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 10,
           "null_value_hours": 0,
           "native_strict_hours": 74,
@@ -6521,13 +6536,13 @@
               "hours": 6
             },
             {
-              "start_utc": "2026-12-13T06:30:00",
-              "end_exclusive_utc": "2026-12-13T08:30:00",
+              "start_utc": "2026-12-13T07:30:00",
+              "end_exclusive_utc": "2026-12-13T09:30:00",
               "hours": 2
             }
           ],
-          "first_recorded_start_utc": "2026-12-09T08:30:00",
-          "last_recorded_end_utc": "2026-12-13T06:30:00",
+          "first_recorded_start_utc": "2026-12-09T09:30:00",
+          "last_recorded_end_utc": "2026-12-13T07:30:00",
           "missing_hours": 8,
           "null_value_hours": 0,
           "native_strict_hours": 78,
@@ -6539,7 +6554,7 @@
         }
       ],
       "selection": {
-        "policy_id": 1826,
+        "policy_id": 1871,
         "inserted": 768,
         "unchanged": 0,
         "source_counts": {
@@ -6548,7 +6563,7 @@
         }
       },
       "aqi": {
-        "run_id": 906,
+        "run_id": 928,
         "new_pollutant_windows": 511,
         "new_station_results": 73
       },
@@ -6558,15 +6573,15 @@
       }
     }
   ],
-  "completed_at_utc": "2026-12-13T08:35:31.965153Z",
+  "completed_at_utc": "2026-12-13T09:47:21.124149Z",
   "complete_station_processing": true,
   "missing_values_imputed": false,
   "totals": {
     "expected_hours": 16320,
-    "recorded_hours": 13421,
-    "missing_hours": 2899,
+    "recorded_hours": 13448,
+    "missing_hours": 2872,
     "null_value_hours": 0,
-    "native_strict_hours": 10096,
-    "unresolved_mass_hours": 1822
+    "native_strict_hours": 10131,
+    "unresolved_mass_hours": 1827
   }
 }

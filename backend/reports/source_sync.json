@@ -1,79 +1,192 @@
 {
-  "worker_pid": 14616,
+  "worker_pid": 29240,
   "watch_mode": false,
-  "completed_at_utc": "2026-12-13T08:35:34.045809Z",
+  "completed_at_utc": "2026-12-13T09:47:34.156045Z",
   "primary_source": "openaq",
   "phase": "completed",
   "native_hourly_collection": {
     "requested_stations": 22,
     "requested_feeds": 170,
-    "failed_feeds": 14,
-    "new_hours": 266,
-    "unchanged_hours": 8951,
-    "successful_feeds": 156,
+    "new_hours": 319,
+    "unchanged_hours": 9742,
+    "successful_feeds": 170,
     "catchup_pending": 0,
-    "failures": [
-      {
-        "sensor_id": 12235829,
-        "error": "RuntimeError"
-      },
-      {
-        "sensor_id": 12235830,
-        "error": "RuntimeError"
-      },
-      {
-        "sensor_id": 12235831,
-        "error": "RuntimeError"
-      },
-      {
-        "sensor_id": 14340922,
-        "error": "RuntimeError"
-      },
-      {
-        "sensor_id": 12235832,
-        "error": "RuntimeError"
-      },
-      {
-        "sensor_id": 12235833,
-        "error": "RuntimeError"
-      },
-      {
-        "sensor_id": 12235834,
-        "error": "RuntimeError"
-      },
-      {
-        "sensor_id": 12289836,
-        "error": "RuntimeError"
-      },
-      {
-        "sensor_id": 12238370,
-        "error": "RuntimeError"
-      },
-      {
-        "sensor_id": 12238371,
-        "error": "RuntimeError"
-      },
-      {
-        "sensor_id": 12238372,
-        "error": "RuntimeError"
-      },
-      {
-        "sensor_id": 14341573,
-        "error": "RuntimeError"
-      },
-      {
-        "sensor_id": 12238373,
-        "error": "RuntimeError"
-      },
-      {
-        "sensor_id": 12238374,
-        "error": "RuntimeError"
-      }
-    ]
+    "failures": []
   },
   "provider_latest_collection": {
-    "status": "failed",
-    "error_type": "RuntimeError"
+    "stations": [
+      {
+        "station_id": 1,
+        "station": "Kurla, Mumbai - MPCB",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 2,
+        "station": "Bandra Kurla Complex, Mumbai - MPCB",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 3,
+        "station": "Colaba, Mumbai - MPCB",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 6,
+        "station": "Powai, Mumbai - MPCB",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 7,
+        "station": "Siddharth Nagar-Worli, Mumbai - IITM",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 8,
+        "status": "metadata_not_verified"
+      },
+      {
+        "station_id": 9,
+        "station": "Sion, Mumbai - MPCB",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 11,
+        "station": "Borivali East, Mumbai - IITM",
+        "status": "stored",
+        "readings": 11,
+        "rejected": 0
+      },
+      {
+        "station_id": 12,
+        "station": "Malad West, Mumbai - IITM",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 13,
+        "station": "Chakala-Andheri East, Mumbai - IITM",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 14,
+        "station": "Khindipada-Bhandup West, Mumbai - IITM",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 15,
+        "station": "Mulund West, Mumbai - MPCB",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 17,
+        "station": "Worli, Mumbai - MPCB",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 18,
+        "station": "Deonar, Mumbai - IITM",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 26,
+        "station": "Mindspace-Malad West, Mumbai - MPCB",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 27,
+        "station": "Chembur, Mumbai - MPCB",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 30,
+        "station": "Kherwadi_Bandra East, Mumbai - MPCB",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 31,
+        "station": "Byculla, Mumbai - BMC",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 32,
+        "station": "Shivaji Nagar, Mumbai - BMC",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 33,
+        "station": "Kandivali West, Mumbai - BMC",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 34,
+        "station": "Sewri, Mumbai - BMC",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 35,
+        "station": "Ghatkopar, Mumbai - BMC",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      }
+    ],
+    "mapped_stations": 22,
+    "unresolved_live_mappings": [
+      {
+        "station_id": 37,
+        "name": "Bandra, Mumbai - MPCB"
+      },
+      {
+        "station_id": 36,
+        "name": "Bandra Kurla Complex, Mumbai - IITM"
+      },
+      {
+        "station_id": 38,
+        "name": "Mazgaon, Mumbai - IITM"
+      },
+      {
+        "station_id": 39,
+        "name": "Navy Nagar-Colaba, Mumbai - IITM"
+      }
+    ],
+    "policy": "Latest snapshots are display evidence, not complete hourly truth. Location freshness does not imply every pollutant is current. Unresolved stations are not silently linked by neighbourhood or guessed coordinates."
   },
   "weather_collection": [
     {
@@ -102,21 +215,21 @@
     "error_type": "TimeoutError"
   },
   "verified_quarter_collection": {
-    "inserted_quarters": 272,
-    "unchanged_quarters": 14650,
+    "inserted_quarters": 244,
+    "unchanged_quarters": 14490,
     "failed_feeds": 0,
-    "live_policy_id": 1782,
-    "hourly_rows": 4662
+    "live_policy_id": 1827,
+    "hourly_rows": 4599
   },
   "live_reconciliation": {
     "stations": 22,
     "totals": {
       "expected_hours": 16320,
-      "recorded_hours": 13421,
-      "missing_hours": 2899,
+      "recorded_hours": 13448,
+      "missing_hours": 2872,
       "null_value_hours": 0,
-      "native_strict_hours": 10096,
-      "unresolved_mass_hours": 1822
+      "native_strict_hours": 10131,
+      "unresolved_mass_hours": 1827
     }
   },
   "next_poll_minutes": null
