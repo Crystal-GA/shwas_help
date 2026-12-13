@@ -58,3 +58,6 @@ frontend/dist/
 data/modeling/
 data/staging/
 backend/models/experiments/
+
+# Runtime temp files written by the backend before atomic replace
+*.tmp
