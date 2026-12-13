@@ -1,0 +1,168 @@
+{
+  "archive_import": {
+    "inserted": 0,
+    "unchanged": 43578,
+    "concentration_files": 9,
+    "official_aqi_files": 8
+  },
+  "selection": {
+    "policy_id": 14,
+    "inserted": 0,
+    "unchanged": 14975,
+    "source_counts": {
+      "cpcb_export": 12682,
+      "unavailable": 1466,
+      "openaq_reconstructed": 827
+    }
+  },
+  "aqi": {
+    "run_id": 12,
+    "new_pollutant_windows": 0,
+    "new_station_results": 0
+  },
+  "raw_records_overwritten": false,
+  "api_indices_used_as_concentrations": false,
+  "limitations": [
+    "Archive units are interpreted from verified reconciliation, not claimed to be printed in the file.",
+    "NH3 and weather fields are preserved but remain excluded until their units and processing are verified."
+  ],
+  "verification": {
+    "tests_passed": 82,
+    "offline_rerun_inserted_archive_records": 0,
+    "offline_rerun_inserted_selections": 0,
+    "offline_rerun_inserted_aqi_windows": 0,
+    "raw_observations_preserved": 455029,
+    "normalized_hourly_preserved": 599256,
+    "original_file_payloads_verified": 17,
+    "archive_inventory": [
+      {
+        "value_kind": "concentration",
+        "rows_stored": 18909,
+        "values_present": 16205,
+        "semantics_verified": 13561
+      },
+      {
+        "value_kind": "weather_or_other",
+        "rows_stored": 18909,
+        "values_present": 6004,
+        "semantics_verified": 0
+      },
+      {
+        "value_kind": "official_aqi",
+        "rows_stored": 5760,
+        "values_present": 5326,
+        "semantics_verified": 5760
+      }
+    ],
+    "indices_selected_as_concentrations": 0,
+    "previous_station_aqi_rows_preserved": 2304,
+    "malad_missing_CO_case_restored_aqi": 66,
+    "health_snapshot": [
+      {
+        "source_code": "cpcb_datagov",
+        "current_state": "feed_unavailable",
+        "n": 1
+      },
+      {
+        "source_code": "openaq",
+        "current_state": "stale_or_missing_measurements",
+        "n": 19
+      }
+    ],
+    "collector_excludes_second_worker": true
+  },
+  "historical_source_aware_comparison": {
+    "run_id": 12,
+    "dates_ist": "17 to 23 September 2026",
+    "stations": {
+      "Borivali East, Mumbai - IITM": {
+        "pairs": 168,
+        "exact_matches": 153,
+        "within_one_point": 168,
+        "mean_signed_error": -0.005952380952380952,
+        "mae": 0.08928571428571429,
+        "rmse": 0.2988071523335984,
+        "maximum_absolute_error": 1.0,
+        "category_matches": 168
+      },
+      "Malad West, Mumbai - IITM": {
+        "pairs": 168,
+        "exact_matches": 137,
+        "within_one_point": 167,
+        "mean_signed_error": -0.047619047619047616,
+        "mae": 0.19047619047619047,
+        "rmse": 0.4498677054212187,
+        "maximum_absolute_error": 2.0,
+        "category_matches": 162
+      },
+      "Chakala-Andheri East, Mumbai - IITM": {
+        "pairs": 168,
+        "exact_matches": 160,
+        "within_one_point": 168,
+        "mean_signed_error": 0.03571428571428571,
+        "mae": 0.047619047619047616,
+        "rmse": 0.21821789023599236,
+        "maximum_absolute_error": 1.0,
+        "category_matches": 167
+      },
+      "Khindipada-Bhandup West, Mumbai - IITM": {
+        "pairs": 168,
+        "exact_matches": 131,
+        "within_one_point": 150,
+        "mean_signed_error": -0.4583333333333333,
+        "mae": 0.5178571428571429,
+        "rmse": 1.320623950656514,
+        "maximum_absolute_error": 5.0,
+        "category_matches": 162
+      },
+      "Byculla, Mumbai - BMC": {
+        "pairs": 145,
+        "exact_matches": 136,
+        "within_one_point": 145,
+        "mean_signed_error": -0.006896551724137931,
+        "mae": 0.06206896551724138,
+        "rmse": 0.2491364395612199,
+        "maximum_absolute_error": 1.0,
+        "category_matches": 145
+      },
+      "Sewri, Mumbai - BMC": {
+        "pairs": 168,
+        "exact_matches": 158,
+        "within_one_point": 168,
+        "mean_signed_error": 0.023809523809523808,
+        "mae": 0.05952380952380952,
+        "rmse": 0.2439750182371333,
+        "maximum_absolute_error": 1.0,
+        "category_matches": 168
+      }
+    },
+    "meaning": "Measured concentrations selected by explicit source policy; forecast accuracy is not evaluated."
+  },
+  "completed_at_utc": "2026-11-28T09:34:08.861024+00:00",
+  "live_cycle_verification": {
+    "worker_pid": 2944,
+    "poll_interval_minutes": 240,
+    "first_full_cycle_completed_at_utc": "2026-11-28T09:33:01.397980Z",
+    "verified_stations": 8,
+    "verified_feeds": 63,
+    "new_quarter_rows_in_full_cycle": 10753,
+    "unchanged_quarter_rows_in_full_cycle": 2575,
+    "failed_openaq_feeds": 0,
+    "cpcb_status": {
+      "status": "request_failed",
+      "error_type": "TimeoutError"
+    },
+    "selected_hour_hashes_verified": 18359,
+    "independent_averaging_and_lineage_checks": 13824,
+    "archive_selection_mismatches": 0,
+    "raw_observations_preserved": 455029,
+    "normalized_hourly_preserved": 599256,
+    "previous_aqi_station_rows_preserved": 2304,
+    "current_feed_health": {
+      "feeds": 63,
+      "latest_measurement_utc": "2026-11-28 04:15:00",
+      "youngest_reading_age_hours": "5.3189"
+    },
+    "duplicate_collector_blocked": true
+  }
+}

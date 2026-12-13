@@ -1,0 +1,196 @@
+/* ── ForecastBars: second (bar) chart in the right panel ─────────── */
+.fbars {
+  margin: 0 0 4px;
+  padding: 12px var(--s2) 10px;
+  background: linear-gradient(180deg, #f7fbf8 0%, #ffffff 62%);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(23, 36, 30, 0.06);
+}
+
+.fbars__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.fbars__title {
+  font-family: var(--font-head);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--forest, #177359);
+  margin: 0;
+}
+
+.fbars__stats {
+  display: flex;
+  gap: 12px;
+}
+
+.fbars__stat {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  line-height: 1.15;
+}
+
+.fbars__stat small {
+  font-size: 9px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+.fbars__stat b {
+  font-size: 15px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+}
+
+/* ── Plot ─────────────────────────────────────────────────────────── */
+.fbars__plot {
+  position: relative;
+  height: 120px;
+  padding-left: 26px;
+}
+
+.fbars__grid {
+  position: absolute;
+  inset: 0 0 16px 26px;
+  pointer-events: none;
+}
+
+.fbars__gridline {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: repeating-linear-gradient(90deg, rgba(23, 36, 30, 0.1) 0 3px, transparent 3px 6px);
+}
+
+.fbars__gridline span {
+  position: absolute;
+  left: -26px;
+  top: -6px;
+  width: 22px;
+  text-align: right;
+  font-size: 8.5px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.fbars__bars {
+  position: absolute;
+  inset: 0 0 16px 26px;
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.fbars__col {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.fbars__bar {
+  position: relative;
+  width: 100%;
+  min-width: 3px;
+  border-radius: 3px 3px 0 0;
+  opacity: 0.86;
+  transition: opacity 140ms ease, transform 140ms ease;
+}
+
+.fbars__bar:hover {
+  opacity: 1;
+  transform: scaleY(1.02);
+  transform-origin: bottom;
+}
+
+.fbars__bar--now {
+  opacity: 1;
+  box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.75);
+}
+
+.fbars__bar--peak {
+  opacity: 1;
+}
+
+.fbars__value {
+  position: absolute;
+  top: -13px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 8.5px;
+  font-weight: 700;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+  opacity: 0;
+  transition: opacity 140ms ease;
+  white-space: nowrap;
+}
+
+.fbars__bar--peak .fbars__value,
+.fbars__bar--now .fbars__value,
+.fbars__bar:hover .fbars__value {
+  opacity: 1;
+}
+
+.fbars__tick {
+  position: absolute;
+  bottom: -15px;
+  font-size: 8px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.fbars__tick--hidden {
+  visibility: hidden;
+}
+
+/* ── Legend + note ────────────────────────────────────────────────── */
+.fbars__legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  margin-top: 20px;
+}
+
+.fbars__key {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 9.5px;
+  color: var(--muted);
+}
+
+.fbars__key i {
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.fbars__note {
+  margin: 7px 0 0;
+  font-size: 9.5px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.fbars__empty {
+  margin: 6px 0;
+  font-size: 11.5px;
+  color: var(--muted);
+  line-height: 1.5;
+}

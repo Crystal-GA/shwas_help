@@ -1,0 +1,63 @@
+{
+  "policy_id": 10,
+  "policy_sha256": "9b51e5a3061bb75db6475d792d0e0cb556d054f1cc2cc54d7398a605eebf7142",
+  "quarter_rows_inserted": 5793,
+  "quarter_rows_unchanged": 0,
+  "quarter_rows_used": 5785,
+  "hourly_rows": 1536,
+  "hourly_inserted": 1536,
+  "hourly_unchanged": 0,
+  "original_hourly_raw_count": 455029,
+  "complete_reference_pairs": 1405,
+  "complete_reference_matches": 1405,
+  "comparable_pairs": 1470,
+  "matches": 1448,
+  "mismatches": 22,
+  "strict_quality_rows": 1405,
+  "missing_quarter_slots": 359,
+  "flags": {
+    "missing_quarters": 131
+  },
+  "policy": {
+    "validation_scope": "bhandup",
+    "kind": "cpcb_compatible_hourly_v1",
+    "source_files": {
+      "data/download/cpcb/station_12039/Advance_Search_1795855270906.xlsx": "350a7ecbf1a79322e6d8c1481c08834ae674b54c315f77842237d77bf78a083e"
+    },
+    "input_sha256": "9d4efecec0c802cfa112425186854b601f47c9833b67d9ad8d0a7a7cad6b6ffe",
+    "code_sha256": "6b4cbb1df541cba7d6c3a7a92409db1adaf7fccc30a80354ac9377e6c517e0f4",
+    "scope": [
+      {
+        "location_id": 12039,
+        "start_utc": "2026-09-15 18:30:00",
+        "end_exclusive_utc": "2026-09-23 18:30:00"
+      }
+    ],
+    "grouping": "Hour [a,b) uses original source intervals [a-15min,b-15min); source timestamps unchanged",
+    "factors": {
+      "pm25": 1,
+      "pm10": 1,
+      "no": 1,
+      "no2": 1,
+      "nox": 1000,
+      "so2": 1,
+      "co": 1,
+      "o3": 1
+    },
+    "units": {
+      "pm25": "ug/m3",
+      "pm10": "ug/m3",
+      "no": "ug/m3",
+      "no2": "ug/m3",
+      "nox": "ppb",
+      "so2": "ug/m3",
+      "co": "mg/m3",
+      "o3": "ug/m3"
+    },
+    "unit_basis": "CPCB protocol convention plus numeric parity; workbook units absent. No ideal-gas conversion.",
+    "quality": "Four nonmissing nonnegative, complete, provider-unflagged quarter-hours; trailing flatline and paired-PM screening.",
+    "regulatory_status": "Reconstructed CPCB-compatible concentrations, not official AQI or certified measurements",
+    "reference_protocol": "https://cpcb.nic.in/upload/caaqm/Protocol_CAAQM.pdf"
+  },
+  "built_at_utc": "2026-11-28T08:52:51.189258+00:00"
+}

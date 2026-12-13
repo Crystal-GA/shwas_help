@@ -1,0 +1,64 @@
+{
+  "policy_id": 5,
+  "policy_sha256": "9b3b1693564060b8aa8e7300c47973f31916c8111babfa4efe71b643a1257eb2",
+  "quarter_rows_inserted": 0,
+  "quarter_rows_unchanged": 0,
+  "quarter_rows_used": 5820,
+  "hourly_rows": 1536,
+  "hourly_inserted": 0,
+  "hourly_unchanged": 1536,
+  "original_hourly_raw_count": 455029,
+  "complete_reference_pairs": 1327,
+  "complete_reference_matches": 1327,
+  "comparable_pairs": 1528,
+  "matches": 1525,
+  "mismatches": 3,
+  "strict_quality_rows": 1184,
+  "missing_quarter_slots": 324,
+  "flags": {
+    "missing_quarters": 209,
+    "suspect_flatline_12h": 180
+  },
+  "policy": {
+    "validation_scope": "kurla",
+    "kind": "cpcb_compatible_hourly_v1",
+    "source_files": {
+      "data/download/cpcb/kurla_mpcb/Advance_Search_1795845412892.xlsx": "ce7e6a8c450577db4a65b0a993a020c2bcdc5d6c017231e07d78882775b5f462"
+    },
+    "input_sha256": "1583a0c8e0bbe945e09af19376b5fbeec95a5b49f6e392d24b14ba594a44f801",
+    "code_sha256": "e9171fca20eefe11c17afbb0c125f0eaf0b4302e5b5a9e0fa02f3ad20ffa9e28",
+    "scope": [
+      {
+        "location_id": 6945,
+        "start_utc": "2026-09-08 18:30:00",
+        "end_exclusive_utc": "2026-09-16 18:30:00"
+      }
+    ],
+    "grouping": "Hour [a,b) uses original source intervals [a-15min,b-15min); source timestamps unchanged",
+    "factors": {
+      "pm25": 1,
+      "pm10": 1,
+      "no": 1,
+      "no2": 1,
+      "nox": 1000,
+      "so2": 1,
+      "co": 1,
+      "o3": 1
+    },
+    "units": {
+      "pm25": "ug/m3",
+      "pm10": "ug/m3",
+      "no": "ug/m3",
+      "no2": "ug/m3",
+      "nox": "ppb",
+      "so2": "ug/m3",
+      "co": "mg/m3",
+      "o3": "ug/m3"
+    },
+    "unit_basis": "CPCB protocol convention plus numeric parity; workbook units absent. No ideal-gas conversion.",
+    "quality": "Four nonmissing nonnegative, complete, provider-unflagged quarter-hours; trailing flatline and paired-PM screening.",
+    "regulatory_status": "Reconstructed CPCB-compatible concentrations, not official AQI or certified measurements",
+    "reference_protocol": "https://cpcb.nic.in/upload/caaqm/Protocol_CAAQM.pdf"
+  },
+  "built_at_utc": "2026-11-28T06:06:58.633267+00:00"
+}

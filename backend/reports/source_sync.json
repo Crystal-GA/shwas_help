@@ -1,0 +1,123 @@
+{
+  "worker_pid": 14616,
+  "watch_mode": false,
+  "completed_at_utc": "2026-12-13T08:35:34.045809Z",
+  "primary_source": "openaq",
+  "phase": "completed",
+  "native_hourly_collection": {
+    "requested_stations": 22,
+    "requested_feeds": 170,
+    "failed_feeds": 14,
+    "new_hours": 266,
+    "unchanged_hours": 8951,
+    "successful_feeds": 156,
+    "catchup_pending": 0,
+    "failures": [
+      {
+        "sensor_id": 12235829,
+        "error": "RuntimeError"
+      },
+      {
+        "sensor_id": 12235830,
+        "error": "RuntimeError"
+      },
+      {
+        "sensor_id": 12235831,
+        "error": "RuntimeError"
+      },
+      {
+        "sensor_id": 14340922,
+        "error": "RuntimeError"
+      },
+      {
+        "sensor_id": 12235832,
+        "error": "RuntimeError"
+      },
+      {
+        "sensor_id": 12235833,
+        "error": "RuntimeError"
+      },
+      {
+        "sensor_id": 12235834,
+        "error": "RuntimeError"
+      },
+      {
+        "sensor_id": 12289836,
+        "error": "RuntimeError"
+      },
+      {
+        "sensor_id": 12238370,
+        "error": "RuntimeError"
+      },
+      {
+        "sensor_id": 12238371,
+        "error": "RuntimeError"
+      },
+      {
+        "sensor_id": 12238372,
+        "error": "RuntimeError"
+      },
+      {
+        "sensor_id": 14341573,
+        "error": "RuntimeError"
+      },
+      {
+        "sensor_id": 12238373,
+        "error": "RuntimeError"
+      },
+      {
+        "sensor_id": 12238374,
+        "error": "RuntimeError"
+      }
+    ]
+  },
+  "provider_latest_collection": {
+    "status": "failed",
+    "error_type": "RuntimeError"
+  },
+  "weather_collection": [
+    {
+      "initialization": "2026-12-12 12:00:00",
+      "status": "unavailable",
+      "error": "Incomplete current-to-24h forecast fields"
+    },
+    {
+      "initialization": "2026-12-12 18:00:00",
+      "run_id": 17,
+      "status": "already_received"
+    },
+    {
+      "initialization": "2026-12-13 00:00:00",
+      "run_id": 18,
+      "status": "already_received"
+    },
+    {
+      "initialization": "2026-12-13 06:00:00",
+      "status": "unavailable",
+      "error": "weather_model_run_unavailable"
+    }
+  ],
+  "cpcb": {
+    "status": "request_failed",
+    "error_type": "TimeoutError"
+  },
+  "verified_quarter_collection": {
+    "inserted_quarters": 272,
+    "unchanged_quarters": 14650,
+    "failed_feeds": 0,
+    "live_policy_id": 1782,
+    "hourly_rows": 4662
+  },
+  "live_reconciliation": {
+    "stations": 22,
+    "totals": {
+      "expected_hours": 16320,
+      "recorded_hours": 13421,
+      "missing_hours": 2899,
+      "null_value_hours": 0,
+      "native_strict_hours": 10096,
+      "unresolved_mass_hours": 1822
+    }
+  },
+  "next_poll_minutes": null
+}

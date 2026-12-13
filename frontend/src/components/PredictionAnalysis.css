@@ -1,0 +1,133 @@
+.prediction-analysis {
+  margin: 12px 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px;
+  background: var(--white);
+  font-size: 12px;
+}
+.pa-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: baseline;
+}
+.pa-head h3 {
+  font: 600 16px var(--font-head);
+  margin: 0;
+}
+.pa-head > span {
+  font-size: 9px;
+  color: var(--muted);
+}
+.pa-status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 10px 0;
+}
+.pa-status span {
+  background: var(--mist);
+  border-radius: 20px;
+  padding: 5px 8px;
+  font-size: 9px;
+  color: var(--forest);
+}
+.pa-controls {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.pa-controls label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 10px;
+  color: var(--muted);
+  flex: 1;
+  min-width: 100px;
+}
+.pa-controls select {
+  font: inherit;
+  color: var(--text);
+  padding: 6px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  max-width: 100%;
+  background: var(--mist);
+}
+.pa-chart-title {
+  font-weight: 600;
+  font-size: 11px;
+  margin: 8px 0;
+}
+.pa-note {
+  font-size: 10px;
+  color: var(--muted);
+  line-height: 1.6;
+  margin: 8px 0;
+}
+.pa-notice {
+  background: var(--mist);
+  border-left: 3px solid var(--sage);
+  padding: 10px;
+  font-size: 11px;
+  line-height: 1.6;
+  margin: 10px 0;
+}
+.pa-table {
+  overflow-x: auto;
+}
+.pa-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 10px;
+}
+.pa-table th,
+.pa-table td {
+  padding: 8px 3px;
+  border-bottom: 1px solid var(--border);
+  text-align: right;
+  vertical-align: top;
+}
+.pa-table th:first-child,
+.pa-table td:first-child {
+  text-align: left;
+}
+.pa-table td small {
+  display: block;
+  font-size: 8px;
+  color: var(--muted);
+}
+.pa-up {
+  color: #a34a29;
+}
+.pa-down {
+  color: var(--green);
+}
+.prediction-analysis details {
+  margin-top: 12px;
+}
+.prediction-analysis summary {
+  cursor: pointer;
+  color: var(--forest);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 6px 0;
+}
+.pa-network {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--mist);
+  border-radius: 8px;
+  margin: 8px 0;
+}
+.pa-network [role="button"] {
+  cursor: pointer;
+}
+.pa-network [role="button"]:focus circle {
+  stroke: var(--forest);
+  stroke-width: 3;
+}

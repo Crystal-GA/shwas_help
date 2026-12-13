@@ -1,0 +1,63 @@
+{
+  "policy_id": 7,
+  "policy_sha256": "037608d21fe3aff35877f54900409dfe9fd3da4ef70aefbc76905d016aa9959e",
+  "quarter_rows_inserted": 0,
+  "quarter_rows_unchanged": 0,
+  "quarter_rows_used": 5125,
+  "hourly_rows": 1344,
+  "hourly_inserted": 0,
+  "hourly_unchanged": 1344,
+  "original_hourly_raw_count": 455029,
+  "complete_reference_pairs": 1254,
+  "complete_reference_matches": 1254,
+  "comparable_pairs": 1295,
+  "matches": 1276,
+  "mismatches": 19,
+  "strict_quality_rows": 1261,
+  "missing_quarter_slots": 251,
+  "flags": {
+    "missing_quarters": 83
+  },
+  "policy": {
+    "validation_scope": "borivali",
+    "kind": "cpcb_compatible_hourly_v1",
+    "source_files": {
+      "data/download/cpcb/station_11606/Advance_Search_1795855203362.xlsx": "5e2c24d794fe0a34fe9423f053518ccb3e80ee62b17ab7cddbf9fc13e4a002c7"
+    },
+    "input_sha256": "1ec1046d5e3409f60e29c794375a1dea36592ee360b3f0d124d0e60a6e2338d1",
+    "code_sha256": "6b4cbb1df541cba7d6c3a7a92409db1adaf7fccc30a80354ac9377e6c517e0f4",
+    "scope": [
+      {
+        "location_id": 11606,
+        "start_utc": "2026-09-15 18:30:00",
+        "end_exclusive_utc": "2026-09-23 18:30:00"
+      }
+    ],
+    "grouping": "Hour [a,b) uses original source intervals [a-15min,b-15min); source timestamps unchanged",
+    "factors": {
+      "pm25": 1,
+      "pm10": 1,
+      "no": 1,
+      "no2": 1,
+      "nox": 1000,
+      "so2": 1,
+      "co": 1,
+      "o3": 1
+    },
+    "units": {
+      "pm25": "ug/m3",
+      "pm10": "ug/m3",
+      "no": "ug/m3",
+      "no2": "ug/m3",
+      "nox": "ppb",
+      "so2": "ug/m3",
+      "co": "mg/m3",
+      "o3": "ug/m3"
+    },
+    "unit_basis": "CPCB protocol convention plus numeric parity; workbook units absent. No ideal-gas conversion.",
+    "quality": "Four nonmissing nonnegative, complete, provider-unflagged quarter-hours; trailing flatline and paired-PM screening.",
+    "regulatory_status": "Reconstructed CPCB-compatible concentrations, not official AQI or certified measurements",
+    "reference_protocol": "https://cpcb.nic.in/upload/caaqm/Protocol_CAAQM.pdf"
+  },
+  "built_at_utc": "2026-11-28T08:55:33.191215+00:00"
+}

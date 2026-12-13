@@ -1,0 +1,1743 @@
+{
+  "frozen_at_utc": "2026-11-28T08:47:01.808089+00:00",
+  "protocol": {
+    "source_start_ist": "2026-09-16",
+    "source_stop_exclusive_ist": "2026-09-24",
+    "evaluation_start_ist": "2026-09-17",
+    "evaluation_stop_exclusive_ist": "2026-09-24",
+    "quality": "partial_hour_means_v1",
+    "aqi_formula_changed": false,
+    "station_scopes": [
+      "malad",
+      "borivali",
+      "chakala",
+      "sewri",
+      "bhandup",
+      "byculla"
+    ],
+    "sources": [
+      {
+        "scope": "malad",
+        "path": "data\\download\\cpcb\\station_11611\\Advance_Search_1795855169763.xlsx",
+        "sha256": "1b6182e59154266961dd2a5477c14ef23f7b2c884c5d507b90b3a5b2ea3b921e"
+      },
+      {
+        "scope": "borivali",
+        "path": "data\\download\\cpcb\\station_11606\\Advance_Search_1795855203362.xlsx",
+        "sha256": "5e2c24d794fe0a34fe9423f053518ccb3e80ee62b17ab7cddbf9fc13e4a002c7"
+      },
+      {
+        "scope": "chakala",
+        "path": "data\\download\\cpcb\\station_12024\\Advance_Search_1795855224138.xlsx",
+        "sha256": "42e0a31fc8e9c6084aeeed5b46d9581c9b6ff4a20d5e8e311134bfc3321bb23d"
+      },
+      {
+        "scope": "sewri",
+        "path": "data\\download\\cpcb\\station_3409513\\Advance_Search_1795855248510.xlsx",
+        "sha256": "a16b0b6780a9048a6287809943c4332484f15077f97ddd3977588e018fe1a518"
+      },
+      {
+        "scope": "bhandup",
+        "path": "data\\download\\cpcb\\station_12039\\Advance_Search_1795855270906.xlsx",
+        "sha256": "350a7ecbf1a79322e6d8c1481c08834ae674b54c315f77842237d77bf78a083e"
+      },
+      {
+        "scope": "byculla",
+        "path": "data\\download\\cpcb\\station_3409510\\Advance_Search_1795855290502.xlsx",
+        "sha256": "435f6fde759c7c3ee5511ce09a53ac451b85d968ce56697a15f507bf6fe4eac0"
+      }
+    ]
+  },
+  "reconciliation": {
+    "malad": {
+      "status": "completed",
+      "report": "reports\\malad_cpcb_reconciliation.json",
+      "unit_decisions": [
+        {
+          "location_id": 11611,
+          "parameter": "pm25",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 179,
+            "within_tolerance": 179,
+            "mae": 0.0026396648044693955,
+            "rmse": 0.003176599144195759,
+            "median_reference_over_api": 1.0000000000000002
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 11611,
+          "parameter": "pm10",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 180,
+            "within_tolerance": 180,
+            "mae": 0.0022222222222228753,
+            "rmse": 0.0028382310609879166,
+            "median_reference_over_api": 1.0
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 11611,
+          "parameter": "no",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 179,
+            "within_tolerance": 179,
+            "mae": 0.002500000000000004,
+            "rmse": 0.003121156854714537,
+            "median_reference_over_api": 1.000261574679571
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 11611,
+          "parameter": "no2",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 177,
+            "within_tolerance": 177,
+            "mae": 0.0024576271186441006,
+            "rmse": 0.002935271573302802,
+            "median_reference_over_api": 1.0000000000000002
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 11611,
+          "parameter": "nox",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1000,
+          "inferred_export_unit_from_cpcb_protocol": "ppb",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 181,
+            "within_tolerance": 181,
+            "mae": 0.0024861878453040155,
+            "rmse": 0.0029731765849886887,
+            "median_reference_over_api": 1000.1008166145781
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 11611,
+          "parameter": "so2",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 168,
+            "within_tolerance": 168,
+            "mae": 0.002619047619047701,
+            "rmse": 0.003192718650453336,
+            "median_reference_over_api": 1.00011729812939
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 11611,
+          "parameter": "co",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "mg/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 176,
+            "within_tolerance": 176,
+            "mae": 0.0027272727272727353,
+            "rmse": 0.0032201425716601767,
+            "median_reference_over_api": 1.0035588991476372
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 11611,
+          "parameter": "o3",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 176,
+            "within_tolerance": 176,
+            "mae": 0.0024431818181818972,
+            "rmse": 0.0029795705913925013,
+            "median_reference_over_api": 1.0000000000000002
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        }
+      ]
+    },
+    "borivali": {
+      "status": "completed",
+      "report": "reports\\borivali_cpcb_reconciliation.json",
+      "unit_decisions": [
+        {
+          "location_id": 11606,
+          "parameter": "pm25",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 180,
+            "within_tolerance": 180,
+            "mae": 0.002652777777777714,
+            "rmse": 0.0032435834093378973,
+            "median_reference_over_api": 1.0000829184892353
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 11606,
+          "parameter": "pm10",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 181,
+            "within_tolerance": 181,
+            "mae": 0.0021961325966855785,
+            "rmse": 0.002812020370398576,
+            "median_reference_over_api": 1.0
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 11606,
+          "parameter": "no",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 180,
+            "within_tolerance": 180,
+            "mae": 0.0023194444444444586,
+            "rmse": 0.002880731002907275,
+            "median_reference_over_api": 1.0
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 11606,
+          "parameter": "no2",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 180,
+            "within_tolerance": 180,
+            "mae": 0.002791666666666691,
+            "rmse": 0.0032755406678389373,
+            "median_reference_over_api": 1.0003694521612678
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 11606,
+          "parameter": "nox",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1000,
+          "inferred_export_unit_from_cpcb_protocol": "ppb",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 182,
+            "within_tolerance": 182,
+            "mae": 0.0023489010989011564,
+            "rmse": 0.002935899435352905,
+            "median_reference_over_api": 1000.0000000000001
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 11606,
+          "parameter": "co",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "mg/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 172,
+            "within_tolerance": 172,
+            "mae": 0.0025000000000000057,
+            "rmse": 0.0030019373589361856,
+            "median_reference_over_api": 1.0
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 11606,
+          "parameter": "o3",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 179,
+            "within_tolerance": 179,
+            "mae": 0.0,
+            "rmse": 0.0,
+            "median_reference_over_api": 1.0
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        }
+      ]
+    },
+    "chakala": {
+      "status": "completed",
+      "report": "reports\\chakala_cpcb_reconciliation.json",
+      "unit_decisions": [
+        {
+          "location_id": 12024,
+          "parameter": "pm25",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 179,
+            "within_tolerance": 179,
+            "mae": 0.0026815642458101253,
+            "rmse": 0.0032899881985151242,
+            "median_reference_over_api": 1.0004547521600726
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 12024,
+          "parameter": "pm10",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 180,
+            "within_tolerance": 180,
+            "mae": 0.0024027777777785135,
+            "rmse": 0.002963903207296708,
+            "median_reference_over_api": 1.0000000000000002
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 12024,
+          "parameter": "no",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 179,
+            "within_tolerance": 179,
+            "mae": 0.002625698324022325,
+            "rmse": 0.003137892400176194,
+            "median_reference_over_api": 1.0003388681802778
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 12024,
+          "parameter": "no2",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 179,
+            "within_tolerance": 179,
+            "mae": 0.0024162011173184217,
+            "rmse": 0.003064711748363657,
+            "median_reference_over_api": 1.0
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 12024,
+          "parameter": "nox",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1000,
+          "inferred_export_unit_from_cpcb_protocol": "ppb",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 181,
+            "within_tolerance": 181,
+            "mae": 0.0024861878453040203,
+            "rmse": 0.0030192750950265882,
+            "median_reference_over_api": 1000.1193459840075
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 12024,
+          "parameter": "so2",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 134,
+            "within_tolerance": 134,
+            "mae": 0.0026492537313432983,
+            "rmse": 0.003232299675777271,
+            "median_reference_over_api": 1.0000000000000002
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 12024,
+          "parameter": "co",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "mg/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 179,
+            "within_tolerance": 179,
+            "mae": 0.0024581005586592217,
+            "rmse": 0.0030245734728614917,
+            "median_reference_over_api": 1.003058103975535
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 12024,
+          "parameter": "o3",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 178,
+            "within_tolerance": 178,
+            "mae": 0.0,
+            "rmse": 0.0,
+            "median_reference_over_api": 1.0
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        }
+      ]
+    },
+    "sewri": {
+      "status": "completed",
+      "report": "reports\\sewri_cpcb_reconciliation.json",
+      "unit_decisions": [
+        {
+          "location_id": 3409513,
+          "parameter": "pm25",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 177,
+            "within_tolerance": 177,
+            "mae": 0.0023446327683616973,
+            "rmse": 0.0029472768241149924,
+            "median_reference_over_api": 1.0000729767204262
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 3409513,
+          "parameter": "pm10",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 177,
+            "within_tolerance": 177,
+            "mae": 0.002627118644068097,
+            "rmse": 0.0031667410041824775,
+            "median_reference_over_api": 1.0000000000000002
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 3409513,
+          "parameter": "no",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 56,
+            "within_tolerance": 56,
+            "mae": 0.002098214285714325,
+            "rmse": 0.002814979066149026,
+            "median_reference_over_api": 1.0
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 3409513,
+          "parameter": "no2",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 180,
+            "within_tolerance": 180,
+            "mae": 0.0023888888888890353,
+            "rmse": 0.002922612986125099,
+            "median_reference_over_api": 1.0
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 3409513,
+          "parameter": "nox",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1000,
+          "inferred_export_unit_from_cpcb_protocol": "ppb",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 182,
+            "within_tolerance": 182,
+            "mae": 0.0023076923076925807,
+            "rmse": 0.0029065103126950527,
+            "median_reference_over_api": 1000.0
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 3409513,
+          "parameter": "so2",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 176,
+            "within_tolerance": 176,
+            "mae": 0.0025000000000000014,
+            "rmse": 0.00306186217847896,
+            "median_reference_over_api": 1.0003645389405746
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 3409513,
+          "parameter": "co",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "mg/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 165,
+            "within_tolerance": 165,
+            "mae": 0.002151515151515154,
+            "rmse": 0.0027933904673407735,
+            "median_reference_over_api": 1.0
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 3409513,
+          "parameter": "o3",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 180,
+            "within_tolerance": 180,
+            "mae": 0.0025694444444444783,
+            "rmse": 0.003145764348029457,
+            "median_reference_over_api": 1.000086904674001
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        }
+      ]
+    },
+    "bhandup": {
+      "status": "completed",
+      "report": "reports\\bhandup_cpcb_reconciliation.json",
+      "unit_decisions": [
+        {
+          "location_id": 12039,
+          "parameter": "pm25",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 168,
+            "within_tolerance": 168,
+            "mae": 0.0024553571428574178,
+            "rmse": 0.002994290201287183,
+            "median_reference_over_api": 1.0000000000000002
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 12039,
+          "parameter": "pm10",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 178,
+            "within_tolerance": 178,
+            "mae": 0.002401685393258538,
+            "rmse": 0.0029805078369785822,
+            "median_reference_over_api": 1.0000000000000002
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 12039,
+          "parameter": "no",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 178,
+            "within_tolerance": 178,
+            "mae": 0.0025280898876404428,
+            "rmse": 0.0030903983234775194,
+            "median_reference_over_api": 1.0000000000000002
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 12039,
+          "parameter": "no2",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 178,
+            "within_tolerance": 178,
+            "mae": 0.0023455056179775705,
+            "rmse": 0.00284797385103509,
+            "median_reference_over_api": 1.0
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 12039,
+          "parameter": "nox",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1000,
+          "inferred_export_unit_from_cpcb_protocol": "ppb",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 178,
+            "within_tolerance": 178,
+            "mae": 0.0024859550561799793,
+            "rmse": 0.003061862178478991,
+            "median_reference_over_api": 1000.0000000000001
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 12039,
+          "parameter": "so2",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 171,
+            "within_tolerance": 171,
+            "mae": 0.0024707602339181455,
+            "rmse": 0.0030409005283619024,
+            "median_reference_over_api": 1.0001653712584753
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 12039,
+          "parameter": "co",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "mg/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 178,
+            "within_tolerance": 178,
+            "mae": 0.0025140449438202234,
+            "rmse": 0.00301564273805693,
+            "median_reference_over_api": 1.0
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 12039,
+          "parameter": "o3",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 176,
+            "within_tolerance": 176,
+            "mae": 0.0,
+            "rmse": 0.0,
+            "median_reference_over_api": 1.0
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        }
+      ]
+    },
+    "byculla": {
+      "status": "completed",
+      "report": "reports\\byculla_cpcb_reconciliation.json",
+      "unit_decisions": [
+        {
+          "location_id": 3409510,
+          "parameter": "pm25",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 148,
+            "within_tolerance": 148,
+            "mae": 0.002195945945945917,
+            "rmse": 0.002847473987257402,
+            "median_reference_over_api": 1.0
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 3409510,
+          "parameter": "pm10",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 148,
+            "within_tolerance": 148,
+            "mae": 0.002550675675675888,
+            "rmse": 0.0031097601367483505,
+            "median_reference_over_api": 1.000048889485086
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 3409510,
+          "parameter": "no",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 142,
+            "within_tolerance": 142,
+            "mae": 0.0024999999999999797,
+            "rmse": 0.0030546662527177076,
+            "median_reference_over_api": 1.0
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 3409510,
+          "parameter": "no2",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 180,
+            "within_tolerance": 180,
+            "mae": 0.0024999999999999714,
+            "rmse": 0.003084459253886828,
+            "median_reference_over_api": 1.00002683699211
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 3409510,
+          "parameter": "nox",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1000,
+          "inferred_export_unit_from_cpcb_protocol": "ppb",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 180,
+            "within_tolerance": 180,
+            "mae": 0.002527777777778025,
+            "rmse": 0.003073181485764397,
+            "median_reference_over_api": 1000.0000000000001
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 3409510,
+          "parameter": "so2",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 96,
+            "within_tolerance": 96,
+            "mae": 0.002604166666666692,
+            "rmse": 0.0031457643480294886,
+            "median_reference_over_api": 1.0002666666666669
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 3409510,
+          "parameter": "co",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "mg/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 180,
+            "within_tolerance": 180,
+            "mae": 0.0023611111111111146,
+            "rmse": 0.0029107081994288304,
+            "median_reference_over_api": 1.0000000000000002
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        },
+        {
+          "location_id": 3409510,
+          "parameter": "o3",
+          "scope": "Only these source files and dates; not all stations or all historical dates",
+          "factor_to_export_numeric_scale": 1,
+          "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+          "workbook_explicit_unit": null,
+          "quarter_hour_grouping_offset_minutes": -15,
+          "complete_comparisons": {
+            "pairs": 172,
+            "within_tolerance": 172,
+            "mae": 0.0022383720930232924,
+            "rmse": 0.0027492070738456727,
+            "median_reference_over_api": 1.0
+          },
+          "status": "numeric_parity_for_complete_hours",
+          "automatic_database_correction_enabled": false
+        }
+      ]
+    }
+  },
+  "pipeline": {
+    "malad": {
+      "status": "completed",
+      "headline": {
+        "pairs": 168,
+        "exact_matches": 89,
+        "within_one_point": 132,
+        "mean_signed_error": -1.5773809523809523,
+        "mae": 1.8154761904761905,
+        "rmse": 3.7376781690292833,
+        "maximum_absolute_error": 16,
+        "category_matches": 157
+      },
+      "availability": {
+        "both_available": 168
+      },
+      "report": "reports\\malad_partial_official_aqi_comparison.json",
+      "reference_export_only_diagnostic": {
+        "metrics": {
+          "pairs": 168,
+          "exact_matches": 137,
+          "within_one_point": 167,
+          "mean_signed_error": -0.047619047619047616,
+          "mae": 0.19047619047619047,
+          "rmse": 0.4498677054212187,
+          "maximum_absolute_error": 2,
+          "category_matches": 162
+        },
+        "meaning": "Same six implemented AQI components with nonnegative nonmissing CPCB exported hours only, without additional API/project quality screens; diagnostic, not a replacement score or verified official production method.",
+        "extra_columns_nonmissing_hours": {
+          "NH3": 191,
+          "AT": 0,
+          "RH": 0,
+          "WS": 0,
+          "WD": 0,
+          "RF": 0,
+          "SR": 0,
+          "MH": 0,
+          "BP": 0
+        },
+        "worst_api_comparisons": [
+          {
+            "issue_time_utc": "2026-09-21T22:30:00Z",
+            "issue_time_ist": "2026-09-22T04:00:00+05:30",
+            "calculated_aqi": 50,
+            "official_aqi": 66,
+            "difference": -16,
+            "in_evaluation_period": true,
+            "has_preceding_24h_in_dataset": true,
+            "dominant_pollutants": [
+              "pm10"
+            ],
+            "dominant_valid_hours": {
+              "pm10": 22
+            },
+            "export_only_aqi": 66,
+            "api_minus_export_only": -16
+          },
+          {
+            "issue_time_utc": "2026-09-21T21:30:00Z",
+            "issue_time_ist": "2026-09-22T03:00:00+05:30",
+            "calculated_aqi": 49,
+            "official_aqi": 63,
+            "difference": -14,
+            "in_evaluation_period": true,
+            "has_preceding_24h_in_dataset": true,
+            "dominant_pollutants": [
+              "pm10"
+            ],
+            "dominant_valid_hours": {
+              "pm10": 22
+            },
+            "export_only_aqi": 64,
+            "api_minus_export_only": -15
+          },
+          {
+            "issue_time_utc": "2026-09-21T23:30:00Z",
+            "issue_time_ist": "2026-09-22T05:00:00+05:30",
+            "calculated_aqi": 51,
+            "official_aqi": 65,
+            "difference": -14,
+            "in_evaluation_period": true,
+            "has_preceding_24h_in_dataset": true,
+            "dominant_pollutants": [
+              "pm10"
+            ],
+            "dominant_valid_hours": {
+              "pm10": 22
+            },
+            "export_only_aqi": 64,
+            "api_minus_export_only": -13
+          }
+        ]
+      }
+    },
+    "borivali": {
+      "status": "completed",
+      "headline": {
+        "pairs": 168,
+        "exact_matches": 108,
+        "within_one_point": 155,
+        "mean_signed_error": 0.19642857142857142,
+        "mae": 0.43452380952380953,
+        "rmse": 0.7676494735787385,
+        "maximum_absolute_error": 2,
+        "category_matches": 163
+      },
+      "availability": {
+        "both_available": 168
+      },
+      "report": "reports\\borivali_partial_official_aqi_comparison.json",
+      "reference_export_only_diagnostic": {
+        "metrics": {
+          "pairs": 168,
+          "exact_matches": 153,
+          "within_one_point": 168,
+          "mean_signed_error": -0.005952380952380952,
+          "mae": 0.08928571428571429,
+          "rmse": 0.2988071523335984,
+          "maximum_absolute_error": 1,
+          "category_matches": 168
+        },
+        "meaning": "Same six implemented AQI components with nonnegative nonmissing CPCB exported hours only, without additional API/project quality screens; diagnostic, not a replacement score or verified official production method.",
+        "extra_columns_nonmissing_hours": {
+          "NH3": 191,
+          "AT": 0,
+          "RH": 0,
+          "WS": 0,
+          "WD": 0,
+          "RF": 0,
+          "SR": 0,
+          "MH": 0,
+          "BP": 0
+        },
+        "worst_api_comparisons": [
+          {
+            "issue_time_utc": "2026-09-18T06:30:00Z",
+            "issue_time_ist": "2026-09-18T12:00:00+05:30",
+            "calculated_aqi": 43,
+            "official_aqi": 45,
+            "difference": -2,
+            "in_evaluation_period": true,
+            "has_preceding_24h_in_dataset": true,
+            "dominant_pollutants": [
+              "pm10"
+            ],
+            "dominant_valid_hours": {
+              "pm10": 21
+            },
+            "export_only_aqi": 44,
+            "api_minus_export_only": -1
+          },
+          {
+            "issue_time_utc": "2026-09-18T15:30:00Z",
+            "issue_time_ist": "2026-09-18T21:00:00+05:30",
+            "calculated_aqi": 41,
+            "official_aqi": 43,
+            "difference": -2,
+            "in_evaluation_period": true,
+            "has_preceding_24h_in_dataset": true,
+            "dominant_pollutants": [
+              "pm10"
+            ],
+            "dominant_valid_hours": {
+              "pm10": 21
+            },
+            "export_only_aqi": 43,
+            "api_minus_export_only": -2
+          },
+          {
+            "issue_time_utc": "2026-09-21T18:30:00Z",
+            "issue_time_ist": "2026-09-22T00:00:00+05:30",
+            "calculated_aqi": 70,
+            "official_aqi": 68,
+            "difference": 2,
+            "in_evaluation_period": true,
+            "has_preceding_24h_in_dataset": true,
+            "dominant_pollutants": [
+              "pm10"
+            ],
+            "dominant_valid_hours": {
+              "pm10": 22
+            },
+            "export_only_aqi": 68,
+            "api_minus_export_only": 2
+          }
+        ]
+      }
+    },
+    "chakala": {
+      "status": "completed",
+      "headline": {
+        "pairs": 168,
+        "exact_matches": 100,
+        "within_one_point": 137,
+        "mean_signed_error": 0.4583333333333333,
+        "mae": 0.7083333333333334,
+        "rmse": 1.2511899098363088,
+        "maximum_absolute_error": 4,
+        "category_matches": 167
+      },
+      "availability": {
+        "both_available": 168
+      },
+      "report": "reports\\chakala_partial_official_aqi_comparison.json",
+      "reference_export_only_diagnostic": {
+        "metrics": {
+          "pairs": 168,
+          "exact_matches": 160,
+          "within_one_point": 168,
+          "mean_signed_error": 0.03571428571428571,
+          "mae": 0.047619047619047616,
+          "rmse": 0.21821789023599236,
+          "maximum_absolute_error": 1,
+          "category_matches": 167
+        },
+        "meaning": "Same six implemented AQI components with nonnegative nonmissing CPCB exported hours only, without additional API/project quality screens; diagnostic, not a replacement score or verified official production method.",
+        "extra_columns_nonmissing_hours": {
+          "NH3": 191,
+          "AT": 0,
+          "RH": 0,
+          "WS": 0,
+          "WD": 0,
+          "RF": 0,
+          "SR": 0,
+          "MH": 0,
+          "BP": 0
+        },
+        "worst_api_comparisons": [
+          {
+            "issue_time_utc": "2026-09-22T07:30:00Z",
+            "issue_time_ist": "2026-09-22T13:00:00+05:30",
+            "calculated_aqi": 76,
+            "official_aqi": 72,
+            "difference": 4,
+            "in_evaluation_period": true,
+            "has_preceding_24h_in_dataset": true,
+            "dominant_pollutants": [
+              "pm10"
+            ],
+            "dominant_valid_hours": {
+              "pm10": 22
+            },
+            "export_only_aqi": 73,
+            "api_minus_export_only": 3
+          },
+          {
+            "issue_time_utc": "2026-09-21T18:30:00Z",
+            "issue_time_ist": "2026-09-22T00:00:00+05:30",
+            "calculated_aqi": 69,
+            "official_aqi": 66,
+            "difference": 3,
+            "in_evaluation_period": true,
+            "has_preceding_24h_in_dataset": true,
+            "dominant_pollutants": [
+              "pm10"
+            ],
+            "dominant_valid_hours": {
+              "pm10": 22
+            },
+            "export_only_aqi": 66,
+            "api_minus_export_only": 3
+          },
+          {
+            "issue_time_utc": "2026-09-21T20:30:00Z",
+            "issue_time_ist": "2026-09-22T02:00:00+05:30",
+            "calculated_aqi": 69,
+            "official_aqi": 66,
+            "difference": 3,
+            "in_evaluation_period": true,
+            "has_preceding_24h_in_dataset": true,
+            "dominant_pollutants": [
+              "pm10"
+            ],
+            "dominant_valid_hours": {
+              "pm10": 22
+            },
+            "export_only_aqi": 66,
+            "api_minus_export_only": 3
+          }
+        ]
+      }
+    },
+    "sewri": {
+      "status": "completed",
+      "headline": {
+        "pairs": 168,
+        "exact_matches": 139,
+        "within_one_point": 168,
+        "mean_signed_error": 0.041666666666666664,
+        "mae": 0.17261904761904762,
+        "rmse": 0.4154744849194083,
+        "maximum_absolute_error": 1,
+        "category_matches": 168
+      },
+      "availability": {
+        "both_available": 168
+      },
+      "report": "reports\\sewri_partial_official_aqi_comparison.json",
+      "reference_export_only_diagnostic": {
+        "metrics": {
+          "pairs": 168,
+          "exact_matches": 158,
+          "within_one_point": 168,
+          "mean_signed_error": 0.023809523809523808,
+          "mae": 0.05952380952380952,
+          "rmse": 0.2439750182371333,
+          "maximum_absolute_error": 1,
+          "category_matches": 168
+        },
+        "meaning": "Same six implemented AQI components with nonnegative nonmissing CPCB exported hours only, without additional API/project quality screens; diagnostic, not a replacement score or verified official production method.",
+        "extra_columns_nonmissing_hours": {
+          "NH3": 191,
+          "AT": 191,
+          "RH": 191,
+          "WS": 191,
+          "WD": 191,
+          "RF": 191,
+          "SR": 191,
+          "MH": 0,
+          "BP": 0
+        },
+        "worst_api_comparisons": [
+          {
+            "issue_time_utc": "2026-09-17T13:30:00Z",
+            "issue_time_ist": "2026-09-17T19:00:00+05:30",
+            "calculated_aqi": 42,
+            "official_aqi": 41,
+            "difference": 1,
+            "in_evaluation_period": true,
+            "has_preceding_24h_in_dataset": true,
+            "dominant_pollutants": [
+              "pm10"
+            ],
+            "dominant_valid_hours": {
+              "pm10": 23
+            },
+            "export_only_aqi": 41,
+            "api_minus_export_only": 1
+          },
+          {
+            "issue_time_utc": "2026-09-17T14:30:00Z",
+            "issue_time_ist": "2026-09-17T20:00:00+05:30",
+            "calculated_aqi": 42,
+            "official_aqi": 41,
+            "difference": 1,
+            "in_evaluation_period": true,
+            "has_preceding_24h_in_dataset": true,
+            "dominant_pollutants": [
+              "pm10"
+            ],
+            "dominant_valid_hours": {
+              "pm10": 23
+            },
+            "export_only_aqi": 42,
+            "api_minus_export_only": 0
+          },
+          {
+            "issue_time_utc": "2026-09-17T18:30:00Z",
+            "issue_time_ist": "2026-09-18T00:00:00+05:30",
+            "calculated_aqi": 42,
+            "official_aqi": 41,
+            "difference": 1,
+            "in_evaluation_period": true,
+            "has_preceding_24h_in_dataset": true,
+            "dominant_pollutants": [
+              "pm10"
+            ],
+            "dominant_valid_hours": {
+              "pm10": 21
+            },
+            "export_only_aqi": 42,
+            "api_minus_export_only": 0
+          }
+        ]
+      }
+    },
+    "bhandup": {
+      "status": "completed",
+      "headline": {
+        "pairs": 168,
+        "exact_matches": 85,
+        "within_one_point": 110,
+        "mean_signed_error": -0.5535714285714286,
+        "mae": 1.3035714285714286,
+        "rmse": 2.17534890469158,
+        "maximum_absolute_error": 7,
+        "category_matches": 153
+      },
+      "availability": {
+        "both_available": 168
+      },
+      "report": "reports\\bhandup_partial_official_aqi_comparison.json",
+      "reference_export_only_diagnostic": {
+        "metrics": {
+          "pairs": 168,
+          "exact_matches": 131,
+          "within_one_point": 150,
+          "mean_signed_error": -0.4583333333333333,
+          "mae": 0.5178571428571429,
+          "rmse": 1.320623950656514,
+          "maximum_absolute_error": 5,
+          "category_matches": 162
+        },
+        "meaning": "Same six implemented AQI components with nonnegative nonmissing CPCB exported hours only, without additional API/project quality screens; diagnostic, not a replacement score or verified official production method.",
+        "extra_columns_nonmissing_hours": {
+          "NH3": 191,
+          "AT": 191,
+          "RH": 191,
+          "WS": 0,
+          "WD": 0,
+          "RF": 0,
+          "SR": 0,
+          "MH": 0,
+          "BP": 0
+        },
+        "worst_api_comparisons": [
+          {
+            "issue_time_utc": "2026-09-17T08:30:00Z",
+            "issue_time_ist": "2026-09-17T14:00:00+05:30",
+            "calculated_aqi": 49,
+            "official_aqi": 56,
+            "difference": -7,
+            "in_evaluation_period": true,
+            "has_preceding_24h_in_dataset": true,
+            "dominant_pollutants": [
+              "pm10"
+            ],
+            "dominant_valid_hours": {
+              "pm10": 23
+            },
+            "export_only_aqi": 51,
+            "api_minus_export_only": -2
+          },
+          {
+            "issue_time_utc": "2026-09-17T02:30:00Z",
+            "issue_time_ist": "2026-09-17T08:00:00+05:30",
+            "calculated_aqi": 42,
+            "official_aqi": 48,
+            "difference": -6,
+            "in_evaluation_period": true,
+            "has_preceding_24h_in_dataset": true,
+            "dominant_pollutants": [
+              "pm10"
+            ],
+            "dominant_valid_hours": {
+              "pm10": 23
+            },
+            "export_only_aqi": 44,
+            "api_minus_export_only": -2
+          },
+          {
+            "issue_time_utc": "2026-09-17T03:30:00Z",
+            "issue_time_ist": "2026-09-17T09:00:00+05:30",
+            "calculated_aqi": 45,
+            "official_aqi": 51,
+            "difference": -6,
+            "in_evaluation_period": true,
+            "has_preceding_24h_in_dataset": true,
+            "dominant_pollutants": [
+              "pm10"
+            ],
+            "dominant_valid_hours": {
+              "pm10": 23
+            },
+            "export_only_aqi": 47,
+            "api_minus_export_only": -2
+          }
+        ]
+      }
+    },
+    "byculla": {
+      "status": "completed",
+      "headline": {
+        "pairs": 143,
+        "exact_matches": 114,
+        "within_one_point": 141,
+        "mean_signed_error": -0.06293706293706294,
+        "mae": 0.21678321678321677,
+        "rmse": 0.4947274449181537,
+        "maximum_absolute_error": 2,
+        "category_matches": 143
+      },
+      "availability": {
+        "both_available": 143,
+        "both_unavailable": 23,
+        "official_only": 2
+      },
+      "report": "reports\\byculla_partial_official_aqi_comparison.json",
+      "reference_export_only_diagnostic": {
+        "metrics": {
+          "pairs": 145,
+          "exact_matches": 136,
+          "within_one_point": 145,
+          "mean_signed_error": -0.006896551724137931,
+          "mae": 0.06206896551724138,
+          "rmse": 0.2491364395612199,
+          "maximum_absolute_error": 1,
+          "category_matches": 145
+        },
+        "meaning": "Same six implemented AQI components with nonnegative nonmissing CPCB exported hours only, without additional API/project quality screens; diagnostic, not a replacement score or verified official production method.",
+        "extra_columns_nonmissing_hours": {
+          "NH3": 191,
+          "AT": 191,
+          "RH": 191,
+          "WS": 191,
+          "WD": 191,
+          "RF": 191,
+          "SR": 191,
+          "MH": 0,
+          "BP": 0
+        },
+        "worst_api_comparisons": [
+          {
+            "issue_time_utc": "2026-09-22T00:30:00Z",
+            "issue_time_ist": "2026-09-22T06:00:00+05:30",
+            "calculated_aqi": 42,
+            "official_aqi": 44,
+            "difference": -2,
+            "in_evaluation_period": true,
+            "has_preceding_24h_in_dataset": true,
+            "dominant_pollutants": [
+              "pm10"
+            ],
+            "dominant_valid_hours": {
+              "pm10": 16
+            },
+            "export_only_aqi": 44,
+            "api_minus_export_only": -2
+          },
+          {
+            "issue_time_utc": "2026-09-22T01:30:00Z",
+            "issue_time_ist": "2026-09-22T07:00:00+05:30",
+            "calculated_aqi": 44,
+            "official_aqi": 46,
+            "difference": -2,
+            "in_evaluation_period": true,
+            "has_preceding_24h_in_dataset": true,
+            "dominant_pollutants": [
+              "pm10"
+            ],
+            "dominant_valid_hours": {
+              "pm10": 17
+            },
+            "export_only_aqi": 45,
+            "api_minus_export_only": -1
+          },
+          {
+            "issue_time_utc": "2026-09-16T18:30:00Z",
+            "issue_time_ist": "2026-09-17T00:00:00+05:30",
+            "calculated_aqi": 28,
+            "official_aqi": 27,
+            "difference": 1,
+            "in_evaluation_period": true,
+            "has_preceding_24h_in_dataset": true,
+            "dominant_pollutants": [
+              "pm10"
+            ],
+            "dominant_valid_hours": {
+              "pm10": 23
+            },
+            "export_only_aqi": 28,
+            "api_minus_export_only": 0
+          }
+        ]
+      }
+    }
+  },
+  "summary": {
+    "stations": [
+      {
+        "scope": "malad",
+        "station": "Malad West, Mumbai - IITM",
+        "source_policy_id": 6,
+        "calculation_run_id": 5,
+        "complete_concentration_hours": 1416,
+        "complete_concentration_matches": 1416,
+        "new_quarter_rows": 5837,
+        "aqi": {
+          "pairs": 168,
+          "exact_matches": 89,
+          "within_one_point": 132,
+          "mean_signed_error": -1.5773809523809523,
+          "mae": 1.8154761904761905,
+          "rmse": 3.7376781690292833,
+          "maximum_absolute_error": 16,
+          "category_matches": 157
+        },
+        "availability": {
+          "both_available": 168
+        }
+      },
+      {
+        "scope": "borivali",
+        "station": "Borivali East, Mumbai - IITM",
+        "source_policy_id": 7,
+        "calculation_run_id": 6,
+        "complete_concentration_hours": 1254,
+        "complete_concentration_matches": 1254,
+        "new_quarter_rows": 5132,
+        "aqi": {
+          "pairs": 168,
+          "exact_matches": 108,
+          "within_one_point": 155,
+          "mean_signed_error": 0.19642857142857142,
+          "mae": 0.43452380952380953,
+          "rmse": 0.7676494735787385,
+          "maximum_absolute_error": 2,
+          "category_matches": 163
+        },
+        "availability": {
+          "both_available": 168
+        }
+      },
+      {
+        "scope": "chakala",
+        "station": "Chakala-Andheri East, Mumbai - IITM",
+        "source_policy_id": 8,
+        "calculation_run_id": 7,
+        "complete_concentration_hours": 1389,
+        "complete_concentration_matches": 1389,
+        "new_quarter_rows": 5795,
+        "aqi": {
+          "pairs": 168,
+          "exact_matches": 100,
+          "within_one_point": 137,
+          "mean_signed_error": 0.4583333333333333,
+          "mae": 0.7083333333333334,
+          "rmse": 1.2511899098363088,
+          "maximum_absolute_error": 4,
+          "category_matches": 167
+        },
+        "availability": {
+          "both_available": 168
+        }
+      },
+      {
+        "scope": "sewri",
+        "station": "Sewri, Mumbai - BMC",
+        "source_policy_id": 9,
+        "calculation_run_id": 8,
+        "complete_concentration_hours": 1293,
+        "complete_concentration_matches": 1293,
+        "new_quarter_rows": 5349,
+        "aqi": {
+          "pairs": 168,
+          "exact_matches": 139,
+          "within_one_point": 168,
+          "mean_signed_error": 0.041666666666666664,
+          "mae": 0.17261904761904762,
+          "rmse": 0.4154744849194083,
+          "maximum_absolute_error": 1,
+          "category_matches": 168
+        },
+        "availability": {
+          "both_available": 168
+        }
+      },
+      {
+        "scope": "bhandup",
+        "station": "Khindipada-Bhandup West, Mumbai - IITM",
+        "source_policy_id": 10,
+        "calculation_run_id": 9,
+        "complete_concentration_hours": 1405,
+        "complete_concentration_matches": 1405,
+        "new_quarter_rows": 5793,
+        "aqi": {
+          "pairs": 168,
+          "exact_matches": 85,
+          "within_one_point": 110,
+          "mean_signed_error": -0.5535714285714286,
+          "mae": 1.3035714285714286,
+          "rmse": 2.17534890469158,
+          "maximum_absolute_error": 7,
+          "category_matches": 153
+        },
+        "availability": {
+          "both_available": 168
+        }
+      },
+      {
+        "scope": "byculla",
+        "station": "Byculla, Mumbai - BMC",
+        "source_policy_id": 11,
+        "calculation_run_id": 10,
+        "complete_concentration_hours": 1246,
+        "complete_concentration_matches": 1246,
+        "new_quarter_rows": 5251,
+        "aqi": {
+          "pairs": 143,
+          "exact_matches": 114,
+          "within_one_point": 141,
+          "mean_signed_error": -0.06293706293706294,
+          "mae": 0.21678321678321677,
+          "rmse": 0.4947274449181537,
+          "maximum_absolute_error": 2,
+          "category_matches": 143
+        },
+        "availability": {
+          "both_available": 143,
+          "both_unavailable": 23,
+          "official_only": 2
+        }
+      }
+    ],
+    "complete_concentration_pairs": 8003,
+    "complete_concentration_matches": 8003,
+    "new_original_quarter_rows": 33157,
+    "overall_aqi": {
+      "pairs": 983,
+      "exact_matches": 635,
+      "within_one_point": 843,
+      "mean_signed_error": -0.254323499491353,
+      "mae": 0.7894201424211598,
+      "rmse": 1.9051784653256476,
+      "maximum_absolute_error": 16,
+      "category_matches": 951
+    }
+  },
+  "verification": {
+    "tests_passed": 68,
+    "raw_observations_preserved": 455029,
+    "normalized_hourly_preserved": 599256,
+    "prior_aqi_runs_preserved": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "formula_unchanged": true,
+    "independent_reconstructed_hour_checks": 9024,
+    "source_quarter_hashes_and_lineage_checked": 33119,
+    "independent_pollutant_window_checks": 6912,
+    "station_result_hashes_checked": 1152,
+    "borivali_offline_rerun": {
+      "source_policy_id": 7,
+      "calculation_run_id": 6,
+      "new_hourly_rows": 0,
+      "new_pollutant_windows": 0,
+      "new_station_results": 0,
+      "official_comparison_unchanged": true
+    }
+  },
+  "malad_missing_CO_example": {
+    "issue_ist": "2026-09-22T04:00:00+05:30",
+    "api_aqi": 50,
+    "official_aqi": 66,
+    "export_only_aqi": 66,
+    "api_component_windows": [
+      {
+        "parameter_name": "co",
+        "concentration": null,
+        "display_index": null,
+        "status": "insufficient_valid_hours",
+        "valid_hours": 6
+      },
+      {
+        "parameter_name": "no2",
+        "concentration": 14.496818181818181,
+        "display_index": 18,
+        "status": "available",
+        "valid_hours": 22
+      },
+      {
+        "parameter_name": "o3",
+        "concentration": null,
+        "display_index": null,
+        "status": "insufficient_valid_hours",
+        "valid_hours": 6
+      },
+      {
+        "parameter_name": "pm10",
+        "concentration": 49.545227272727274,
+        "display_index": 50,
+        "status": "available",
+        "valid_hours": 22
+      },
+      {
+        "parameter_name": "pm25",
+        "concentration": 20.736439393939396,
+        "display_index": 35,
+        "status": "available",
+        "valid_hours": 22
+      },
+      {
+        "parameter_name": "so2",
+        "concentration": 8.766060606060606,
+        "display_index": 11,
+        "status": "available",
+        "valid_hours": 22
+      }
+    ]
+  },
+  "limitations": [
+    "All checks are limited to supplied station/date scopes, not all 87 days or all 35 imported stations.",
+    "Eight-hour 8/8 completeness remains the existing conservative policy; missing API hours can exclude the dominant pollutant even when three other pollutants permit an overall AQI.",
+    "NH3 and weather values are preserved in original exports and inventoried here; they have not been imported into the API reconstruction or added to the AQI method.",
+    "The files do not label numeric units explicitly; interpreted units rely on protocol conventions and feed-specific numerical reconciliation.",
+    "These are source/AQI reconstruction checks; no forecast model was trained or evaluated."
+  ],
+  "next_data_action": "Use provenance-tracked original CPCB export records as an additional historical source where API hours are missing, with explicit source selection and QC. Do not zero-fill or change eight-hour completeness just to match official AQI.",
+  "completed_at_utc": "2026-11-28T08:56:14.103839+00:00",
+  "status": "completed_with_documented_source_and_AQI_residuals",
+  "unresolved_cases": {
+    "byculla": "Of 168 scheduled issue times, 143 are comparable, 23 have neither AQI available, and 2 have official AQI but insufficient calculated inputs.",
+    "malad": "API missing hours can exclude CO under the unchanged 8/8 policy. At 22 September 04:00 IST, API reconstruction gives AQI50, original CPCB-export calculation gives66, official66.",
+    "bhandup": "Residuals also exist when calculating from CPCB exported concentrations directly: MAE0.518 and maximum error5. API gaps alone do not explain every discrepancy."
+  }
+}

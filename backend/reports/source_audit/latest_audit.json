@@ -1,0 +1,87 @@
+{
+  "retrieved_at_utc": "2026-11-27T06:02:58.253802+00:00",
+  "sources": {
+    "cpcb": {
+      "status": "request_failed",
+      "error_type": "TimeoutError"
+    },
+    "openaq": {
+      "status": "sample_received",
+      "locations_in_first_page": 52,
+      "pagination_complete": true,
+      "note": "Location discovery only; hourly concentrations and metadata still need auditing."
+    }
+  },
+  "database_used": false,
+  "hourly_samples": [
+    {
+      "location_id": 6945,
+      "station": "Kurla, Mumbai - MPCB",
+      "sensor_id": 12235834,
+      "parameter": "pm25",
+      "metadata_unit": "\u00b5g/m\u00b3",
+      "window": "recent",
+      "requested_start_utc": "2026-11-26T00:00:00Z",
+      "requested_end_utc": "2026-11-27T00:00:00Z",
+      "csv_path": "D:\\Programs\\Shwas-v2\\data\\download\\openaq\\samples\\6945_12235834_pm25_recent_20261127T060410Z.csv",
+      "status": "sample_received",
+      "rows": 18,
+      "raw_sha256": "0c99edaef3d3db645f366aea6121c0db9b51051e3afada9618667e8e45dc1b6c"
+    },
+    {
+      "location_id": 3409482,
+      "station": "Bandra Kurla Complex, Mumbai - MPCB",
+      "sensor_id": 12238375,
+      "parameter": "pm25",
+      "metadata_unit": "\u00b5g/m\u00b3",
+      "window": "recent",
+      "requested_start_utc": "2026-11-26T00:00:00Z",
+      "requested_end_utc": "2026-11-27T00:00:00Z",
+      "csv_path": "D:\\Programs\\Shwas-v2\\data\\download\\openaq\\samples\\3409482_12238375_pm25_recent_20261127T060410Z.csv",
+      "status": "sample_received",
+      "rows": 19,
+      "raw_sha256": "9e34ad130ffcf2d62a85df93dfc67a13ca3c6e507bff2361a31b7f6bd40d47c9"
+    },
+    {
+      "location_id": 3409482,
+      "station": "Bandra Kurla Complex, Mumbai - MPCB",
+      "sensor_id": 12238374,
+      "parameter": "pm10",
+      "metadata_unit": "\u00b5g/m\u00b3",
+      "window": "recent",
+      "requested_start_utc": "2026-11-26T00:00:00Z",
+      "requested_end_utc": "2026-11-27T00:00:00Z",
+      "csv_path": "D:\\Programs\\Shwas-v2\\data\\download\\openaq\\samples\\3409482_12238374_pm10_recent_20261127T060410Z.csv",
+      "status": "sample_received",
+      "rows": 19,
+      "raw_sha256": "3c8352acfd7343f06ba8eabe375b8886833376f81ac26040b839685db267007e"
+    },
+    {
+      "location_id": 6945,
+      "station": "Kurla, Mumbai - MPCB",
+      "sensor_id": 12235834,
+      "parameter": "pm25",
+      "metadata_unit": "\u00b5g/m\u00b3",
+      "window": "september",
+      "requested_start_utc": "2026-09-01T00:00:00Z",
+      "requested_end_utc": "2026-09-02T00:00:00Z",
+      "status": "empty",
+      "rows": 0,
+      "raw_sha256": "16e19fd68a809e19858e829939b21b8ac92af736ffc5963cd91c0c8d9849ee2d"
+    },
+    {
+      "location_id": 3409482,
+      "station": "Bandra Kurla Complex, Mumbai - MPCB",
+      "sensor_id": 12238375,
+      "parameter": "pm25",
+      "metadata_unit": "\u00b5g/m\u00b3",
+      "window": "september",
+      "requested_start_utc": "2026-09-01T00:00:00Z",
+      "requested_end_utc": "2026-09-02T00:00:00Z",
+      "csv_path": "D:\\Programs\\Shwas-v2\\data\\download\\openaq\\samples\\3409482_12238375_pm25_september_20261127T060410Z.csv",
+      "status": "sample_received",
+      "rows": 24,
+      "raw_sha256": "797daadb0adaf84ee1df669d0f5bb1c7cdeb6de2c4aed5bf93489a148898751b"
+    }
+  ]
+}

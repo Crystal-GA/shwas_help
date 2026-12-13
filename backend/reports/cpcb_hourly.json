@@ -1,0 +1,69 @@
+{
+  "policy_id": 4,
+  "policy_sha256": "caec72ac2ff09b7d5cbf2781659bc3f7cf067813066d6ceb9d147b245a73c888",
+  "quarter_rows_inserted": 0,
+  "quarter_rows_unchanged": 0,
+  "quarter_rows_used": 9004,
+  "hourly_rows": 3072,
+  "hourly_inserted": 0,
+  "hourly_unchanged": 3072,
+  "original_hourly_raw_count": 455029,
+  "complete_reference_pairs": 2092,
+  "complete_reference_matches": 2092,
+  "comparable_pairs": 2381,
+  "matches": 2371,
+  "mismatches": 10,
+  "strict_quality_rows": 1956,
+  "missing_quarter_slots": 3284,
+  "flags": {
+    "missing_quarters": 980,
+    "suspect_flatline_12h": 166
+  },
+  "policy": {
+    "kind": "cpcb_compatible_hourly_v1",
+    "source_files": {
+      "data/download/cpcb/bkc_mpcb/Advance_Search_1795841569572.xlsx": "297d0b3ee27b0d8194ddcaf3655d8924c8852309e101ad432d532dfeb1a0f0e0",
+      "data/download/cpcb/kurla_mpcb/Advance_Search_1795841599976.xlsx": "01a71fb2e8e3a7f72a0cd8b83871e08542d26af6a9551aa8999f0e8a1ebe5ea4"
+    },
+    "input_sha256": "5a2dc9a04a77e3a5a594570aab9bcdae76f39675d5e78a27c4593c7d63761ea0",
+    "code_sha256": "24fbb8c0b023ff36ba80c01274e6b89a3307e14865aee4dd70079c0418a1e4f5",
+    "scope": [
+      {
+        "location_id": 3409482,
+        "start_utc": "2026-08-31 18:30:00",
+        "end_exclusive_utc": "2026-09-08 18:30:00"
+      },
+      {
+        "location_id": 6945,
+        "start_utc": "2026-08-31 18:30:00",
+        "end_exclusive_utc": "2026-09-08 18:30:00"
+      }
+    ],
+    "grouping": "Hour [a,b) uses original source intervals [a-15min,b-15min); source timestamps unchanged",
+    "factors": {
+      "pm25": 1,
+      "pm10": 1,
+      "no": 1,
+      "no2": 1,
+      "nox": 1000,
+      "so2": 1,
+      "co": 1,
+      "o3": 1
+    },
+    "units": {
+      "pm25": "ug/m3",
+      "pm10": "ug/m3",
+      "no": "ug/m3",
+      "no2": "ug/m3",
+      "nox": "ppb",
+      "so2": "ug/m3",
+      "co": "mg/m3",
+      "o3": "ug/m3"
+    },
+    "unit_basis": "CPCB protocol convention plus numeric parity; workbook units absent. No ideal-gas conversion.",
+    "quality": "Four nonmissing nonnegative, complete, provider-unflagged quarter-hours; trailing flatline and paired-PM screening.",
+    "regulatory_status": "Reconstructed CPCB-compatible concentrations, not official AQI or certified measurements",
+    "reference_protocol": "https://cpcb.nic.in/upload/caaqm/Protocol_CAAQM.pdf"
+  },
+  "built_at_utc": "2026-11-28T05:08:51.019274+00:00"
+}

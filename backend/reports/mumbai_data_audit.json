@@ -1,0 +1,6900 @@
+{
+  "started_at_utc": "2026-11-29T04:14:54.650381+00:00",
+  "stations": [
+    {
+      "station": "Bandra Kurla Complex, Mumbai - IITM",
+      "verified_values": 47906,
+      "missing_values": 32538,
+      "negative_values_preserved": 0,
+      "parameters": {
+        "at": {
+          "slots": 2111,
+          "reported": 30,
+          "missing": 2081
+        },
+        "benzene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "bp": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "co": {
+          "slots": 2111,
+          "reported": 1507,
+          "missing": 604
+        },
+        "mh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "mp-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "nh3": {
+          "slots": 2111,
+          "reported": 1527,
+          "missing": 584
+        },
+        "no": {
+          "slots": 2111,
+          "reported": 1540,
+          "missing": 571
+        },
+        "no2": {
+          "slots": 2111,
+          "reported": 1536,
+          "missing": 575
+        },
+        "nox": {
+          "slots": 2111,
+          "reported": 1581,
+          "missing": 530
+        },
+        "o-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "o3": {
+          "slots": 2111,
+          "reported": 1555,
+          "missing": 556
+        },
+        "pm10": {
+          "slots": 2111,
+          "reported": 1562,
+          "missing": 549
+        },
+        "pm25": {
+          "slots": 2111,
+          "reported": 1438,
+          "missing": 673
+        },
+        "rf": {
+          "slots": 2111,
+          "reported": 12,
+          "missing": 2099
+        },
+        "rh": {
+          "slots": 2111,
+          "reported": 36,
+          "missing": 2075
+        },
+        "so2": {
+          "slots": 2111,
+          "reported": 1560,
+          "missing": 551
+        },
+        "sr": {
+          "slots": 2111,
+          "reported": 33,
+          "missing": 2078
+        },
+        "toluene": {
+          "slots": 2111,
+          "reported": 35,
+          "missing": 2076
+        },
+        "wd": {
+          "slots": 2111,
+          "reported": 33,
+          "missing": 2078
+        },
+        "ws": {
+          "slots": 2111,
+          "reported": 1,
+          "missing": 2110
+        },
+        "xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "aqi": {
+          "slots": 1464,
+          "reported": 1382,
+          "missing": 82
+        }
+      },
+      "selection_counts": [
+        {
+          "selected_source": null,
+          "n": 8314,
+          "missing": "8314",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "cpcb_export",
+          "n": 10685,
+          "missing": "0",
+          "eligible": "10683"
+        }
+      ],
+      "aqi_statuses": [
+        {
+          "status": "insufficient_data",
+          "n": 696
+        },
+        {
+          "status": "calculated",
+          "n": 1415
+        }
+      ]
+    },
+    {
+      "station": "Bandra Kurla Complex, Mumbai - MPCB",
+      "verified_values": 47906,
+      "missing_values": 14861,
+      "negative_values_preserved": 0,
+      "parameters": {
+        "at": {
+          "slots": 2111,
+          "reported": 1882,
+          "missing": 229
+        },
+        "benzene": {
+          "slots": 2111,
+          "reported": 1905,
+          "missing": 206
+        },
+        "bp": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "co": {
+          "slots": 2111,
+          "reported": 1743,
+          "missing": 368
+        },
+        "mh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "mp-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "nh3": {
+          "slots": 2111,
+          "reported": 1595,
+          "missing": 516
+        },
+        "no": {
+          "slots": 2111,
+          "reported": 1789,
+          "missing": 322
+        },
+        "no2": {
+          "slots": 2111,
+          "reported": 1825,
+          "missing": 286
+        },
+        "nox": {
+          "slots": 2111,
+          "reported": 1839,
+          "missing": 272
+        },
+        "o-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "o3": {
+          "slots": 2111,
+          "reported": 1859,
+          "missing": 252
+        },
+        "pm10": {
+          "slots": 2111,
+          "reported": 1898,
+          "missing": 213
+        },
+        "pm25": {
+          "slots": 2111,
+          "reported": 1906,
+          "missing": 205
+        },
+        "rf": {
+          "slots": 2111,
+          "reported": 1941,
+          "missing": 170
+        },
+        "rh": {
+          "slots": 2111,
+          "reported": 1940,
+          "missing": 171
+        },
+        "so2": {
+          "slots": 2111,
+          "reported": 1910,
+          "missing": 201
+        },
+        "sr": {
+          "slots": 2111,
+          "reported": 1940,
+          "missing": 171
+        },
+        "toluene": {
+          "slots": 2111,
+          "reported": 1905,
+          "missing": 206
+        },
+        "wd": {
+          "slots": 2111,
+          "reported": 1940,
+          "missing": 171
+        },
+        "ws": {
+          "slots": 2111,
+          "reported": 1941,
+          "missing": 170
+        },
+        "xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "aqi": {
+          "slots": 1464,
+          "reported": 1287,
+          "missing": 177
+        }
+      },
+      "selection_counts": [
+        {
+          "selected_source": "cpcb_export",
+          "n": 13012,
+          "missing": "0",
+          "eligible": "13012"
+        },
+        {
+          "selected_source": null,
+          "n": 3004,
+          "missing": "3004",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "openaq_native_hourly",
+          "n": 2948,
+          "missing": "0",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "openaq_reconstructed",
+          "n": 171,
+          "missing": "0",
+          "eligible": "171"
+        }
+      ],
+      "aqi_statuses": [
+        {
+          "status": "insufficient_data",
+          "n": 175
+        },
+        {
+          "status": "calculated",
+          "n": 1953
+        }
+      ]
+    },
+    {
+      "station": "Bandra, Mumbai - MPCB",
+      "verified_values": 47906,
+      "missing_values": 47906,
+      "negative_values_preserved": 0,
+      "parameters": {
+        "at": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "benzene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "bp": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "co": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "mh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "mp-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "nh3": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "no": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "no2": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "nox": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "o-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "o3": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "pm10": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "pm25": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "rf": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "rh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "so2": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "sr": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "toluene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "wd": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "ws": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "aqi": {
+          "slots": 1464,
+          "reported": 0,
+          "missing": 1464
+        }
+      },
+      "selection_counts": [
+        {
+          "selected_source": null,
+          "n": 18999,
+          "missing": "18999",
+          "eligible": "0"
+        }
+      ],
+      "aqi_statuses": [
+        {
+          "status": "insufficient_data",
+          "n": 2111
+        }
+      ]
+    },
+    {
+      "station": "Borivali East, Mumbai - IITM",
+      "verified_values": 47906,
+      "missing_values": 30488,
+      "negative_values_preserved": 0,
+      "parameters": {
+        "at": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "benzene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "bp": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "co": {
+          "slots": 2111,
+          "reported": 2101,
+          "missing": 10
+        },
+        "mh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "mp-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "nh3": {
+          "slots": 2111,
+          "reported": 1999,
+          "missing": 112
+        },
+        "no": {
+          "slots": 2111,
+          "reported": 1999,
+          "missing": 112
+        },
+        "no2": {
+          "slots": 2111,
+          "reported": 1999,
+          "missing": 112
+        },
+        "nox": {
+          "slots": 2111,
+          "reported": 2003,
+          "missing": 108
+        },
+        "o-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "o3": {
+          "slots": 2111,
+          "reported": 1781,
+          "missing": 330
+        },
+        "pm10": {
+          "slots": 2111,
+          "reported": 2039,
+          "missing": 72
+        },
+        "pm25": {
+          "slots": 2111,
+          "reported": 2075,
+          "missing": 36
+        },
+        "rf": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "rh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "so2": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "sr": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "toluene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "wd": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "ws": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "aqi": {
+          "slots": 1464,
+          "reported": 1422,
+          "missing": 42
+        }
+      },
+      "selection_counts": [
+        {
+          "selected_source": "cpcb_export",
+          "n": 12376,
+          "missing": "0",
+          "eligible": "12376"
+        },
+        {
+          "selected_source": null,
+          "n": 3342,
+          "missing": "3342",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "openaq_native_hourly",
+          "n": 3223,
+          "missing": "0",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "openaq_reconstructed",
+          "n": 177,
+          "missing": "0",
+          "eligible": "177"
+        }
+      ],
+      "aqi_statuses": [
+        {
+          "status": "insufficient_data",
+          "n": 58
+        },
+        {
+          "status": "calculated",
+          "n": 2070
+        }
+      ]
+    },
+    {
+      "station": "Borivali East, Mumbai - MPCB",
+      "verified_values": 47906,
+      "missing_values": 26277,
+      "negative_values_preserved": 0,
+      "parameters": {
+        "at": {
+          "slots": 2111,
+          "reported": 931,
+          "missing": 1180
+        },
+        "benzene": {
+          "slots": 2111,
+          "reported": 1704,
+          "missing": 407
+        },
+        "bp": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "co": {
+          "slots": 2111,
+          "reported": 1603,
+          "missing": 508
+        },
+        "mh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "mp-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "nh3": {
+          "slots": 2111,
+          "reported": 1675,
+          "missing": 436
+        },
+        "no": {
+          "slots": 2111,
+          "reported": 1675,
+          "missing": 436
+        },
+        "no2": {
+          "slots": 2111,
+          "reported": 1675,
+          "missing": 436
+        },
+        "nox": {
+          "slots": 2111,
+          "reported": 1675,
+          "missing": 436
+        },
+        "o-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "o3": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "pm10": {
+          "slots": 2111,
+          "reported": 1581,
+          "missing": 530
+        },
+        "pm25": {
+          "slots": 2111,
+          "reported": 1673,
+          "missing": 438
+        },
+        "rf": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "rh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "so2": {
+          "slots": 2111,
+          "reported": 1616,
+          "missing": 495
+        },
+        "sr": {
+          "slots": 2111,
+          "reported": 1613,
+          "missing": 498
+        },
+        "toluene": {
+          "slots": 2111,
+          "reported": 1664,
+          "missing": 447
+        },
+        "wd": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "ws": {
+          "slots": 2111,
+          "reported": 1612,
+          "missing": 499
+        },
+        "xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "aqi": {
+          "slots": 1464,
+          "reported": 932,
+          "missing": 532
+        }
+      },
+      "selection_counts": [
+        {
+          "selected_source": "cpcb_export",
+          "n": 9823,
+          "missing": "0",
+          "eligible": "6807"
+        },
+        {
+          "selected_source": null,
+          "n": 6133,
+          "missing": "6133",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "openaq_native_hourly",
+          "n": 3155,
+          "missing": "0",
+          "eligible": "8"
+        }
+      ],
+      "aqi_statuses": [
+        {
+          "status": "insufficient_data",
+          "n": 619
+        },
+        {
+          "status": "calculated",
+          "n": 1508
+        }
+      ]
+    },
+    {
+      "station": "Byculla, Mumbai - BMC",
+      "verified_values": 47906,
+      "missing_values": 11266,
+      "negative_values_preserved": 0,
+      "parameters": {
+        "at": {
+          "slots": 2111,
+          "reported": 2111,
+          "missing": 0
+        },
+        "benzene": {
+          "slots": 2111,
+          "reported": 2111,
+          "missing": 0
+        },
+        "bp": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "co": {
+          "slots": 2111,
+          "reported": 2026,
+          "missing": 85
+        },
+        "mh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "mp-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "nh3": {
+          "slots": 2111,
+          "reported": 2096,
+          "missing": 15
+        },
+        "no": {
+          "slots": 2111,
+          "reported": 1995,
+          "missing": 116
+        },
+        "no2": {
+          "slots": 2111,
+          "reported": 2096,
+          "missing": 15
+        },
+        "nox": {
+          "slots": 2111,
+          "reported": 2096,
+          "missing": 15
+        },
+        "o-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "o3": {
+          "slots": 2111,
+          "reported": 2093,
+          "missing": 18
+        },
+        "pm10": {
+          "slots": 2111,
+          "reported": 2032,
+          "missing": 79
+        },
+        "pm25": {
+          "slots": 2111,
+          "reported": 2028,
+          "missing": 83
+        },
+        "rf": {
+          "slots": 2111,
+          "reported": 2111,
+          "missing": 0
+        },
+        "rh": {
+          "slots": 2111,
+          "reported": 2111,
+          "missing": 0
+        },
+        "so2": {
+          "slots": 2111,
+          "reported": 1901,
+          "missing": 210
+        },
+        "sr": {
+          "slots": 2111,
+          "reported": 2111,
+          "missing": 0
+        },
+        "toluene": {
+          "slots": 2111,
+          "reported": 2111,
+          "missing": 0
+        },
+        "wd": {
+          "slots": 2111,
+          "reported": 2111,
+          "missing": 0
+        },
+        "ws": {
+          "slots": 2111,
+          "reported": 2111,
+          "missing": 0
+        },
+        "xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "aqi": {
+          "slots": 1464,
+          "reported": 1389,
+          "missing": 75
+        }
+      },
+      "selection_counts": [
+        {
+          "selected_source": "cpcb_export",
+          "n": 14620,
+          "missing": "0",
+          "eligible": "14615"
+        },
+        {
+          "selected_source": null,
+          "n": 947,
+          "missing": "947",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "openaq_native_hourly",
+          "n": 3385,
+          "missing": "0",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "openaq_reconstructed",
+          "n": 183,
+          "missing": "0",
+          "eligible": "183"
+        }
+      ],
+      "aqi_statuses": [
+        {
+          "status": "insufficient_data",
+          "n": 90
+        },
+        {
+          "status": "calculated",
+          "n": 2038
+        }
+      ]
+    },
+    {
+      "station": "Chakala-Andheri East, Mumbai - IITM",
+      "verified_values": 47906,
+      "missing_values": 26724,
+      "negative_values_preserved": 0,
+      "parameters": {
+        "at": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "benzene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "bp": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "co": {
+          "slots": 2111,
+          "reported": 2064,
+          "missing": 47
+        },
+        "mh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "mp-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "nh3": {
+          "slots": 2111,
+          "reported": 1987,
+          "missing": 124
+        },
+        "no": {
+          "slots": 2111,
+          "reported": 1989,
+          "missing": 122
+        },
+        "no2": {
+          "slots": 2111,
+          "reported": 1989,
+          "missing": 122
+        },
+        "nox": {
+          "slots": 2111,
+          "reported": 1990,
+          "missing": 121
+        },
+        "o-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "o3": {
+          "slots": 2111,
+          "reported": 2064,
+          "missing": 47
+        },
+        "pm10": {
+          "slots": 2111,
+          "reported": 2029,
+          "missing": 82
+        },
+        "pm25": {
+          "slots": 2111,
+          "reported": 2031,
+          "missing": 80
+        },
+        "rf": {
+          "slots": 2111,
+          "reported": 1,
+          "missing": 2110
+        },
+        "rh": {
+          "slots": 2111,
+          "reported": 532,
+          "missing": 1579
+        },
+        "so2": {
+          "slots": 2111,
+          "reported": 1995,
+          "missing": 116
+        },
+        "sr": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "toluene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "wd": {
+          "slots": 2111,
+          "reported": 532,
+          "missing": 1579
+        },
+        "ws": {
+          "slots": 2111,
+          "reported": 532,
+          "missing": 1579
+        },
+        "xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "aqi": {
+          "slots": 1464,
+          "reported": 1447,
+          "missing": 17
+        }
+      },
+      "selection_counts": [
+        {
+          "selected_source": "cpcb_export",
+          "n": 14541,
+          "missing": "0",
+          "eligible": "14541"
+        },
+        {
+          "selected_source": "openaq_native_hourly",
+          "n": 3267,
+          "missing": "0",
+          "eligible": "0"
+        },
+        {
+          "selected_source": null,
+          "n": 1133,
+          "missing": "1133",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "openaq_reconstructed",
+          "n": 194,
+          "missing": "0",
+          "eligible": "194"
+        }
+      ],
+      "aqi_statuses": [
+        {
+          "status": "insufficient_data",
+          "n": 40
+        },
+        {
+          "status": "calculated",
+          "n": 2088
+        }
+      ]
+    },
+    {
+      "station": "Chembur, Mumbai - MPCB",
+      "verified_values": 47906,
+      "missing_values": 13097,
+      "negative_values_preserved": 0,
+      "parameters": {
+        "at": {
+          "slots": 2111,
+          "reported": 1890,
+          "missing": 221
+        },
+        "benzene": {
+          "slots": 2111,
+          "reported": 1978,
+          "missing": 133
+        },
+        "bp": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "co": {
+          "slots": 2111,
+          "reported": 1982,
+          "missing": 129
+        },
+        "mh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "mp-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "nh3": {
+          "slots": 2111,
+          "reported": 1999,
+          "missing": 112
+        },
+        "no": {
+          "slots": 2111,
+          "reported": 1967,
+          "missing": 144
+        },
+        "no2": {
+          "slots": 2111,
+          "reported": 1972,
+          "missing": 139
+        },
+        "nox": {
+          "slots": 2111,
+          "reported": 1973,
+          "missing": 138
+        },
+        "o-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "o3": {
+          "slots": 2111,
+          "reported": 1952,
+          "missing": 159
+        },
+        "pm10": {
+          "slots": 2111,
+          "reported": 1965,
+          "missing": 146
+        },
+        "pm25": {
+          "slots": 2111,
+          "reported": 1964,
+          "missing": 147
+        },
+        "rf": {
+          "slots": 2111,
+          "reported": 2002,
+          "missing": 109
+        },
+        "rh": {
+          "slots": 2111,
+          "reported": 1885,
+          "missing": 226
+        },
+        "so2": {
+          "slots": 2111,
+          "reported": 1994,
+          "missing": 117
+        },
+        "sr": {
+          "slots": 2111,
+          "reported": 2002,
+          "missing": 109
+        },
+        "toluene": {
+          "slots": 2111,
+          "reported": 1977,
+          "missing": 134
+        },
+        "wd": {
+          "slots": 2111,
+          "reported": 2002,
+          "missing": 109
+        },
+        "ws": {
+          "slots": 2111,
+          "reported": 2002,
+          "missing": 109
+        },
+        "xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "aqi": {
+          "slots": 1464,
+          "reported": 1303,
+          "missing": 161
+        }
+      },
+      "selection_counts": [
+        {
+          "selected_source": "cpcb_export",
+          "n": 13828,
+          "missing": "0",
+          "eligible": "13817"
+        },
+        {
+          "selected_source": null,
+          "n": 1564,
+          "missing": "1564",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "openaq_native_hourly",
+          "n": 3735,
+          "missing": "0",
+          "eligible": "12"
+        }
+      ],
+      "aqi_statuses": [
+        {
+          "status": "insufficient_data",
+          "n": 180
+        },
+        {
+          "status": "calculated",
+          "n": 1947
+        }
+      ]
+    },
+    {
+      "station": "Colaba, Mumbai - MPCB",
+      "verified_values": 47906,
+      "missing_values": 33181,
+      "negative_values_preserved": 0,
+      "parameters": {
+        "at": {
+          "slots": 2111,
+          "reported": 411,
+          "missing": 1700
+        },
+        "benzene": {
+          "slots": 2111,
+          "reported": 1192,
+          "missing": 919
+        },
+        "bp": {
+          "slots": 2111,
+          "reported": 411,
+          "missing": 1700
+        },
+        "co": {
+          "slots": 2111,
+          "reported": 411,
+          "missing": 1700
+        },
+        "mh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "mp-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "nh3": {
+          "slots": 2111,
+          "reported": 1246,
+          "missing": 865
+        },
+        "no": {
+          "slots": 2111,
+          "reported": 1246,
+          "missing": 865
+        },
+        "no2": {
+          "slots": 2111,
+          "reported": 1246,
+          "missing": 865
+        },
+        "nox": {
+          "slots": 2111,
+          "reported": 1246,
+          "missing": 865
+        },
+        "o-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "o3": {
+          "slots": 2111,
+          "reported": 413,
+          "missing": 1698
+        },
+        "pm10": {
+          "slots": 2111,
+          "reported": 1242,
+          "missing": 869
+        },
+        "pm25": {
+          "slots": 2111,
+          "reported": 1241,
+          "missing": 870
+        },
+        "rf": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "rh": {
+          "slots": 2111,
+          "reported": 411,
+          "missing": 1700
+        },
+        "so2": {
+          "slots": 2111,
+          "reported": 1209,
+          "missing": 902
+        },
+        "sr": {
+          "slots": 2111,
+          "reported": 213,
+          "missing": 1898
+        },
+        "toluene": {
+          "slots": 2111,
+          "reported": 1192,
+          "missing": 919
+        },
+        "wd": {
+          "slots": 2111,
+          "reported": 411,
+          "missing": 1700
+        },
+        "ws": {
+          "slots": 2111,
+          "reported": 411,
+          "missing": 1700
+        },
+        "xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "aqi": {
+          "slots": 1464,
+          "reported": 573,
+          "missing": 891
+        }
+      },
+      "selection_counts": [
+        {
+          "selected_source": null,
+          "n": 9776,
+          "missing": "9776",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "cpcb_export",
+          "n": 7008,
+          "missing": "0",
+          "eligible": "5396"
+        },
+        {
+          "selected_source": "openaq_native_hourly",
+          "n": 2343,
+          "missing": "0",
+          "eligible": "12"
+        }
+      ],
+      "aqi_statuses": [
+        {
+          "status": "insufficient_data",
+          "n": 945
+        },
+        {
+          "status": "calculated",
+          "n": 1182
+        }
+      ]
+    },
+    {
+      "station": "Deonar, Mumbai - IITM",
+      "verified_values": 47906,
+      "missing_values": 24312,
+      "negative_values_preserved": 0,
+      "parameters": {
+        "at": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "benzene": {
+          "slots": 2111,
+          "reported": 2039,
+          "missing": 72
+        },
+        "bp": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "co": {
+          "slots": 2111,
+          "reported": 2053,
+          "missing": 58
+        },
+        "mh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "mp-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "nh3": {
+          "slots": 2111,
+          "reported": 1997,
+          "missing": 114
+        },
+        "no": {
+          "slots": 2111,
+          "reported": 2004,
+          "missing": 107
+        },
+        "no2": {
+          "slots": 2111,
+          "reported": 2020,
+          "missing": 91
+        },
+        "nox": {
+          "slots": 2111,
+          "reported": 2004,
+          "missing": 107
+        },
+        "o-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "o3": {
+          "slots": 2111,
+          "reported": 1968,
+          "missing": 143
+        },
+        "pm10": {
+          "slots": 2111,
+          "reported": 2043,
+          "missing": 68
+        },
+        "pm25": {
+          "slots": 2111,
+          "reported": 1962,
+          "missing": 149
+        },
+        "rf": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "rh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "so2": {
+          "slots": 2111,
+          "reported": 2043,
+          "missing": 68
+        },
+        "sr": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "toluene": {
+          "slots": 2111,
+          "reported": 2039,
+          "missing": 72
+        },
+        "wd": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "ws": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "aqi": {
+          "slots": 1464,
+          "reported": 1422,
+          "missing": 42
+        }
+      },
+      "selection_counts": [
+        {
+          "selected_source": "cpcb_export",
+          "n": 14086,
+          "missing": "0",
+          "eligible": "14086"
+        },
+        {
+          "selected_source": null,
+          "n": 1184,
+          "missing": "1184",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "openaq_native_hourly",
+          "n": 3857,
+          "missing": "0",
+          "eligible": "12"
+        }
+      ],
+      "aqi_statuses": [
+        {
+          "status": "insufficient_data",
+          "n": 65
+        },
+        {
+          "status": "calculated",
+          "n": 2062
+        }
+      ]
+    },
+    {
+      "station": "Ghatkopar, Mumbai - BMC",
+      "verified_values": 47906,
+      "missing_values": 13954,
+      "negative_values_preserved": 0,
+      "parameters": {
+        "at": {
+          "slots": 2111,
+          "reported": 2108,
+          "missing": 3
+        },
+        "benzene": {
+          "slots": 2111,
+          "reported": 2036,
+          "missing": 75
+        },
+        "bp": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "co": {
+          "slots": 2111,
+          "reported": 2034,
+          "missing": 77
+        },
+        "mh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "mp-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "nh3": {
+          "slots": 2111,
+          "reported": 2026,
+          "missing": 85
+        },
+        "no": {
+          "slots": 2111,
+          "reported": 1879,
+          "missing": 232
+        },
+        "no2": {
+          "slots": 2111,
+          "reported": 1944,
+          "missing": 167
+        },
+        "nox": {
+          "slots": 2111,
+          "reported": 2050,
+          "missing": 61
+        },
+        "o-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "o3": {
+          "slots": 2111,
+          "reported": 2086,
+          "missing": 25
+        },
+        "pm10": {
+          "slots": 2111,
+          "reported": 1987,
+          "missing": 124
+        },
+        "pm25": {
+          "slots": 2111,
+          "reported": 1996,
+          "missing": 115
+        },
+        "rf": {
+          "slots": 2111,
+          "reported": 2108,
+          "missing": 3
+        },
+        "rh": {
+          "slots": 2111,
+          "reported": 2108,
+          "missing": 3
+        },
+        "so2": {
+          "slots": 2111,
+          "reported": 1965,
+          "missing": 146
+        },
+        "sr": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "toluene": {
+          "slots": 2111,
+          "reported": 2036,
+          "missing": 75
+        },
+        "wd": {
+          "slots": 2111,
+          "reported": 2108,
+          "missing": 3
+        },
+        "ws": {
+          "slots": 2111,
+          "reported": 2108,
+          "missing": 3
+        },
+        "xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "aqi": {
+          "slots": 1464,
+          "reported": 1373,
+          "missing": 91
+        }
+      },
+      "selection_counts": [
+        {
+          "selected_source": "cpcb_export",
+          "n": 14038,
+          "missing": "0",
+          "eligible": "13932"
+        },
+        {
+          "selected_source": null,
+          "n": 1423,
+          "missing": "1423",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "openaq_native_hourly",
+          "n": 3666,
+          "missing": "0",
+          "eligible": "9"
+        }
+      ],
+      "aqi_statuses": [
+        {
+          "status": "insufficient_data",
+          "n": 71
+        },
+        {
+          "status": "calculated",
+          "n": 2056
+        }
+      ]
+    },
+    {
+      "station": "Kandivali West, Mumbai - BMC",
+      "verified_values": 47906,
+      "missing_values": 12286,
+      "negative_values_preserved": 0,
+      "parameters": {
+        "at": {
+          "slots": 2111,
+          "reported": 2033,
+          "missing": 78
+        },
+        "benzene": {
+          "slots": 2111,
+          "reported": 2036,
+          "missing": 75
+        },
+        "bp": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "co": {
+          "slots": 2111,
+          "reported": 2034,
+          "missing": 77
+        },
+        "mh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "mp-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "nh3": {
+          "slots": 2111,
+          "reported": 1877,
+          "missing": 234
+        },
+        "no": {
+          "slots": 2111,
+          "reported": 1900,
+          "missing": 211
+        },
+        "no2": {
+          "slots": 2111,
+          "reported": 1991,
+          "missing": 120
+        },
+        "nox": {
+          "slots": 2111,
+          "reported": 2016,
+          "missing": 95
+        },
+        "o-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "o3": {
+          "slots": 2111,
+          "reported": 2037,
+          "missing": 74
+        },
+        "pm10": {
+          "slots": 2111,
+          "reported": 2032,
+          "missing": 79
+        },
+        "pm25": {
+          "slots": 2111,
+          "reported": 2033,
+          "missing": 78
+        },
+        "rf": {
+          "slots": 2111,
+          "reported": 2039,
+          "missing": 72
+        },
+        "rh": {
+          "slots": 2111,
+          "reported": 2033,
+          "missing": 78
+        },
+        "so2": {
+          "slots": 2111,
+          "reported": 1979,
+          "missing": 132
+        },
+        "sr": {
+          "slots": 2111,
+          "reported": 2033,
+          "missing": 78
+        },
+        "toluene": {
+          "slots": 2111,
+          "reported": 2038,
+          "missing": 73
+        },
+        "wd": {
+          "slots": 2111,
+          "reported": 2033,
+          "missing": 78
+        },
+        "ws": {
+          "slots": 2111,
+          "reported": 2033,
+          "missing": 78
+        },
+        "xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "aqi": {
+          "slots": 1464,
+          "reported": 1443,
+          "missing": 21
+        }
+      },
+      "selection_counts": [
+        {
+          "selected_source": "cpcb_export",
+          "n": 13983,
+          "missing": "0",
+          "eligible": "13976"
+        },
+        {
+          "selected_source": "openaq_native_hourly",
+          "n": 3701,
+          "missing": "0",
+          "eligible": "15"
+        },
+        {
+          "selected_source": null,
+          "n": 1443,
+          "missing": "1443",
+          "eligible": "0"
+        }
+      ],
+      "aqi_statuses": [
+        {
+          "status": "insufficient_data",
+          "n": 111
+        },
+        {
+          "status": "calculated",
+          "n": 2016
+        }
+      ]
+    },
+    {
+      "station": "Kherwadi_Bandra East, Mumbai - MPCB",
+      "verified_values": 47906,
+      "missing_values": 11705,
+      "negative_values_preserved": 0,
+      "parameters": {
+        "at": {
+          "slots": 2111,
+          "reported": 2063,
+          "missing": 48
+        },
+        "benzene": {
+          "slots": 2111,
+          "reported": 2060,
+          "missing": 51
+        },
+        "bp": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "co": {
+          "slots": 2111,
+          "reported": 2055,
+          "missing": 56
+        },
+        "mh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "mp-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "nh3": {
+          "slots": 2111,
+          "reported": 2053,
+          "missing": 58
+        },
+        "no": {
+          "slots": 2111,
+          "reported": 2031,
+          "missing": 80
+        },
+        "no2": {
+          "slots": 2111,
+          "reported": 2056,
+          "missing": 55
+        },
+        "nox": {
+          "slots": 2111,
+          "reported": 2050,
+          "missing": 61
+        },
+        "o-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "o3": {
+          "slots": 2111,
+          "reported": 1941,
+          "missing": 170
+        },
+        "pm10": {
+          "slots": 2111,
+          "reported": 2050,
+          "missing": 61
+        },
+        "pm25": {
+          "slots": 2111,
+          "reported": 2049,
+          "missing": 62
+        },
+        "rf": {
+          "slots": 2111,
+          "reported": 2063,
+          "missing": 48
+        },
+        "rh": {
+          "slots": 2111,
+          "reported": 2063,
+          "missing": 48
+        },
+        "so2": {
+          "slots": 2111,
+          "reported": 2044,
+          "missing": 67
+        },
+        "sr": {
+          "slots": 2111,
+          "reported": 2063,
+          "missing": 48
+        },
+        "toluene": {
+          "slots": 2111,
+          "reported": 2060,
+          "missing": 51
+        },
+        "wd": {
+          "slots": 2111,
+          "reported": 2063,
+          "missing": 48
+        },
+        "ws": {
+          "slots": 2111,
+          "reported": 2053,
+          "missing": 58
+        },
+        "xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "aqi": {
+          "slots": 1464,
+          "reported": 1384,
+          "missing": 80
+        }
+      },
+      "selection_counts": [
+        {
+          "selected_source": "cpcb_export",
+          "n": 14248,
+          "missing": "0",
+          "eligible": "14244"
+        },
+        {
+          "selected_source": null,
+          "n": 938,
+          "missing": "938",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "openaq_native_hourly",
+          "n": 3941,
+          "missing": "0",
+          "eligible": "9"
+        }
+      ],
+      "aqi_statuses": [
+        {
+          "status": "insufficient_data",
+          "n": 69
+        },
+        {
+          "status": "calculated",
+          "n": 2058
+        }
+      ]
+    },
+    {
+      "station": "Khindipada-Bhandup West, Mumbai - IITM",
+      "verified_values": 47906,
+      "missing_values": 24539,
+      "negative_values_preserved": 0,
+      "parameters": {
+        "at": {
+          "slots": 2111,
+          "reported": 1731,
+          "missing": 380
+        },
+        "benzene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "bp": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "co": {
+          "slots": 2111,
+          "reported": 2103,
+          "missing": 8
+        },
+        "mh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "mp-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "nh3": {
+          "slots": 2111,
+          "reported": 2003,
+          "missing": 108
+        },
+        "no": {
+          "slots": 2111,
+          "reported": 2048,
+          "missing": 63
+        },
+        "no2": {
+          "slots": 2111,
+          "reported": 2043,
+          "missing": 68
+        },
+        "nox": {
+          "slots": 2111,
+          "reported": 2048,
+          "missing": 63
+        },
+        "o-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "o3": {
+          "slots": 2111,
+          "reported": 2056,
+          "missing": 55
+        },
+        "pm10": {
+          "slots": 2111,
+          "reported": 2086,
+          "missing": 25
+        },
+        "pm25": {
+          "slots": 2111,
+          "reported": 2040,
+          "missing": 71
+        },
+        "rf": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "rh": {
+          "slots": 2111,
+          "reported": 1743,
+          "missing": 368
+        },
+        "so2": {
+          "slots": 2111,
+          "reported": 2020,
+          "missing": 91
+        },
+        "sr": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "toluene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "wd": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "ws": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "aqi": {
+          "slots": 1464,
+          "reported": 1446,
+          "missing": 18
+        }
+      },
+      "selection_counts": [
+        {
+          "selected_source": "cpcb_export",
+          "n": 14733,
+          "missing": "0",
+          "eligible": "14731"
+        },
+        {
+          "selected_source": null,
+          "n": 893,
+          "missing": "893",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "openaq_native_hourly",
+          "n": 3308,
+          "missing": "0",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "openaq_reconstructed",
+          "n": 201,
+          "missing": "0",
+          "eligible": "201"
+        }
+      ],
+      "aqi_statuses": [
+        {
+          "status": "insufficient_data",
+          "n": 15
+        },
+        {
+          "status": "calculated",
+          "n": 2113
+        }
+      ]
+    },
+    {
+      "station": "Kurla, Mumbai - MPCB",
+      "verified_values": 47906,
+      "missing_values": 13861,
+      "negative_values_preserved": 0,
+      "parameters": {
+        "at": {
+          "slots": 2111,
+          "reported": 1517,
+          "missing": 594
+        },
+        "benzene": {
+          "slots": 2111,
+          "reported": 2057,
+          "missing": 54
+        },
+        "bp": {
+          "slots": 2111,
+          "reported": 2056,
+          "missing": 55
+        },
+        "co": {
+          "slots": 2111,
+          "reported": 1439,
+          "missing": 672
+        },
+        "mh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "mp-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "nh3": {
+          "slots": 2111,
+          "reported": 2040,
+          "missing": 71
+        },
+        "no": {
+          "slots": 2111,
+          "reported": 2056,
+          "missing": 55
+        },
+        "no2": {
+          "slots": 2111,
+          "reported": 2056,
+          "missing": 55
+        },
+        "nox": {
+          "slots": 2111,
+          "reported": 2056,
+          "missing": 55
+        },
+        "o-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "o3": {
+          "slots": 2111,
+          "reported": 2056,
+          "missing": 55
+        },
+        "pm10": {
+          "slots": 2111,
+          "reported": 1547,
+          "missing": 564
+        },
+        "pm25": {
+          "slots": 2111,
+          "reported": 1842,
+          "missing": 269
+        },
+        "rf": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "rh": {
+          "slots": 2111,
+          "reported": 2056,
+          "missing": 55
+        },
+        "so2": {
+          "slots": 2111,
+          "reported": 2056,
+          "missing": 55
+        },
+        "sr": {
+          "slots": 2111,
+          "reported": 1823,
+          "missing": 288
+        },
+        "toluene": {
+          "slots": 2111,
+          "reported": 2057,
+          "missing": 54
+        },
+        "wd": {
+          "slots": 2111,
+          "reported": 2056,
+          "missing": 55
+        },
+        "ws": {
+          "slots": 2111,
+          "reported": 2055,
+          "missing": 56
+        },
+        "xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "aqi": {
+          "slots": 1464,
+          "reported": 1220,
+          "missing": 244
+        }
+      },
+      "selection_counts": [
+        {
+          "selected_source": "cpcb_export",
+          "n": 13798,
+          "missing": "0",
+          "eligible": "12081"
+        },
+        {
+          "selected_source": null,
+          "n": 2188,
+          "missing": "2188",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "openaq_native_hourly",
+          "n": 3009,
+          "missing": "0",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "openaq_reconstructed",
+          "n": 140,
+          "missing": "0",
+          "eligible": "140"
+        }
+      ],
+      "aqi_statuses": [
+        {
+          "status": "insufficient_data",
+          "n": 296
+        },
+        {
+          "status": "calculated",
+          "n": 1832
+        }
+      ]
+    },
+    {
+      "station": "Malad West, Mumbai - IITM",
+      "verified_values": 47906,
+      "missing_values": 28036,
+      "negative_values_preserved": 0,
+      "parameters": {
+        "at": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "benzene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "bp": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "co": {
+          "slots": 2111,
+          "reported": 2101,
+          "missing": 10
+        },
+        "mh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "mp-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "nh3": {
+          "slots": 2111,
+          "reported": 2008,
+          "missing": 103
+        },
+        "no": {
+          "slots": 2111,
+          "reported": 2015,
+          "missing": 96
+        },
+        "no2": {
+          "slots": 2111,
+          "reported": 2019,
+          "missing": 92
+        },
+        "nox": {
+          "slots": 2111,
+          "reported": 2017,
+          "missing": 94
+        },
+        "o-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "o3": {
+          "slots": 2111,
+          "reported": 2089,
+          "missing": 22
+        },
+        "pm10": {
+          "slots": 2111,
+          "reported": 2077,
+          "missing": 34
+        },
+        "pm25": {
+          "slots": 2111,
+          "reported": 2057,
+          "missing": 54
+        },
+        "rf": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "rh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "so2": {
+          "slots": 2111,
+          "reported": 2023,
+          "missing": 88
+        },
+        "sr": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "toluene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "wd": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "ws": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "aqi": {
+          "slots": 1464,
+          "reported": 1464,
+          "missing": 0
+        }
+      },
+      "selection_counts": [
+        {
+          "selected_source": "cpcb_export",
+          "n": 14756,
+          "missing": "0",
+          "eligible": "14754"
+        },
+        {
+          "selected_source": "openaq_native_hourly",
+          "n": 3283,
+          "missing": "0",
+          "eligible": "0"
+        },
+        {
+          "selected_source": null,
+          "n": 902,
+          "missing": "902",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "openaq_reconstructed",
+          "n": 194,
+          "missing": "0",
+          "eligible": "194"
+        }
+      ],
+      "aqi_statuses": [
+        {
+          "status": "insufficient_data",
+          "n": 15
+        },
+        {
+          "status": "calculated",
+          "n": 2113
+        }
+      ]
+    },
+    {
+      "station": "Mazgaon, Mumbai - IITM",
+      "verified_values": 47906,
+      "missing_values": 30632,
+      "negative_values_preserved": 0,
+      "parameters": {
+        "at": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "benzene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "bp": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "co": {
+          "slots": 2111,
+          "reported": 1939,
+          "missing": 172
+        },
+        "mh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "mp-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "nh3": {
+          "slots": 2111,
+          "reported": 1928,
+          "missing": 183
+        },
+        "no": {
+          "slots": 2111,
+          "reported": 1929,
+          "missing": 182
+        },
+        "no2": {
+          "slots": 2111,
+          "reported": 1897,
+          "missing": 214
+        },
+        "nox": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "o-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "o3": {
+          "slots": 2111,
+          "reported": 2060,
+          "missing": 51
+        },
+        "pm10": {
+          "slots": 2111,
+          "reported": 2056,
+          "missing": 55
+        },
+        "pm25": {
+          "slots": 2111,
+          "reported": 2016,
+          "missing": 95
+        },
+        "rf": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "rh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "so2": {
+          "slots": 2111,
+          "reported": 2057,
+          "missing": 54
+        },
+        "sr": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "toluene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "wd": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "ws": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "aqi": {
+          "slots": 1464,
+          "reported": 1392,
+          "missing": 72
+        }
+      },
+      "selection_counts": [
+        {
+          "selected_source": "cpcb_export",
+          "n": 13953,
+          "missing": "0",
+          "eligible": "13953"
+        },
+        {
+          "selected_source": null,
+          "n": 5046,
+          "missing": "5046",
+          "eligible": "0"
+        }
+      ],
+      "aqi_statuses": [
+        {
+          "status": "insufficient_data",
+          "n": 67
+        },
+        {
+          "status": "calculated",
+          "n": 2044
+        }
+      ]
+    },
+    {
+      "station": "Mindspace-Malad West, Mumbai - MPCB",
+      "verified_values": 47906,
+      "missing_values": 15247,
+      "negative_values_preserved": 0,
+      "parameters": {
+        "at": {
+          "slots": 2111,
+          "reported": 1878,
+          "missing": 233
+        },
+        "benzene": {
+          "slots": 2111,
+          "reported": 1856,
+          "missing": 255
+        },
+        "bp": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "co": {
+          "slots": 2111,
+          "reported": 1848,
+          "missing": 263
+        },
+        "mh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "mp-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "nh3": {
+          "slots": 2111,
+          "reported": 1840,
+          "missing": 271
+        },
+        "no": {
+          "slots": 2111,
+          "reported": 1830,
+          "missing": 281
+        },
+        "no2": {
+          "slots": 2111,
+          "reported": 1838,
+          "missing": 273
+        },
+        "nox": {
+          "slots": 2111,
+          "reported": 1846,
+          "missing": 265
+        },
+        "o-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "o3": {
+          "slots": 2111,
+          "reported": 1858,
+          "missing": 253
+        },
+        "pm10": {
+          "slots": 2111,
+          "reported": 1816,
+          "missing": 295
+        },
+        "pm25": {
+          "slots": 2111,
+          "reported": 1815,
+          "missing": 296
+        },
+        "rf": {
+          "slots": 2111,
+          "reported": 1878,
+          "missing": 233
+        },
+        "rh": {
+          "slots": 2111,
+          "reported": 1783,
+          "missing": 328
+        },
+        "so2": {
+          "slots": 2111,
+          "reported": 1821,
+          "missing": 290
+        },
+        "sr": {
+          "slots": 2111,
+          "reported": 1878,
+          "missing": 233
+        },
+        "toluene": {
+          "slots": 2111,
+          "reported": 1856,
+          "missing": 255
+        },
+        "wd": {
+          "slots": 2111,
+          "reported": 1872,
+          "missing": 239
+        },
+        "ws": {
+          "slots": 2111,
+          "reported": 1872,
+          "missing": 239
+        },
+        "xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "aqi": {
+          "slots": 1464,
+          "reported": 1274,
+          "missing": 190
+        }
+      },
+      "selection_counts": [
+        {
+          "selected_source": null,
+          "n": 2660,
+          "missing": "2660",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "cpcb_export",
+          "n": 12836,
+          "missing": "0",
+          "eligible": "12777"
+        },
+        {
+          "selected_source": "openaq_native_hourly",
+          "n": 3631,
+          "missing": "0",
+          "eligible": "15"
+        }
+      ],
+      "aqi_statuses": [
+        {
+          "status": "insufficient_data",
+          "n": 221
+        },
+        {
+          "status": "calculated",
+          "n": 1906
+        }
+      ]
+    },
+    {
+      "station": "Mulund West, Mumbai - MPCB",
+      "verified_values": 47906,
+      "missing_values": 27868,
+      "negative_values_preserved": 0,
+      "parameters": {
+        "at": {
+          "slots": 2111,
+          "reported": 677,
+          "missing": 1434
+        },
+        "benzene": {
+          "slots": 2111,
+          "reported": 1991,
+          "missing": 120
+        },
+        "bp": {
+          "slots": 2111,
+          "reported": 677,
+          "missing": 1434
+        },
+        "co": {
+          "slots": 2111,
+          "reported": 145,
+          "missing": 1966
+        },
+        "mh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "mp-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "nh3": {
+          "slots": 2111,
+          "reported": 1958,
+          "missing": 153
+        },
+        "no": {
+          "slots": 2111,
+          "reported": 1958,
+          "missing": 153
+        },
+        "no2": {
+          "slots": 2111,
+          "reported": 1958,
+          "missing": 153
+        },
+        "nox": {
+          "slots": 2111,
+          "reported": 1958,
+          "missing": 153
+        },
+        "o-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "o3": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "pm10": {
+          "slots": 2111,
+          "reported": 1067,
+          "missing": 1044
+        },
+        "pm25": {
+          "slots": 2111,
+          "reported": 1972,
+          "missing": 139
+        },
+        "rf": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "rh": {
+          "slots": 2111,
+          "reported": 677,
+          "missing": 1434
+        },
+        "so2": {
+          "slots": 2111,
+          "reported": 491,
+          "missing": 1620
+        },
+        "sr": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "toluene": {
+          "slots": 2111,
+          "reported": 1991,
+          "missing": 120
+        },
+        "wd": {
+          "slots": 2111,
+          "reported": 677,
+          "missing": 1434
+        },
+        "ws": {
+          "slots": 2111,
+          "reported": 677,
+          "missing": 1434
+        },
+        "xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "aqi": {
+          "slots": 1464,
+          "reported": 1164,
+          "missing": 300
+        }
+      },
+      "selection_counts": [
+        {
+          "selected_source": null,
+          "n": 7815,
+          "missing": "7815",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "cpcb_export",
+          "n": 7591,
+          "missing": "0",
+          "eligible": "7590"
+        },
+        {
+          "selected_source": "openaq_native_hourly",
+          "n": 3705,
+          "missing": "0",
+          "eligible": "0"
+        }
+      ],
+      "aqi_statuses": [
+        {
+          "status": "insufficient_data",
+          "n": 186
+        },
+        {
+          "status": "calculated",
+          "n": 1941
+        }
+      ]
+    },
+    {
+      "station": "Navy Nagar-Colaba, Mumbai - IITM",
+      "verified_values": 47906,
+      "missing_values": 29794,
+      "negative_values_preserved": 0,
+      "parameters": {
+        "at": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "benzene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "bp": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "co": {
+          "slots": 2111,
+          "reported": 1960,
+          "missing": 151
+        },
+        "mh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "mp-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "nh3": {
+          "slots": 2111,
+          "reported": 1798,
+          "missing": 313
+        },
+        "no": {
+          "slots": 2111,
+          "reported": 1798,
+          "missing": 313
+        },
+        "no2": {
+          "slots": 2111,
+          "reported": 1789,
+          "missing": 322
+        },
+        "nox": {
+          "slots": 2111,
+          "reported": 1798,
+          "missing": 313
+        },
+        "o-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "o3": {
+          "slots": 2111,
+          "reported": 1918,
+          "missing": 193
+        },
+        "pm10": {
+          "slots": 2111,
+          "reported": 1935,
+          "missing": 176
+        },
+        "pm25": {
+          "slots": 2111,
+          "reported": 1888,
+          "missing": 223
+        },
+        "rf": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "rh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "so2": {
+          "slots": 2111,
+          "reported": 1922,
+          "missing": 189
+        },
+        "sr": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "toluene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "wd": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "ws": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "aqi": {
+          "slots": 1464,
+          "reported": 1306,
+          "missing": 158
+        }
+      },
+      "selection_counts": [
+        {
+          "selected_source": null,
+          "n": 5789,
+          "missing": "5789",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "cpcb_export",
+          "n": 13210,
+          "missing": "0",
+          "eligible": "13201"
+        }
+      ],
+      "aqi_statuses": [
+        {
+          "status": "insufficient_data",
+          "n": 225
+        },
+        {
+          "status": "calculated",
+          "n": 1886
+        }
+      ]
+    },
+    {
+      "station": "Powai, Mumbai - MPCB",
+      "verified_values": 47906,
+      "missing_values": 33492,
+      "negative_values_preserved": 0,
+      "parameters": {
+        "at": {
+          "slots": 2111,
+          "reported": 366,
+          "missing": 1745
+        },
+        "benzene": {
+          "slots": 2111,
+          "reported": 1108,
+          "missing": 1003
+        },
+        "bp": {
+          "slots": 2111,
+          "reported": 102,
+          "missing": 2009
+        },
+        "co": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "mh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "mp-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "nh3": {
+          "slots": 2111,
+          "reported": 1066,
+          "missing": 1045
+        },
+        "no": {
+          "slots": 2111,
+          "reported": 1708,
+          "missing": 403
+        },
+        "no2": {
+          "slots": 2111,
+          "reported": 1092,
+          "missing": 1019
+        },
+        "nox": {
+          "slots": 2111,
+          "reported": 1708,
+          "missing": 403
+        },
+        "o-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "o3": {
+          "slots": 2111,
+          "reported": 190,
+          "missing": 1921
+        },
+        "pm10": {
+          "slots": 2111,
+          "reported": 1227,
+          "missing": 884
+        },
+        "pm25": {
+          "slots": 2111,
+          "reported": 1229,
+          "missing": 882
+        },
+        "rf": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "rh": {
+          "slots": 2111,
+          "reported": 366,
+          "missing": 1745
+        },
+        "so2": {
+          "slots": 2111,
+          "reported": 1682,
+          "missing": 429
+        },
+        "sr": {
+          "slots": 2111,
+          "reported": 174,
+          "missing": 1937
+        },
+        "toluene": {
+          "slots": 2111,
+          "reported": 1107,
+          "missing": 1004
+        },
+        "wd": {
+          "slots": 2111,
+          "reported": 366,
+          "missing": 1745
+        },
+        "ws": {
+          "slots": 2111,
+          "reported": 366,
+          "missing": 1745
+        },
+        "xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "aqi": {
+          "slots": 1464,
+          "reported": 557,
+          "missing": 907
+        }
+      },
+      "selection_counts": [
+        {
+          "selected_source": null,
+          "n": 9329,
+          "missing": "9329",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "cpcb_export",
+          "n": 6486,
+          "missing": "0",
+          "eligible": "6484"
+        },
+        {
+          "selected_source": "openaq_native_hourly",
+          "n": 3296,
+          "missing": "0",
+          "eligible": "0"
+        }
+      ],
+      "aqi_statuses": [
+        {
+          "status": "insufficient_data",
+          "n": 930
+        },
+        {
+          "status": "calculated",
+          "n": 1197
+        }
+      ]
+    },
+    {
+      "station": "Sewri, Mumbai - BMC",
+      "verified_values": 47906,
+      "missing_values": 13083,
+      "negative_values_preserved": 0,
+      "parameters": {
+        "at": {
+          "slots": 2111,
+          "reported": 2044,
+          "missing": 67
+        },
+        "benzene": {
+          "slots": 2111,
+          "reported": 1958,
+          "missing": 153
+        },
+        "bp": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "co": {
+          "slots": 2111,
+          "reported": 1860,
+          "missing": 251
+        },
+        "mh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "mp-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "nh3": {
+          "slots": 2111,
+          "reported": 2088,
+          "missing": 23
+        },
+        "no": {
+          "slots": 2111,
+          "reported": 1379,
+          "missing": 732
+        },
+        "no2": {
+          "slots": 2111,
+          "reported": 1946,
+          "missing": 165
+        },
+        "nox": {
+          "slots": 2111,
+          "reported": 2088,
+          "missing": 23
+        },
+        "o-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "o3": {
+          "slots": 2111,
+          "reported": 1960,
+          "missing": 151
+        },
+        "pm10": {
+          "slots": 2111,
+          "reported": 2072,
+          "missing": 39
+        },
+        "pm25": {
+          "slots": 2111,
+          "reported": 2055,
+          "missing": 56
+        },
+        "rf": {
+          "slots": 2111,
+          "reported": 2010,
+          "missing": 101
+        },
+        "rh": {
+          "slots": 2111,
+          "reported": 2015,
+          "missing": 96
+        },
+        "so2": {
+          "slots": 2111,
+          "reported": 1902,
+          "missing": 209
+        },
+        "sr": {
+          "slots": 2111,
+          "reported": 1980,
+          "missing": 131
+        },
+        "toluene": {
+          "slots": 2111,
+          "reported": 1956,
+          "missing": 155
+        },
+        "wd": {
+          "slots": 2111,
+          "reported": 2060,
+          "missing": 51
+        },
+        "ws": {
+          "slots": 2111,
+          "reported": 2082,
+          "missing": 29
+        },
+        "xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "aqi": {
+          "slots": 1464,
+          "reported": 1368,
+          "missing": 96
+        }
+      },
+      "selection_counts": [
+        {
+          "selected_source": "openaq_native_hourly",
+          "n": 2941,
+          "missing": "0",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "cpcb_export",
+          "n": 14183,
+          "missing": "0",
+          "eligible": "14179"
+        },
+        {
+          "selected_source": null,
+          "n": 1832,
+          "missing": "1832",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "openaq_reconstructed",
+          "n": 179,
+          "missing": "0",
+          "eligible": "179"
+        }
+      ],
+      "aqi_statuses": [
+        {
+          "status": "insufficient_data",
+          "n": 61
+        },
+        {
+          "status": "calculated",
+          "n": 2067
+        }
+      ]
+    },
+    {
+      "station": "Shivaji Nagar, Mumbai - BMC",
+      "verified_values": 47906,
+      "missing_values": 12023,
+      "negative_values_preserved": 0,
+      "parameters": {
+        "at": {
+          "slots": 2111,
+          "reported": 2045,
+          "missing": 66
+        },
+        "benzene": {
+          "slots": 2111,
+          "reported": 2086,
+          "missing": 25
+        },
+        "bp": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "co": {
+          "slots": 2111,
+          "reported": 2095,
+          "missing": 16
+        },
+        "mh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "mp-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "nh3": {
+          "slots": 2111,
+          "reported": 2019,
+          "missing": 92
+        },
+        "no": {
+          "slots": 2111,
+          "reported": 1963,
+          "missing": 148
+        },
+        "no2": {
+          "slots": 2111,
+          "reported": 2021,
+          "missing": 90
+        },
+        "nox": {
+          "slots": 2111,
+          "reported": 2019,
+          "missing": 92
+        },
+        "o-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "o3": {
+          "slots": 2111,
+          "reported": 2101,
+          "missing": 10
+        },
+        "pm10": {
+          "slots": 2111,
+          "reported": 1946,
+          "missing": 165
+        },
+        "pm25": {
+          "slots": 2111,
+          "reported": 2069,
+          "missing": 42
+        },
+        "rf": {
+          "slots": 2111,
+          "reported": 2103,
+          "missing": 8
+        },
+        "rh": {
+          "slots": 2111,
+          "reported": 1996,
+          "missing": 115
+        },
+        "so2": {
+          "slots": 2111,
+          "reported": 1923,
+          "missing": 188
+        },
+        "sr": {
+          "slots": 2111,
+          "reported": 2103,
+          "missing": 8
+        },
+        "toluene": {
+          "slots": 2111,
+          "reported": 2086,
+          "missing": 25
+        },
+        "wd": {
+          "slots": 2111,
+          "reported": 1922,
+          "missing": 189
+        },
+        "ws": {
+          "slots": 2111,
+          "reported": 1922,
+          "missing": 189
+        },
+        "xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "aqi": {
+          "slots": 1464,
+          "reported": 1464,
+          "missing": 0
+        }
+      },
+      "selection_counts": [
+        {
+          "selected_source": "cpcb_export",
+          "n": 14174,
+          "missing": "0",
+          "eligible": "14173"
+        },
+        {
+          "selected_source": null,
+          "n": 1135,
+          "missing": "1135",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "openaq_native_hourly",
+          "n": 3818,
+          "missing": "0",
+          "eligible": "15"
+        }
+      ],
+      "aqi_statuses": [
+        {
+          "status": "insufficient_data",
+          "n": 30
+        },
+        {
+          "status": "calculated",
+          "n": 2097
+        }
+      ]
+    },
+    {
+      "station": "Siddharth Nagar-Worli, Mumbai - IITM",
+      "verified_values": 47906,
+      "missing_values": 31798,
+      "negative_values_preserved": 0,
+      "parameters": {
+        "at": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "benzene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "bp": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "co": {
+          "slots": 2111,
+          "reported": 1866,
+          "missing": 245
+        },
+        "mh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "mp-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "nh3": {
+          "slots": 2111,
+          "reported": 1846,
+          "missing": 265
+        },
+        "no": {
+          "slots": 2111,
+          "reported": 1839,
+          "missing": 272
+        },
+        "no2": {
+          "slots": 2111,
+          "reported": 1836,
+          "missing": 275
+        },
+        "nox": {
+          "slots": 2111,
+          "reported": 1864,
+          "missing": 247
+        },
+        "o-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "o3": {
+          "slots": 2111,
+          "reported": 1856,
+          "missing": 255
+        },
+        "pm10": {
+          "slots": 2111,
+          "reported": 1827,
+          "missing": 284
+        },
+        "pm25": {
+          "slots": 2111,
+          "reported": 1892,
+          "missing": 219
+        },
+        "rf": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "rh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "so2": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "sr": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "toluene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "wd": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "ws": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "aqi": {
+          "slots": 1464,
+          "reported": 1282,
+          "missing": 182
+        }
+      },
+      "selection_counts": [
+        {
+          "selected_source": null,
+          "n": 4472,
+          "missing": "4472",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "cpcb_export",
+          "n": 11123,
+          "missing": "0",
+          "eligible": "10658"
+        },
+        {
+          "selected_source": "openaq_native_hourly",
+          "n": 3516,
+          "missing": "0",
+          "eligible": "18"
+        }
+      ],
+      "aqi_statuses": [
+        {
+          "status": "insufficient_data",
+          "n": 276
+        },
+        {
+          "status": "calculated",
+          "n": 1851
+        }
+      ]
+    },
+    {
+      "station": "Sion, Mumbai - MPCB",
+      "verified_values": 47906,
+      "missing_values": 22150,
+      "negative_values_preserved": 0,
+      "parameters": {
+        "at": {
+          "slots": 2111,
+          "reported": 1878,
+          "missing": 233
+        },
+        "benzene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "bp": {
+          "slots": 2111,
+          "reported": 1878,
+          "missing": 233
+        },
+        "co": {
+          "slots": 2111,
+          "reported": 1878,
+          "missing": 233
+        },
+        "mh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "mp-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "nh3": {
+          "slots": 2111,
+          "reported": 1641,
+          "missing": 470
+        },
+        "no": {
+          "slots": 2111,
+          "reported": 1645,
+          "missing": 466
+        },
+        "no2": {
+          "slots": 2111,
+          "reported": 1645,
+          "missing": 466
+        },
+        "nox": {
+          "slots": 2111,
+          "reported": 1645,
+          "missing": 466
+        },
+        "o-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "o3": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "pm10": {
+          "slots": 2111,
+          "reported": 1651,
+          "missing": 460
+        },
+        "pm25": {
+          "slots": 2111,
+          "reported": 1651,
+          "missing": 460
+        },
+        "rf": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "rh": {
+          "slots": 2111,
+          "reported": 1878,
+          "missing": 233
+        },
+        "so2": {
+          "slots": 2111,
+          "reported": 1674,
+          "missing": 437
+        },
+        "sr": {
+          "slots": 2111,
+          "reported": 1878,
+          "missing": 233
+        },
+        "toluene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "wd": {
+          "slots": 2111,
+          "reported": 1878,
+          "missing": 233
+        },
+        "ws": {
+          "slots": 2111,
+          "reported": 1878,
+          "missing": 233
+        },
+        "xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "aqi": {
+          "slots": 1464,
+          "reported": 1058,
+          "missing": 406
+        }
+      },
+      "selection_counts": [
+        {
+          "selected_source": "cpcb_export",
+          "n": 10140,
+          "missing": "0",
+          "eligible": "10100"
+        },
+        {
+          "selected_source": null,
+          "n": 5861,
+          "missing": "5861",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "openaq_native_hourly",
+          "n": 3110,
+          "missing": "0",
+          "eligible": "0"
+        }
+      ],
+      "aqi_statuses": [
+        {
+          "status": "insufficient_data",
+          "n": 524
+        },
+        {
+          "status": "calculated",
+          "n": 1603
+        }
+      ]
+    },
+    {
+      "station": "Worli, Mumbai - MPCB",
+      "verified_values": 47906,
+      "missing_values": 15061,
+      "negative_values_preserved": 0,
+      "parameters": {
+        "at": {
+          "slots": 2111,
+          "reported": 1966,
+          "missing": 145
+        },
+        "benzene": {
+          "slots": 2111,
+          "reported": 1974,
+          "missing": 137
+        },
+        "bp": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "co": {
+          "slots": 2111,
+          "reported": 2027,
+          "missing": 84
+        },
+        "mh": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "mp-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "nh3": {
+          "slots": 2111,
+          "reported": 1231,
+          "missing": 880
+        },
+        "no": {
+          "slots": 2111,
+          "reported": 1940,
+          "missing": 171
+        },
+        "no2": {
+          "slots": 2111,
+          "reported": 1928,
+          "missing": 183
+        },
+        "nox": {
+          "slots": 2111,
+          "reported": 1933,
+          "missing": 178
+        },
+        "o-xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "o3": {
+          "slots": 2111,
+          "reported": 2012,
+          "missing": 99
+        },
+        "pm10": {
+          "slots": 2111,
+          "reported": 1884,
+          "missing": 227
+        },
+        "pm25": {
+          "slots": 2111,
+          "reported": 1887,
+          "missing": 224
+        },
+        "rf": {
+          "slots": 2111,
+          "reported": 2021,
+          "missing": 90
+        },
+        "rh": {
+          "slots": 2111,
+          "reported": 1881,
+          "missing": 230
+        },
+        "so2": {
+          "slots": 2111,
+          "reported": 1874,
+          "missing": 237
+        },
+        "sr": {
+          "slots": 2111,
+          "reported": 963,
+          "missing": 1148
+        },
+        "toluene": {
+          "slots": 2111,
+          "reported": 1956,
+          "missing": 155
+        },
+        "wd": {
+          "slots": 2111,
+          "reported": 2027,
+          "missing": 84
+        },
+        "ws": {
+          "slots": 2111,
+          "reported": 2027,
+          "missing": 84
+        },
+        "xylene": {
+          "slots": 2111,
+          "reported": 0,
+          "missing": 2111
+        },
+        "aqi": {
+          "slots": 1464,
+          "reported": 1314,
+          "missing": 150
+        }
+      },
+      "selection_counts": [
+        {
+          "selected_source": "cpcb_export",
+          "n": 12843,
+          "missing": "0",
+          "eligible": "12842"
+        },
+        {
+          "selected_source": null,
+          "n": 2499,
+          "missing": "2499",
+          "eligible": "0"
+        },
+        {
+          "selected_source": "openaq_native_hourly",
+          "n": 3785,
+          "missing": "0",
+          "eligible": "16"
+        }
+      ],
+      "aqi_statuses": [
+        {
+          "status": "insufficient_data",
+          "n": 182
+        },
+        {
+          "status": "calculated",
+          "n": 1945
+        }
+      ]
+    }
+  ],
+  "verified_documents": 78,
+  "verified_values": 1245556,
+  "table_counts": {
+    "aqi_calculation_runs": 146,
+    "aqi_pollutant_windows": 1075292,
+    "calculated_station_aqi": 169740,
+    "cpcb_compatible_hourly": 32661,
+    "cpcb_export_values": 1283374,
+    "cpcb_hourly_inputs": 100359,
+    "ingestion_batches": 1262,
+    "normalization_policies": 244,
+    "normalized_hourly": 1218393,
+    "quarter_hour_observations": 66323,
+    "raw_observations": 464160,
+    "reconciled_hourly": 1386368,
+    "sensors": 271,
+    "source_documents": 88,
+    "source_poll_attempts": 931,
+    "sources": 3,
+    "station_source_identifiers": 26,
+    "stations": 39
+  },
+  "station_discovery_document_id": 88,
+  "unresolved_coordinate_candidates": [
+    {
+      "id": 7850,
+      "name": "Bandra, Mumbai - MPCB",
+      "coordinates": {
+        "latitude": 19.0627,
+        "longitude": 72.84614
+      },
+      "provider": {
+        "id": 163,
+        "name": "caaqm"
+      },
+      "isMonitor": true,
+      "datetimeLast": {
+        "utc": "2021-12-24T04:45:00Z",
+        "local": "2021-12-24T10:15:00+05:30"
+      }
+    },
+    {
+      "id": 11602,
+      "name": "Bandra Kurla Complex, Mumbai - IITM",
+      "coordinates": {
+        "latitude": 19.053536000000005,
+        "longitude": 72.84643
+      },
+      "provider": {
+        "id": 163,
+        "name": "caaqm"
+      },
+      "isMonitor": true,
+      "datetimeLast": {
+        "utc": "2022-10-16T15:45:00Z",
+        "local": "2022-10-16T21:15:00+05:30"
+      }
+    },
+    {
+      "id": 3409328,
+      "name": "Bandra Kurla Complex, Mumbai - IITM",
+      "coordinates": {
+        "latitude": 19.0627,
+        "longitude": 72.84614
+      },
+      "provider": {
+        "id": 168,
+        "name": "CPCB"
+      },
+      "isMonitor": false,
+      "datetimeLast": {
+        "utc": "2026-11-27T04:00:00Z",
+        "local": "2026-11-27T09:30:00+05:30"
+      }
+    }
+  ],
+  "source_health": [
+    {
+      "source_code": "cpcb_datagov",
+      "current_state": "feed_unavailable",
+      "feeds": 1,
+      "newest": null
+    },
+    {
+      "source_code": "openaq",
+      "current_state": "stale_or_missing_measurements",
+      "feeds": 47,
+      "newest": "2026-11-29 01:15:00"
+    },
+    {
+      "source_code": "openaq",
+      "current_state": "recent_measurements",
+      "feeds": 16,
+      "newest": "2026-11-29 01:30:00"
+    },
+    {
+      "source_code": "openaq_hours",
+      "current_state": "stale_or_missing_measurements",
+      "feeds": 170,
+      "newest": "2026-11-28 23:30:00"
+    }
+  ],
+  "legacy_raw_payload_availability": {
+    "n": 462462,
+    "lossless_payload_text": "15033"
+  },
+  "completed_at_utc": "2026-11-29T04:18:13.150007+00:00",
+  "status": "passed",
+  "all_imported_workbook_values_match": true,
+  "limitations": [
+    "Source gaps remain NULL; complete import does not mean complete measurement coverage.",
+    "No official November AQI export supplied; November calculated AQI cannot be directly reconciled.",
+    "NH3 is included using government calculator anchors and protocol-interpreted units; Pb was not supplied.",
+    "NO/NOx and weather units without independent evidence remain unresolved.",
+    "CPCB protocol-inferred mass units are not explicit labels in the supplied workbooks.",
+    "Four CPCB-only station coordinates are absent from these workbooks and remain NULL.",
+    "Legacy OpenAQ payloads without lossless text retain their original checksums; original byte equality cannot be asserted from MySQL JSON alone."
+  ],
+  "official_aqi_aggregate": {
+    "paired_hours": 30644,
+    "exact_matches": 18123,
+    "within_one_point": 24225,
+    "mae": 2.445535830831484,
+    "rmse": 14.71204150526289,
+    "official_hours_without_calculated": 1022,
+    "stations_with_no_official_values": [
+      "Bandra, Mumbai - MPCB"
+    ]
+  },
+  "full_history_fallback_verified": true,
+  "native_hour_comparisons": [
+    {
+      "station": "Bandra Kurla Complex, Mumbai - MPCB",
+      "native_policy_id": 22,
+      "native_start_utc": "2026-08-31 18:30:00",
+      "native_end_utc": "2026-11-28 09:30:00",
+      "pollutants": [
+        {
+          "parameter_name": "pm25",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1729,
+          "numeric_mae": 1.4665876229034092,
+          "within_005": "10"
+        },
+        {
+          "parameter_name": "pm10",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1721,
+          "numeric_mae": 3.140981987216736,
+          "within_005": "6"
+        },
+        {
+          "parameter_name": "co",
+          "original_unit": "ppb",
+          "interpreted_unit": "mg/m3",
+          "paired_hours": 1573,
+          "numeric_mae": 0.01665200254291166,
+          "within_005": "494"
+        },
+        {
+          "parameter_name": "no",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1601,
+          "numeric_mae": 1.037328544659586,
+          "within_005": "354"
+        },
+        {
+          "parameter_name": "no2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1644,
+          "numeric_mae": 3.0896100364963544,
+          "within_005": "79"
+        },
+        {
+          "parameter_name": "nox",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1660,
+          "numeric_mae": 29.95100256686743,
+          "within_005": "0"
+        },
+        {
+          "parameter_name": "o3",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1682,
+          "numeric_mae": 1.556408442330557,
+          "within_005": "30"
+        },
+        {
+          "parameter_name": "so2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1734,
+          "numeric_mae": 0.1820761245674726,
+          "within_005": "129"
+        }
+      ]
+    },
+    {
+      "station": "Borivali East, Mumbai - IITM",
+      "native_policy_id": 40,
+      "native_start_utc": "2026-08-31 18:30:00",
+      "native_end_utc": "2026-11-28 09:30:00",
+      "pollutants": [
+        {
+          "parameter_name": "co",
+          "original_unit": "ppb",
+          "interpreted_unit": "mg/m3",
+          "paired_hours": 1940,
+          "numeric_mae": 0.03479329896907228,
+          "within_005": "328"
+        },
+        {
+          "parameter_name": "no",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1842,
+          "numeric_mae": 0.25197828447339776,
+          "within_005": "60"
+        },
+        {
+          "parameter_name": "no2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1842,
+          "numeric_mae": 1.126292073832789,
+          "within_005": "17"
+        },
+        {
+          "parameter_name": "nox",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1843,
+          "numeric_mae": 10.830855333695087,
+          "within_005": "0"
+        },
+        {
+          "parameter_name": "o3",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1652,
+          "numeric_mae": 2.189219128329295,
+          "within_005": "90"
+        },
+        {
+          "parameter_name": "pm10",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1884,
+          "numeric_mae": 2.6454193205944816,
+          "within_005": "6"
+        },
+        {
+          "parameter_name": "pm25",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1918,
+          "numeric_mae": 1.5291710114702841,
+          "within_005": "2"
+        }
+      ]
+    },
+    {
+      "station": "Borivali East, Mumbai - MPCB",
+      "native_policy_id": 34,
+      "native_start_utc": "2026-08-31 18:30:00",
+      "native_end_utc": "2026-11-28 09:30:00",
+      "pollutants": [
+        {
+          "parameter_name": "co",
+          "original_unit": "ppb",
+          "interpreted_unit": "mg/m3",
+          "paired_hours": 1479,
+          "numeric_mae": 0.0024043272481406234,
+          "within_005": "1336"
+        },
+        {
+          "parameter_name": "no",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1519,
+          "numeric_mae": 0.009980250164581903,
+          "within_005": "1029"
+        },
+        {
+          "parameter_name": "no2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1519,
+          "numeric_mae": 1.3166556945358509e-05,
+          "within_005": "1517"
+        },
+        {
+          "parameter_name": "nox",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1519,
+          "numeric_mae": 18.198494075049055,
+          "within_005": "0"
+        },
+        {
+          "parameter_name": "pm10",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1462,
+          "numeric_mae": 1.7712448700410388,
+          "within_005": "114"
+        },
+        {
+          "parameter_name": "pm25",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1484,
+          "numeric_mae": 0.9776448787061961,
+          "within_005": "117"
+        },
+        {
+          "parameter_name": "so2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1500,
+          "numeric_mae": 0.1858199999999997,
+          "within_005": "23"
+        }
+      ]
+    },
+    {
+      "station": "Byculla, Mumbai - BMC",
+      "native_policy_id": 80,
+      "native_start_utc": "2026-08-31 18:30:00",
+      "native_end_utc": "2026-11-28 09:30:00",
+      "pollutants": [
+        {
+          "parameter_name": "co",
+          "original_unit": "ppb",
+          "interpreted_unit": "mg/m3",
+          "paired_hours": 1870,
+          "numeric_mae": 0.03285524064171135,
+          "within_005": "444"
+        },
+        {
+          "parameter_name": "no",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1840,
+          "numeric_mae": 0.904628804347824,
+          "within_005": "90"
+        },
+        {
+          "parameter_name": "no2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1942,
+          "numeric_mae": 1.8150669412976315,
+          "within_005": "8"
+        },
+        {
+          "parameter_name": "nox",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1942,
+          "numeric_mae": 21.08383332492276,
+          "within_005": "0"
+        },
+        {
+          "parameter_name": "o3",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1938,
+          "numeric_mae": 1.364597110423118,
+          "within_005": "22"
+        },
+        {
+          "parameter_name": "pm10",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1870,
+          "numeric_mae": 1.3869732620320865,
+          "within_005": "16"
+        },
+        {
+          "parameter_name": "pm25",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1865,
+          "numeric_mae": 0.8678391420911526,
+          "within_005": "22"
+        },
+        {
+          "parameter_name": "so2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1741,
+          "numeric_mae": 0.17608127512923602,
+          "within_005": "83"
+        }
+      ]
+    },
+    {
+      "station": "Chakala-Andheri East, Mumbai - IITM",
+      "native_policy_id": 44,
+      "native_start_utc": "2026-08-31 18:30:00",
+      "native_end_utc": "2026-11-28 09:30:00",
+      "pollutants": [
+        {
+          "parameter_name": "co",
+          "original_unit": "ppb",
+          "interpreted_unit": "mg/m3",
+          "paired_hours": 1916,
+          "numeric_mae": 0.04351294363256793,
+          "within_005": "288"
+        },
+        {
+          "parameter_name": "no",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1843,
+          "numeric_mae": 1.179706999457404,
+          "within_005": "24"
+        },
+        {
+          "parameter_name": "no2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1843,
+          "numeric_mae": 1.0280358111774268,
+          "within_005": "20"
+        },
+        {
+          "parameter_name": "nox",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1844,
+          "numeric_mae": 34.578497537960956,
+          "within_005": "0"
+        },
+        {
+          "parameter_name": "o3",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1911,
+          "numeric_mae": 1.3849502878074291,
+          "within_005": "312"
+        },
+        {
+          "parameter_name": "pm10",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1883,
+          "numeric_mae": 4.371959638874137,
+          "within_005": "5"
+        },
+        {
+          "parameter_name": "pm25",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1879,
+          "numeric_mae": 1.0877259180415115,
+          "within_005": "28"
+        },
+        {
+          "parameter_name": "so2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1841,
+          "numeric_mae": 0.3650894622487772,
+          "within_005": "67"
+        }
+      ]
+    },
+    {
+      "station": "Chembur, Mumbai - MPCB",
+      "native_policy_id": 72,
+      "native_start_utc": "2026-08-31 18:30:00",
+      "native_end_utc": "2026-11-28 09:30:00",
+      "pollutants": [
+        {
+          "parameter_name": "co",
+          "original_unit": "ppb",
+          "interpreted_unit": "mg/m3",
+          "paired_hours": 1836,
+          "numeric_mae": 0.016963507625272347,
+          "within_005": "743"
+        },
+        {
+          "parameter_name": "no",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1818,
+          "numeric_mae": 0.28417354235423253,
+          "within_005": "143"
+        },
+        {
+          "parameter_name": "no2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1823,
+          "numeric_mae": 1.1223916620954453,
+          "within_005": "8"
+        },
+        {
+          "parameter_name": "nox",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1824,
+          "numeric_mae": 16.379703497258742,
+          "within_005": "0"
+        },
+        {
+          "parameter_name": "o3",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1799,
+          "numeric_mae": 2.1369421901056107,
+          "within_005": "12"
+        },
+        {
+          "parameter_name": "pm10",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1816,
+          "numeric_mae": 1.9942841409691647,
+          "within_005": "6"
+        },
+        {
+          "parameter_name": "pm25",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1817,
+          "numeric_mae": 1.3745624656026425,
+          "within_005": "7"
+        },
+        {
+          "parameter_name": "so2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1846,
+          "numeric_mae": 0.49059734561213425,
+          "within_005": "39"
+        }
+      ]
+    },
+    {
+      "station": "Colaba, Mumbai - MPCB",
+      "native_policy_id": 24,
+      "native_start_utc": "2026-08-31 18:30:00",
+      "native_end_utc": "2026-11-28 09:30:00",
+      "pollutants": [
+        {
+          "parameter_name": "co",
+          "original_unit": "ppb",
+          "interpreted_unit": "mg/m3",
+          "paired_hours": 409,
+          "numeric_mae": 0.004665036674816625,
+          "within_005": "307"
+        },
+        {
+          "parameter_name": "no",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1132,
+          "numeric_mae": 0.07364840989399296,
+          "within_005": "614"
+        },
+        {
+          "parameter_name": "no2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1132,
+          "numeric_mae": 0.08805653710247355,
+          "within_005": "731"
+        },
+        {
+          "parameter_name": "nox",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1132,
+          "numeric_mae": 51.84270141342742,
+          "within_005": "0"
+        },
+        {
+          "parameter_name": "o3",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 410,
+          "numeric_mae": 0.4688780487804874,
+          "within_005": "7"
+        },
+        {
+          "parameter_name": "pm10",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1127,
+          "numeric_mae": 2.1259538598047976,
+          "within_005": "68"
+        },
+        {
+          "parameter_name": "pm25",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1127,
+          "numeric_mae": 0.9904259094942309,
+          "within_005": "53"
+        },
+        {
+          "parameter_name": "so2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1094,
+          "numeric_mae": 0.08946069469835466,
+          "within_005": "15"
+        }
+      ]
+    },
+    {
+      "station": "Deonar, Mumbai - IITM",
+      "native_policy_id": 54,
+      "native_start_utc": "2026-08-31 18:30:00",
+      "native_end_utc": "2026-11-28 09:30:00",
+      "pollutants": [
+        {
+          "parameter_name": "co",
+          "original_unit": "ppb",
+          "interpreted_unit": "mg/m3",
+          "paired_hours": 1910,
+          "numeric_mae": 0.05938816753926716,
+          "within_005": "228"
+        },
+        {
+          "parameter_name": "no",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1860,
+          "numeric_mae": 1.4469827956989256,
+          "within_005": "21"
+        },
+        {
+          "parameter_name": "no2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1876,
+          "numeric_mae": 1.3856012793176966,
+          "within_005": "11"
+        },
+        {
+          "parameter_name": "nox",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1860,
+          "numeric_mae": 49.825810844086035,
+          "within_005": "0"
+        },
+        {
+          "parameter_name": "o3",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1820,
+          "numeric_mae": 1.5384065934065951,
+          "within_005": "283"
+        },
+        {
+          "parameter_name": "pm10",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1894,
+          "numeric_mae": 2.7662777191129893,
+          "within_005": "1"
+        },
+        {
+          "parameter_name": "pm25",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1820,
+          "numeric_mae": 1.928395604395605,
+          "within_005": "7"
+        },
+        {
+          "parameter_name": "so2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1900,
+          "numeric_mae": 0.135730368421053,
+          "within_005": "75"
+        }
+      ]
+    },
+    {
+      "station": "Ghatkopar, Mumbai - BMC",
+      "native_policy_id": 88,
+      "native_start_utc": "2026-08-31 18:30:00",
+      "native_end_utc": "2026-11-28 09:30:00",
+      "pollutants": [
+        {
+          "parameter_name": "co",
+          "original_unit": "ppb",
+          "interpreted_unit": "mg/m3",
+          "paired_hours": 1841,
+          "numeric_mae": 0.017712710483432984,
+          "within_005": "662"
+        },
+        {
+          "parameter_name": "no",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1687,
+          "numeric_mae": 0.5577113218731465,
+          "within_005": "65"
+        },
+        {
+          "parameter_name": "no2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1767,
+          "numeric_mae": 0.8529852857951316,
+          "within_005": "24"
+        },
+        {
+          "parameter_name": "nox",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1864,
+          "numeric_mae": 12.545429642435614,
+          "within_005": "24"
+        },
+        {
+          "parameter_name": "o3",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1897,
+          "numeric_mae": 0.8408118081180795,
+          "within_005": "55"
+        },
+        {
+          "parameter_name": "pm10",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1805,
+          "numeric_mae": 1.907457063711912,
+          "within_005": "6"
+        },
+        {
+          "parameter_name": "pm25",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1836,
+          "numeric_mae": 1.1578458605664446,
+          "within_005": "11"
+        },
+        {
+          "parameter_name": "so2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1796,
+          "numeric_mae": 0.16029214922049015,
+          "within_005": "88"
+        }
+      ]
+    },
+    {
+      "station": "Kandivali West, Mumbai - BMC",
+      "native_policy_id": 84,
+      "native_start_utc": "2026-08-31 18:30:00",
+      "native_end_utc": "2026-11-28 09:30:00",
+      "pollutants": [
+        {
+          "parameter_name": "co",
+          "original_unit": "ppb",
+          "interpreted_unit": "mg/m3",
+          "paired_hours": 1860,
+          "numeric_mae": 0.024032059139785046,
+          "within_005": "505"
+        },
+        {
+          "parameter_name": "no",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1724,
+          "numeric_mae": 0.655280916473317,
+          "within_005": "104"
+        },
+        {
+          "parameter_name": "no2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1812,
+          "numeric_mae": 1.6142533112582795,
+          "within_005": "27"
+        },
+        {
+          "parameter_name": "nox",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1837,
+          "numeric_mae": 15.08417792759932,
+          "within_005": "0"
+        },
+        {
+          "parameter_name": "o3",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1861,
+          "numeric_mae": 1.4323718430951142,
+          "within_005": "6"
+        },
+        {
+          "parameter_name": "pm10",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1858,
+          "numeric_mae": 2.196205597416578,
+          "within_005": "9"
+        },
+        {
+          "parameter_name": "pm25",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1860,
+          "numeric_mae": 1.3100698924731162,
+          "within_005": "15"
+        },
+        {
+          "parameter_name": "so2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1810,
+          "numeric_mae": 0.1956231491712703,
+          "within_005": "94"
+        }
+      ]
+    },
+    {
+      "station": "Kherwadi_Bandra East, Mumbai - MPCB",
+      "native_policy_id": 78,
+      "native_start_utc": "2026-08-31 18:30:00",
+      "native_end_utc": "2026-11-28 09:30:00",
+      "pollutants": [
+        {
+          "parameter_name": "co",
+          "original_unit": "ppb",
+          "interpreted_unit": "mg/m3",
+          "paired_hours": 1930,
+          "numeric_mae": 0.02103989637305706,
+          "within_005": "576"
+        },
+        {
+          "parameter_name": "no",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1906,
+          "numeric_mae": 0.7883735571878271,
+          "within_005": "83"
+        },
+        {
+          "parameter_name": "no2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1933,
+          "numeric_mae": 0.38221417485773407,
+          "within_005": "85"
+        },
+        {
+          "parameter_name": "nox",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1927,
+          "numeric_mae": 16.657046225220537,
+          "within_005": "0"
+        },
+        {
+          "parameter_name": "o3",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1832,
+          "numeric_mae": 1.1200152838427906,
+          "within_005": "165"
+        },
+        {
+          "parameter_name": "pm10",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1929,
+          "numeric_mae": 2.8033125972006196,
+          "within_005": "3"
+        },
+        {
+          "parameter_name": "pm25",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1927,
+          "numeric_mae": 1.5649299429164507,
+          "within_005": "8"
+        },
+        {
+          "parameter_name": "so2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1923,
+          "numeric_mae": 0.32707800312012486,
+          "within_005": "25"
+        }
+      ]
+    },
+    {
+      "station": "Khindipada-Bhandup West, Mumbai - IITM",
+      "native_policy_id": 46,
+      "native_start_utc": "2026-08-31 18:30:00",
+      "native_end_utc": "2026-11-28 09:30:00",
+      "pollutants": [
+        {
+          "parameter_name": "co",
+          "original_unit": "ppb",
+          "interpreted_unit": "mg/m3",
+          "paired_hours": 1930,
+          "numeric_mae": 0.02400492227979287,
+          "within_005": "448"
+        },
+        {
+          "parameter_name": "no",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1875,
+          "numeric_mae": 0.9476533333333318,
+          "within_005": "20"
+        },
+        {
+          "parameter_name": "no2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1870,
+          "numeric_mae": 1.3679786096256683,
+          "within_005": "17"
+        },
+        {
+          "parameter_name": "nox",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1875,
+          "numeric_mae": 17.052524682666668,
+          "within_005": "0"
+        },
+        {
+          "parameter_name": "o3",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1885,
+          "numeric_mae": 2.0610079575596822,
+          "within_005": "123"
+        },
+        {
+          "parameter_name": "pm10",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1907,
+          "numeric_mae": 3.771090718405868,
+          "within_005": "7"
+        },
+        {
+          "parameter_name": "pm25",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1864,
+          "numeric_mae": 1.7384141630901282,
+          "within_005": "18"
+        },
+        {
+          "parameter_name": "so2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1853,
+          "numeric_mae": 0.4478643820831077,
+          "within_005": "23"
+        }
+      ]
+    },
+    {
+      "station": "Kurla, Mumbai - MPCB",
+      "native_policy_id": 20,
+      "native_start_utc": "2026-08-31 18:30:00",
+      "native_end_utc": "2026-11-28 09:30:00",
+      "pollutants": [
+        {
+          "parameter_name": "pm25",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1694,
+          "numeric_mae": 1.988494687131056,
+          "within_005": "30"
+        },
+        {
+          "parameter_name": "co",
+          "original_unit": "ppb",
+          "interpreted_unit": "mg/m3",
+          "paired_hours": 1314,
+          "numeric_mae": 0.0,
+          "within_005": "1314"
+        },
+        {
+          "parameter_name": "no",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1908,
+          "numeric_mae": 0.21121069182389876,
+          "within_005": "81"
+        },
+        {
+          "parameter_name": "no2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1908,
+          "numeric_mae": 0.05681865828092252,
+          "within_005": "958"
+        },
+        {
+          "parameter_name": "nox",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1908,
+          "numeric_mae": 20.185868238993773,
+          "within_005": "0"
+        },
+        {
+          "parameter_name": "o3",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1908,
+          "numeric_mae": 0.10388888888888873,
+          "within_005": "65"
+        },
+        {
+          "parameter_name": "pm10",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1400,
+          "numeric_mae": 4.256235714285712,
+          "within_005": "11"
+        },
+        {
+          "parameter_name": "so2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1908,
+          "numeric_mae": 0.04839622641509558,
+          "within_005": "187"
+        }
+      ]
+    },
+    {
+      "station": "Malad West, Mumbai - IITM",
+      "native_policy_id": 42,
+      "native_start_utc": "2026-08-31 18:30:00",
+      "native_end_utc": "2026-11-28 09:30:00",
+      "pollutants": [
+        {
+          "parameter_name": "co",
+          "original_unit": "ppb",
+          "interpreted_unit": "mg/m3",
+          "paired_hours": 1953,
+          "numeric_mae": 0.04134715821812617,
+          "within_005": "312"
+        },
+        {
+          "parameter_name": "no",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1865,
+          "numeric_mae": 1.017126005361928,
+          "within_005": "31"
+        },
+        {
+          "parameter_name": "no2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1871,
+          "numeric_mae": 1.5742435595938005,
+          "within_005": "6"
+        },
+        {
+          "parameter_name": "nox",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1867,
+          "numeric_mae": 19.675045993572557,
+          "within_005": "0"
+        },
+        {
+          "parameter_name": "o3",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1940,
+          "numeric_mae": 1.6201030927835085,
+          "within_005": "14"
+        },
+        {
+          "parameter_name": "pm10",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1924,
+          "numeric_mae": 3.3123596673596665,
+          "within_005": "3"
+        },
+        {
+          "parameter_name": "pm25",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1911,
+          "numeric_mae": 1.75387231815803,
+          "within_005": "15"
+        },
+        {
+          "parameter_name": "so2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1885,
+          "numeric_mae": 1.0180384084880625,
+          "within_005": "20"
+        }
+      ]
+    },
+    {
+      "station": "Mindspace-Malad West, Mumbai - MPCB",
+      "native_policy_id": 70,
+      "native_start_utc": "2026-08-31 18:30:00",
+      "native_end_utc": "2026-11-28 09:30:00",
+      "pollutants": [
+        {
+          "parameter_name": "co",
+          "original_unit": "ppb",
+          "interpreted_unit": "mg/m3",
+          "paired_hours": 1702,
+          "numeric_mae": 0.013688601645123413,
+          "within_005": "1083"
+        },
+        {
+          "parameter_name": "no",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1685,
+          "numeric_mae": 0.6369973293768542,
+          "within_005": "322"
+        },
+        {
+          "parameter_name": "no2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1693,
+          "numeric_mae": 1.29253987005316,
+          "within_005": "32"
+        },
+        {
+          "parameter_name": "nox",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1699,
+          "numeric_mae": 15.136255862271929,
+          "within_005": "0"
+        },
+        {
+          "parameter_name": "o3",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1711,
+          "numeric_mae": 0.094833430742256,
+          "within_005": "80"
+        },
+        {
+          "parameter_name": "pm10",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1679,
+          "numeric_mae": 3.8862715902322797,
+          "within_005": "12"
+        },
+        {
+          "parameter_name": "pm25",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1678,
+          "numeric_mae": 2.050414779499406,
+          "within_005": "23"
+        },
+        {
+          "parameter_name": "so2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1683,
+          "numeric_mae": 0.44547237076648805,
+          "within_005": "106"
+        }
+      ]
+    },
+    {
+      "station": "Mulund West, Mumbai - MPCB",
+      "native_policy_id": 48,
+      "native_start_utc": "2026-08-31 18:30:00",
+      "native_end_utc": "2026-11-28 09:30:00",
+      "pollutants": [
+        {
+          "parameter_name": "co",
+          "original_unit": "ppb",
+          "interpreted_unit": "mg/m3",
+          "paired_hours": 122,
+          "numeric_mae": 0.0002704918032786888,
+          "within_005": "119"
+        },
+        {
+          "parameter_name": "no",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1786,
+          "numeric_mae": 0.16232362821948462,
+          "within_005": "73"
+        },
+        {
+          "parameter_name": "no2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1786,
+          "numeric_mae": 0.09958006718924954,
+          "within_005": "111"
+        },
+        {
+          "parameter_name": "nox",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1786,
+          "numeric_mae": 46.90431310190371,
+          "within_005": "0"
+        },
+        {
+          "parameter_name": "pm10",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 940,
+          "numeric_mae": 2.3305851063829772,
+          "within_005": "279"
+        },
+        {
+          "parameter_name": "pm25",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1808,
+          "numeric_mae": 1.1443030973451336,
+          "within_005": "8"
+        },
+        {
+          "parameter_name": "so2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 418,
+          "numeric_mae": 0.06172248803827748,
+          "within_005": "33"
+        }
+      ]
+    },
+    {
+      "station": "Powai, Mumbai - MPCB",
+      "native_policy_id": 30,
+      "native_start_utc": "2026-08-31 18:30:00",
+      "native_end_utc": "2026-11-28 09:30:00",
+      "pollutants": [
+        {
+          "parameter_name": "no",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1580,
+          "numeric_mae": 0.08898101265822778,
+          "within_005": "141"
+        },
+        {
+          "parameter_name": "no2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1066,
+          "numeric_mae": 0.0691510318949344,
+          "within_005": "64"
+        },
+        {
+          "parameter_name": "nox",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1580,
+          "numeric_mae": 42.9590775316456,
+          "within_005": "0"
+        },
+        {
+          "parameter_name": "o3",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 186,
+          "numeric_mae": 0.0083870967741935,
+          "within_005": "143"
+        },
+        {
+          "parameter_name": "pm10",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1116,
+          "numeric_mae": 2.5451523297491034,
+          "within_005": "33"
+        },
+        {
+          "parameter_name": "pm25",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1118,
+          "numeric_mae": 2.7459016100178895,
+          "within_005": "37"
+        },
+        {
+          "parameter_name": "so2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1557,
+          "numeric_mae": 0.07569043031470775,
+          "within_005": "209"
+        }
+      ]
+    },
+    {
+      "station": "Sewri, Mumbai - BMC",
+      "native_policy_id": 86,
+      "native_start_utc": "2026-08-31 18:30:00",
+      "native_end_utc": "2026-11-28 09:30:00",
+      "pollutants": [
+        {
+          "parameter_name": "co",
+          "original_unit": "ppb",
+          "interpreted_unit": "mg/m3",
+          "paired_hours": 1694,
+          "numeric_mae": 0.022038961038961125,
+          "within_005": "433"
+        },
+        {
+          "parameter_name": "no",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1189,
+          "numeric_mae": 1.1633708999158938,
+          "within_005": "67"
+        },
+        {
+          "parameter_name": "no2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1780,
+          "numeric_mae": 1.9561404494382044,
+          "within_005": "4"
+        },
+        {
+          "parameter_name": "nox",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1936,
+          "numeric_mae": 23.189427303719025,
+          "within_005": "0"
+        },
+        {
+          "parameter_name": "o3",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1792,
+          "numeric_mae": 1.7749313616071427,
+          "within_005": "6"
+        },
+        {
+          "parameter_name": "pm10",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1910,
+          "numeric_mae": 1.6294921465968588,
+          "within_005": "7"
+        },
+        {
+          "parameter_name": "pm25",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1895,
+          "numeric_mae": 1.0958416886543512,
+          "within_005": "12"
+        },
+        {
+          "parameter_name": "so2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1740,
+          "numeric_mae": 0.5131454022988503,
+          "within_005": "18"
+        }
+      ]
+    },
+    {
+      "station": "Shivaji Nagar, Mumbai - BMC",
+      "native_policy_id": 82,
+      "native_start_utc": "2026-08-31 18:30:00",
+      "native_end_utc": "2026-11-28 09:30:00",
+      "pollutants": [
+        {
+          "parameter_name": "co",
+          "original_unit": "ppb",
+          "interpreted_unit": "mg/m3",
+          "paired_hours": 1946,
+          "numeric_mae": 0.053275950668037086,
+          "within_005": "270"
+        },
+        {
+          "parameter_name": "no",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1819,
+          "numeric_mae": 1.6331565695437047,
+          "within_005": "42"
+        },
+        {
+          "parameter_name": "no2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1872,
+          "numeric_mae": 0.7454011752136728,
+          "within_005": "24"
+        },
+        {
+          "parameter_name": "nox",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1871,
+          "numeric_mae": 16.17949608070552,
+          "within_005": "0"
+        },
+        {
+          "parameter_name": "o3",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1952,
+          "numeric_mae": 1.1483913934426222,
+          "within_005": "19"
+        },
+        {
+          "parameter_name": "pm10",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1792,
+          "numeric_mae": 3.3734709821428583,
+          "within_005": "11"
+        },
+        {
+          "parameter_name": "pm25",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1917,
+          "numeric_mae": 1.5938706311945734,
+          "within_005": "11"
+        },
+        {
+          "parameter_name": "so2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1780,
+          "numeric_mae": 0.43071837078651626,
+          "within_005": "33"
+        }
+      ]
+    },
+    {
+      "station": "Siddharth Nagar-Worli, Mumbai - IITM",
+      "native_policy_id": 32,
+      "native_start_utc": "2026-08-31 18:30:00",
+      "native_end_utc": "2026-11-28 09:30:00",
+      "pollutants": [
+        {
+          "parameter_name": "co",
+          "original_unit": "ppb",
+          "interpreted_unit": "mg/m3",
+          "paired_hours": 1726,
+          "numeric_mae": 0.016670816917728867,
+          "within_005": "1124"
+        },
+        {
+          "parameter_name": "no",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1702,
+          "numeric_mae": 0.4550348413631006,
+          "within_005": "39"
+        },
+        {
+          "parameter_name": "no2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1703,
+          "numeric_mae": 1.4462536699941273,
+          "within_005": "13"
+        },
+        {
+          "parameter_name": "nox",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1720,
+          "numeric_mae": 17.140494593023238,
+          "within_005": "8"
+        },
+        {
+          "parameter_name": "o3",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1719,
+          "numeric_mae": 1.4597614892379296,
+          "within_005": "145"
+        },
+        {
+          "parameter_name": "pm10",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1693,
+          "numeric_mae": 3.2128056704075556,
+          "within_005": "4"
+        },
+        {
+          "parameter_name": "pm25",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1756,
+          "numeric_mae": 1.7140005694760807,
+          "within_005": "39"
+        }
+      ]
+    },
+    {
+      "station": "Sion, Mumbai - MPCB",
+      "native_policy_id": 36,
+      "native_start_utc": "2026-08-31 18:30:00",
+      "native_end_utc": "2026-11-28 09:30:00",
+      "pollutants": [
+        {
+          "parameter_name": "co",
+          "original_unit": "ppb",
+          "interpreted_unit": "mg/m3",
+          "paired_hours": 1738,
+          "numeric_mae": 0.003479861910241625,
+          "within_005": "1345"
+        },
+        {
+          "parameter_name": "no",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1526,
+          "numeric_mae": 0.3771756225425911,
+          "within_005": "59"
+        },
+        {
+          "parameter_name": "no2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1526,
+          "numeric_mae": 0.29379423328964177,
+          "within_005": "86"
+        },
+        {
+          "parameter_name": "nox",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1526,
+          "numeric_mae": 104.3020806028835,
+          "within_005": "0"
+        },
+        {
+          "parameter_name": "pm10",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1522,
+          "numeric_mae": 2.433501971090674,
+          "within_005": "148"
+        },
+        {
+          "parameter_name": "pm25",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1522,
+          "numeric_mae": 1.1539421813403439,
+          "within_005": "141"
+        },
+        {
+          "parameter_name": "so2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1550,
+          "numeric_mae": 0.02730967741935485,
+          "within_005": "217"
+        }
+      ]
+    },
+    {
+      "station": "Worli, Mumbai - MPCB",
+      "native_policy_id": 52,
+      "native_start_utc": "2026-08-31 18:30:00",
+      "native_end_utc": "2026-11-28 09:30:00",
+      "pollutants": [
+        {
+          "parameter_name": "co",
+          "original_unit": "ppb",
+          "interpreted_unit": "mg/m3",
+          "paired_hours": 1850,
+          "numeric_mae": 0.025983783783783916,
+          "within_005": "426"
+        },
+        {
+          "parameter_name": "no",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1793,
+          "numeric_mae": 0.8553324037925207,
+          "within_005": "104"
+        },
+        {
+          "parameter_name": "no2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1797,
+          "numeric_mae": 1.550976627712853,
+          "within_005": "26"
+        },
+        {
+          "parameter_name": "nox",
+          "original_unit": "ppb",
+          "interpreted_unit": null,
+          "paired_hours": 1797,
+          "numeric_mae": 17.804858558708954,
+          "within_005": "0"
+        },
+        {
+          "parameter_name": "o3",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1836,
+          "numeric_mae": 0.9900354030501075,
+          "within_005": "32"
+        },
+        {
+          "parameter_name": "pm10",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1708,
+          "numeric_mae": 2.963670960187355,
+          "within_005": "97"
+        },
+        {
+          "parameter_name": "pm25",
+          "original_unit": "\u00b5g/m\u00b3",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1712,
+          "numeric_mae": 1.9310105140186906,
+          "within_005": "138"
+        },
+        {
+          "parameter_name": "so2",
+          "original_unit": "ppb",
+          "interpreted_unit": "ug/m3",
+          "paired_hours": 1694,
+          "numeric_mae": 0.8632886658795736,
+          "within_005": "62"
+        }
+      ]
+    }
+  ],
+  "aqi_difference_diagnostics": [
+    {
+      "station": "Bandra Kurla Complex, Mumbai - IITM",
+      "pairs": 768,
+      "differences_over_5": 725,
+      "differences_over_10": 681,
+      "largest_differences": [
+        {
+          "issue_time_utc": "2026-10-10 07:30:00",
+          "calculated": 500,
+          "official": 96.0,
+          "absolute_difference": 404.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-10 08:30:00",
+          "calculated": 500,
+          "official": 98.0,
+          "absolute_difference": 402.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-10 09:30:00",
+          "calculated": 500,
+          "official": 99.0,
+          "absolute_difference": 401.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Bandra Kurla Complex, Mumbai - MPCB",
+      "pairs": 1271,
+      "differences_over_5": 22,
+      "differences_over_10": 12,
+      "largest_differences": [
+        {
+          "issue_time_utc": "2026-10-07 12:30:00",
+          "calculated": 109,
+          "official": 212.0,
+          "absolute_difference": 103.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-21 22:30:00",
+          "calculated": 193,
+          "official": 101.0,
+          "absolute_difference": 92.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-21 23:30:00",
+          "calculated": 192,
+          "official": 100.0,
+          "absolute_difference": 92.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Bandra, Mumbai - MPCB",
+      "pairs": 0,
+      "differences_over_5": 0,
+      "differences_over_10": 0,
+      "largest_differences": []
+    },
+    {
+      "station": "Borivali East, Mumbai - IITM",
+      "pairs": 1382,
+      "differences_over_5": 38,
+      "differences_over_10": 14,
+      "largest_differences": [
+        {
+          "issue_time_utc": "2026-10-06 21:30:00",
+          "calculated": 68,
+          "official": 97.0,
+          "absolute_difference": 29.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-06 22:30:00",
+          "calculated": 68,
+          "official": 96.0,
+          "absolute_difference": 28.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-06 23:30:00",
+          "calculated": 69,
+          "official": 96.0,
+          "absolute_difference": 27.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Borivali East, Mumbai - MPCB",
+      "pairs": 916,
+      "differences_over_5": 0,
+      "differences_over_10": 0,
+      "largest_differences": [
+        {
+          "issue_time_utc": "2026-10-07 04:30:00",
+          "calculated": 119,
+          "official": 122.0,
+          "absolute_difference": 3.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-09-01 10:30:00",
+          "calculated": 24,
+          "official": 26.0,
+          "absolute_difference": 2.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-09-01 11:30:00",
+          "calculated": 24,
+          "official": 26.0,
+          "absolute_difference": 2.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Byculla, Mumbai - BMC",
+      "pairs": 1373,
+      "differences_over_5": 84,
+      "differences_over_10": 45,
+      "largest_differences": [
+        {
+          "issue_time_utc": "2026-09-11 03:30:00",
+          "calculated": 17,
+          "official": 55.0,
+          "absolute_difference": 38.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-09-11 02:30:00",
+          "calculated": 17,
+          "official": 53.0,
+          "absolute_difference": 36.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-09-11 01:30:00",
+          "calculated": 17,
+          "official": 51.0,
+          "absolute_difference": 34.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Chakala-Andheri East, Mumbai - IITM",
+      "pairs": 1423,
+      "differences_over_5": 24,
+      "differences_over_10": 5,
+      "largest_differences": [
+        {
+          "issue_time_utc": "2026-10-18 03:30:00",
+          "calculated": 160,
+          "official": 144.0,
+          "absolute_difference": 16.0,
+          "dominant_pollutants": [
+            "pm25"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-18 02:30:00",
+          "calculated": 158,
+          "official": 143.0,
+          "absolute_difference": 15.0,
+          "dominant_pollutants": [
+            "pm25"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-26 18:30:00",
+          "calculated": 103,
+          "official": 89.0,
+          "absolute_difference": 14.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Chembur, Mumbai - MPCB",
+      "pairs": 1289,
+      "differences_over_5": 0,
+      "differences_over_10": 0,
+      "largest_differences": [
+        {
+          "issue_time_utc": "2026-10-25 13:30:00",
+          "calculated": 105,
+          "official": 110.0,
+          "absolute_difference": 5.0,
+          "dominant_pollutants": [
+            "pm10",
+            "pm25"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-25 14:30:00",
+          "calculated": 104,
+          "official": 109.0,
+          "absolute_difference": 5.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-25 15:30:00",
+          "calculated": 103,
+          "official": 108.0,
+          "absolute_difference": 5.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Colaba, Mumbai - MPCB",
+      "pairs": 524,
+      "differences_over_5": 0,
+      "differences_over_10": 0,
+      "largest_differences": [
+        {
+          "issue_time_utc": "2026-10-17 07:30:00",
+          "calculated": 99,
+          "official": 96.0,
+          "absolute_difference": 3.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-17 10:30:00",
+          "calculated": 102,
+          "official": 99.0,
+          "absolute_difference": 3.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-17 21:30:00",
+          "calculated": 105,
+          "official": 102.0,
+          "absolute_difference": 3.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Deonar, Mumbai - IITM",
+      "pairs": 1405,
+      "differences_over_5": 24,
+      "differences_over_10": 11,
+      "largest_differences": [
+        {
+          "issue_time_utc": "2026-09-04 09:30:00",
+          "calculated": 51,
+          "official": 74.0,
+          "absolute_difference": 23.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-09-04 10:30:00",
+          "calculated": 50,
+          "official": 72.0,
+          "absolute_difference": 22.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-09-04 08:30:00",
+          "calculated": 50,
+          "official": 71.0,
+          "absolute_difference": 21.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Ghatkopar, Mumbai - BMC",
+      "pairs": 1357,
+      "differences_over_5": 75,
+      "differences_over_10": 16,
+      "largest_differences": [
+        {
+          "issue_time_utc": "2026-10-17 02:30:00",
+          "calculated": 58,
+          "official": 72.0,
+          "absolute_difference": 14.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-01 20:30:00",
+          "calculated": 104,
+          "official": 117.0,
+          "absolute_difference": 13.0,
+          "dominant_pollutants": [
+            "pm25"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-17 01:30:00",
+          "calculated": 59,
+          "official": 72.0,
+          "absolute_difference": 13.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Kandivali West, Mumbai - BMC",
+      "pairs": 1426,
+      "differences_over_5": 27,
+      "differences_over_10": 10,
+      "largest_differences": [
+        {
+          "issue_time_utc": "2026-09-02 07:30:00",
+          "calculated": 34,
+          "official": 14.0,
+          "absolute_difference": 20.0,
+          "dominant_pollutants": [
+            "co"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-09-02 13:30:00",
+          "calculated": 34,
+          "official": 50.0,
+          "absolute_difference": 16.0,
+          "dominant_pollutants": [
+            "co"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-09-02 14:30:00",
+          "calculated": 35,
+          "official": 51.0,
+          "absolute_difference": 16.0,
+          "dominant_pollutants": [
+            "co"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Kherwadi_Bandra East, Mumbai - MPCB",
+      "pairs": 1368,
+      "differences_over_5": 35,
+      "differences_over_10": 2,
+      "largest_differences": [
+        {
+          "issue_time_utc": "2026-10-30 08:30:00",
+          "calculated": 68,
+          "official": 79.0,
+          "absolute_difference": 11.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-30 09:30:00",
+          "calculated": 67,
+          "official": 78.0,
+          "absolute_difference": 11.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-07 15:30:00",
+          "calculated": 100,
+          "official": 110.0,
+          "absolute_difference": 10.0,
+          "dominant_pollutants": [
+            "pm25"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Khindipada-Bhandup West, Mumbai - IITM",
+      "pairs": 1430,
+      "differences_over_5": 75,
+      "differences_over_10": 17,
+      "largest_differences": [
+        {
+          "issue_time_utc": "2026-09-04 02:30:00",
+          "calculated": 34,
+          "official": 345.0,
+          "absolute_difference": 311.0,
+          "dominant_pollutants": [
+            "co"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-09-03 23:30:00",
+          "calculated": 35,
+          "official": 246.0,
+          "absolute_difference": 211.0,
+          "dominant_pollutants": [
+            "co"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-09-03 22:30:00",
+          "calculated": 34,
+          "official": 242.0,
+          "absolute_difference": 208.0,
+          "dominant_pollutants": [
+            "co",
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Kurla, Mumbai - MPCB",
+      "pairs": 1220,
+      "differences_over_5": 9,
+      "differences_over_10": 0,
+      "largest_differences": [
+        {
+          "issue_time_utc": "2026-10-17 22:30:00",
+          "calculated": 125,
+          "official": 132.0,
+          "absolute_difference": 7.0,
+          "dominant_pollutants": [
+            "pm25"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-08 12:30:00",
+          "calculated": 120,
+          "official": 126.0,
+          "absolute_difference": 6.0,
+          "dominant_pollutants": [
+            "pm25"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-08 13:30:00",
+          "calculated": 122,
+          "official": 128.0,
+          "absolute_difference": 6.0,
+          "dominant_pollutants": [
+            "pm25"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Malad West, Mumbai - IITM",
+      "pairs": 1448,
+      "differences_over_5": 10,
+      "differences_over_10": 0,
+      "largest_differences": [
+        {
+          "issue_time_utc": "2026-10-16 05:30:00",
+          "calculated": 109,
+          "official": 116.0,
+          "absolute_difference": 7.0,
+          "dominant_pollutants": [
+            "pm25"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-16 06:30:00",
+          "calculated": 109,
+          "official": 116.0,
+          "absolute_difference": 7.0,
+          "dominant_pollutants": [
+            "pm25"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-16 07:30:00",
+          "calculated": 109,
+          "official": 116.0,
+          "absolute_difference": 7.0,
+          "dominant_pollutants": [
+            "pm25"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Mazgaon, Mumbai - IITM",
+      "pairs": 1383,
+      "differences_over_5": 107,
+      "differences_over_10": 70,
+      "largest_differences": [
+        {
+          "issue_time_utc": "2026-09-05 14:30:00",
+          "calculated": 36,
+          "official": 84.0,
+          "absolute_difference": 48.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-09-05 13:30:00",
+          "calculated": 36,
+          "official": 78.0,
+          "absolute_difference": 42.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-09-17 06:30:00",
+          "calculated": 38,
+          "official": 74.0,
+          "absolute_difference": 36.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Mindspace-Malad West, Mumbai - MPCB",
+      "pairs": 1267,
+      "differences_over_5": 113,
+      "differences_over_10": 42,
+      "largest_differences": [
+        {
+          "issue_time_utc": "2026-09-12 20:30:00",
+          "calculated": 147,
+          "official": 96.0,
+          "absolute_difference": 51.0,
+          "dominant_pollutants": [
+            "pm25"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-09-12 19:30:00",
+          "calculated": 135,
+          "official": 92.0,
+          "absolute_difference": 43.0,
+          "dominant_pollutants": [
+            "pm25"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-09-12 18:30:00",
+          "calculated": 124,
+          "official": 88.0,
+          "absolute_difference": 36.0,
+          "dominant_pollutants": [
+            "pm25"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Mulund West, Mumbai - MPCB",
+      "pairs": 1148,
+      "differences_over_5": 41,
+      "differences_over_10": 15,
+      "largest_differences": [
+        {
+          "issue_time_utc": "2026-10-15 21:30:00",
+          "calculated": 99,
+          "official": 64.0,
+          "absolute_difference": 35.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-11 19:30:00",
+          "calculated": 63,
+          "official": 43.0,
+          "absolute_difference": 20.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-11 20:30:00",
+          "calculated": 63,
+          "official": 43.0,
+          "absolute_difference": 20.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Navy Nagar-Colaba, Mumbai - IITM",
+      "pairs": 1306,
+      "differences_over_5": 6,
+      "differences_over_10": 0,
+      "largest_differences": [
+        {
+          "issue_time_utc": "2026-10-26 19:30:00",
+          "calculated": 128,
+          "official": 137.0,
+          "absolute_difference": 9.0,
+          "dominant_pollutants": [
+            "pm25"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-07 21:30:00",
+          "calculated": 115,
+          "official": 123.0,
+          "absolute_difference": 8.0,
+          "dominant_pollutants": [
+            "pm10",
+            "pm25"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-26 18:30:00",
+          "calculated": 134,
+          "official": 142.0,
+          "absolute_difference": 8.0,
+          "dominant_pollutants": [
+            "pm25"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Powai, Mumbai - MPCB",
+      "pairs": 541,
+      "differences_over_5": 49,
+      "differences_over_10": 49,
+      "largest_differences": [
+        {
+          "issue_time_utc": "2026-09-12 07:30:00",
+          "calculated": 136,
+          "official": 70.0,
+          "absolute_difference": 66.0,
+          "dominant_pollutants": [
+            "pm25"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-09-12 08:30:00",
+          "calculated": 82,
+          "official": 53.0,
+          "absolute_difference": 29.0,
+          "dominant_pollutants": [
+            "pm25"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-09-12 09:30:00",
+          "calculated": 80,
+          "official": 51.0,
+          "absolute_difference": 29.0,
+          "dominant_pollutants": [
+            "pm25"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Sewri, Mumbai - BMC",
+      "pairs": 1335,
+      "differences_over_5": 42,
+      "differences_over_10": 3,
+      "largest_differences": [
+        {
+          "issue_time_utc": "2026-10-07 20:30:00",
+          "calculated": 69,
+          "official": 104.0,
+          "absolute_difference": 35.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-09 00:30:00",
+          "calculated": 88,
+          "official": 107.0,
+          "absolute_difference": 19.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-07 19:30:00",
+          "calculated": 90,
+          "official": 101.0,
+          "absolute_difference": 11.0,
+          "dominant_pollutants": [
+            "pm25"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Shivaji Nagar, Mumbai - BMC",
+      "pairs": 1448,
+      "differences_over_5": 36,
+      "differences_over_10": 0,
+      "largest_differences": [
+        {
+          "issue_time_utc": "2026-10-22 11:30:00",
+          "calculated": 100,
+          "official": 110.0,
+          "absolute_difference": 10.0,
+          "dominant_pollutants": [
+            "pm25"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-22 12:30:00",
+          "calculated": 99,
+          "official": 109.0,
+          "absolute_difference": 10.0,
+          "dominant_pollutants": [
+            "pm25"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-22 10:30:00",
+          "calculated": 102,
+          "official": 111.0,
+          "absolute_difference": 9.0,
+          "dominant_pollutants": [
+            "pm25"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Siddharth Nagar-Worli, Mumbai - IITM",
+      "pairs": 1268,
+      "differences_over_5": 10,
+      "differences_over_10": 8,
+      "largest_differences": [
+        {
+          "issue_time_utc": "2026-09-10 08:30:00",
+          "calculated": 21,
+          "official": 46.0,
+          "absolute_difference": 25.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-09-10 09:30:00",
+          "calculated": 21,
+          "official": 46.0,
+          "absolute_difference": 25.0,
+          "dominant_pollutants": [
+            "pm10"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-09-10 07:30:00",
+          "calculated": 22,
+          "official": 46.0,
+          "absolute_difference": 24.0,
+          "dominant_pollutants": [
+            "co"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Sion, Mumbai - MPCB",
+      "pairs": 1035,
+      "differences_over_5": 2,
+      "differences_over_10": 0,
+      "largest_differences": [
+        {
+          "issue_time_utc": "2026-09-04 14:30:00",
+          "calculated": 99,
+          "official": 93.0,
+          "absolute_difference": 6.0,
+          "dominant_pollutants": [
+            "no2"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-09-04 15:30:00",
+          "calculated": 102,
+          "official": 96.0,
+          "absolute_difference": 6.0,
+          "dominant_pollutants": [
+            "no2"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-09-04 12:30:00",
+          "calculated": 87,
+          "official": 82.0,
+          "absolute_difference": 5.0,
+          "dominant_pollutants": [
+            "no2"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Worli, Mumbai - MPCB",
+      "pairs": 1313,
+      "differences_over_5": 139,
+      "differences_over_10": 25,
+      "largest_differences": [
+        {
+          "issue_time_utc": "2026-10-09 01:30:00",
+          "calculated": 298,
+          "official": 225.0,
+          "absolute_difference": 73.0,
+          "dominant_pollutants": [
+            "pm25"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-09 00:30:00",
+          "calculated": 293,
+          "official": 221.0,
+          "absolute_difference": 72.0,
+          "dominant_pollutants": [
+            "pm25"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        },
+        {
+          "issue_time_utc": "2026-10-09 02:30:00",
+          "calculated": 301,
+          "official": 232.0,
+          "absolute_difference": 69.0,
+          "dominant_pollutants": [
+            "pm25"
+          ],
+          "quality_flags": [
+            "archive_sampling_completeness_not_supplied",
+            "archive_unit_protocol_inferred"
+          ]
+        }
+      ]
+    }
+  ],
+  "native_comparison_warning": "Numeric differences compare two source aggregation conventions; they are not forecast errors and do not authorize unit relabeling or time shifts.",
+  "warmup_warning": "Early September rolling AQI can require August 31 observations, which are outside the supplied pollutant exports.",
+  "live_refresh": {
+    "worker_pid": 8356,
+    "watch_mode": true,
+    "completed_at_utc": "2026-11-29T04:27:03.308718Z",
+    "primary_source": "openaq",
+    "phase": "waiting",
+    "native_hourly_collection": {
+      "requested_stations": 22,
+      "requested_feeds": 170,
+      "new_hours": 1708,
+      "unchanged_hours": 9736,
+      "successful_feeds": 170,
+      "catchup_pending": 0,
+      "failures": []
+    },
+    "cpcb": {
+      "status": "request_failed",
+      "error_type": "TimeoutError"
+    },
+    "verified_quarter_collection": {
+      "inserted_quarters": 1303,
+      "unchanged_quarters": 12878,
+      "failed_feeds": 0,
+      "live_policy_id": 201,
+      "hourly_rows": 5607
+    },
+    "live_reconciliation": {
+      "stations": 22,
+      "totals": {
+        "expected_hours": 16320,
+        "recorded_hours": 12589,
+        "missing_hours": 3731,
+        "null_value_hours": 0,
+        "native_strict_hours": 7618,
+        "unresolved_mass_hours": 7931
+      }
+    },
+    "next_poll_minutes": 240
+  },
+  "unverified_coordinate_stations": [
+    "Bandra Kurla Complex, Mumbai - IITM",
+    "Bandra, Mumbai - MPCB",
+    "Mazgaon, Mumbai - IITM",
+    "Navy Nagar-Colaba, Mumbai - IITM"
+  ],
+  "final_verified_at_utc": "2026-11-29T04:27:49.082593+00:00"
+}

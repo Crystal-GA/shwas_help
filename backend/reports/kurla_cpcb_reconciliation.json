@@ -1,0 +1,1513 @@
+{
+  "validation_scope": "kurla",
+  "method": "Exact station and interval join; numeric scale hypotheses only; no automatic unit relabeling",
+  "workbook_units": "not_present_in_headers_or_cells; source convention must be verified separately",
+  "regulatory_protocol": "https://cpcb.nic.in/upload/caaqm/Protocol_CAAQM.pdf",
+  "generated_at_utc": "2026-11-28T06:00:52.533916+00:00",
+  "aggregation_recipe": "quarter_hour_conventions_v1",
+  "database_modified": false,
+  "stations": [
+    {
+      "station": "Kurla, Mumbai - MPCB",
+      "location_id": 6945,
+      "returned_hours": 191,
+      "metadata": {
+        "CENTRAL POLLUTION CONTROL BOARD": null,
+        "CONTINUOUS AMBIENT AIR QUALITY": null,
+        "Date: 28-11-2026": null,
+        "State": "Maharashtra",
+        "City": "Mumbai",
+        "Station": "Kurla, Mumbai - MPCB",
+        "Parameter": "M-Xylene,PM2.5,PM10,NO,NO2,NOx,NH3,SO2,CO,Ozone,Benzene,Toluene,Xylene,MP_Xylene,Eth_Benzene,O_Xylene,AT,RH,WS,WD,RF,SR,MH,BP",
+        "AvgPeriod": "1H",
+        "From": "2026-09-09 00:00:00",
+        "To": "2026-09-16 23:59:00"
+      },
+      "missing_intervals_utc": [
+        "2026-09-16T17:30:00Z"
+      ],
+      "available_columns": {
+        "PM2.5": 191,
+        "PM10": 191,
+        "NO": 191,
+        "NO2": 191,
+        "NOX": 191,
+        "NH3": 191,
+        "SO2": 191,
+        "CO": 191,
+        "OZONE": 191,
+        "BENZENE": 191,
+        "TOLUENE": 191,
+        "RH": 191,
+        "WD": 191,
+        "BP": 191,
+        "AT": 191,
+        "WS": 191,
+        "SR": 180
+      },
+      "pollutants": [
+        {
+          "parameter": "pm25",
+          "api_units": [
+            "\u00b5g/m\u00b3"
+          ],
+          "tolerance": 0.010000001,
+          "reference_nonmissing": 191,
+          "reference_missing": 0,
+          "api_missing_when_reference_present": 1,
+          "both_missing": 0,
+          "strict_comparison": {
+            "pairs": 189,
+            "within_tolerance": 5,
+            "mae": 1.929153439153439,
+            "rmse": 2.9849496375356717,
+            "median_reference_over_api": 0.9905797101449275
+          },
+          "hypotheses": {
+            "numeric_identity": {
+              "pairs": 190,
+              "within_tolerance": 5,
+              "mae": 1.9195789473684208,
+              "rmse": 2.977094839639901,
+              "median_reference_over_api": 0.9907444005270092
+            }
+          },
+          "largest_numeric_differences": [
+            {
+              "start_utc": "2026-09-12T06:30:00Z",
+              "end_utc": "2026-09-12T07:30:00Z",
+              "raw_id": 43543,
+              "api_value": 38.8,
+              "api_unit": "\u00b5g/m\u00b3",
+              "reference_value": 25.25,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-12T13:30:00Z",
+              "end_utc": "2026-09-12T14:30:00Z",
+              "raw_id": 43550,
+              "api_value": 39.4,
+              "api_unit": "\u00b5g/m\u00b3",
+              "reference_value": 52.73,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-12T08:30:00Z",
+              "end_utc": "2026-09-12T09:30:00Z",
+              "raw_id": 43545,
+              "api_value": 36.4,
+              "api_unit": "\u00b5g/m\u00b3",
+              "reference_value": 45.57,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-10T18:30:00Z",
+              "end_utc": "2026-09-10T19:30:00Z",
+              "raw_id": 43507,
+              "api_value": 30.4,
+              "api_unit": "\u00b5g/m\u00b3",
+              "reference_value": 38.36,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-16T08:30:00Z",
+              "end_utc": "2026-09-16T09:30:00Z",
+              "raw_id": 43641,
+              "api_value": 40.2,
+              "api_unit": "\u00b5g/m\u00b3",
+              "reference_value": 32.87,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            }
+          ],
+          "aggregation_audit": {
+            "checked_at_utc": "2026-11-28T06:00:55.902430+00:00",
+            "recipe": "quarter_hour_conventions_v1",
+            "sensor_id": 12235834,
+            "api_units": [
+              "\u00b5g/m\u00b3"
+            ],
+            "http_receipts": [
+              {
+                "page": 1,
+                "response_sha256": "6f29290d2701bcf489bb61032e07d057fd3748df651176e8675d42243b74c03a",
+                "rows": 762
+              }
+            ],
+            "requested_start_utc": "2026-09-08T18:15:00Z",
+            "requested_end_utc": "2026-09-16T18:45:00Z",
+            "conventions": {
+              "-15": {
+                "numeric_identity": {
+                  "pairs": 191,
+                  "within_tolerance": 190,
+                  "mae": 0.0024083769633509375,
+                  "rmse": 0.005116445100966553,
+                  "median_reference_over_api": 1.0
+                },
+                "four_points_numeric_identity": {
+                  "pairs": 189,
+                  "within_tolerance": 189,
+                  "mae": 0.002116402116402258,
+                  "rmse": 0.002721655269758905,
+                  "median_reference_over_api": 1.0
+                },
+                "nox_times_1000_hypothesis": null,
+                "four_points_nox_times_1000": null
+              },
+              "0": {
+                "numeric_identity": {
+                  "pairs": 190,
+                  "within_tolerance": 5,
+                  "mae": 1.919030701754386,
+                  "rmse": 2.974515238283001,
+                  "median_reference_over_api": 0.9926787098950357
+                },
+                "four_points_numeric_identity": {
+                  "pairs": 189,
+                  "within_tolerance": 5,
+                  "mae": 1.928478835978836,
+                  "rmse": 2.9823581750674304,
+                  "median_reference_over_api": 0.9929181042309787
+                },
+                "nox_times_1000_hypothesis": null,
+                "four_points_nox_times_1000": null
+              },
+              "15": {
+                "numeric_identity": {
+                  "pairs": 190,
+                  "within_tolerance": 5,
+                  "mae": 3.8425350877192983,
+                  "rmse": 5.949903040514229,
+                  "median_reference_over_api": 0.9851806523459472
+                },
+                "four_points_numeric_identity": {
+                  "pairs": 188,
+                  "within_tolerance": 5,
+                  "mae": 3.8759840425531915,
+                  "rmse": 5.980984934320974,
+                  "median_reference_over_api": 0.9851806523459472
+                },
+                "nox_times_1000_hypothesis": null,
+                "four_points_nox_times_1000": null
+              }
+            },
+            "note": "Negative 15-minute shift tests original provider timestamp/end-label interpretation; it is not a trained adjustment."
+          }
+        },
+        {
+          "parameter": "pm10",
+          "api_units": [
+            "\u00b5g/m\u00b3"
+          ],
+          "tolerance": 0.010000001,
+          "reference_nonmissing": 191,
+          "reference_missing": 0,
+          "api_missing_when_reference_present": 1,
+          "both_missing": 0,
+          "strict_comparison": {
+            "pairs": 163,
+            "within_tolerance": 1,
+            "mae": 3.6703680981595093,
+            "rmse": 5.5761095899837905,
+            "median_reference_over_api": 0.9933098591549296
+          },
+          "hypotheses": {
+            "numeric_identity": {
+              "pairs": 190,
+              "within_tolerance": 1,
+              "mae": 3.833736842105263,
+              "rmse": 5.9555462430100885,
+              "median_reference_over_api": 0.9938564221147782
+            }
+          },
+          "largest_numeric_differences": [
+            {
+              "start_utc": "2026-09-12T06:30:00Z",
+              "end_utc": "2026-09-12T07:30:00Z",
+              "raw_id": 42157,
+              "api_value": 75.6,
+              "api_unit": "\u00b5g/m\u00b3",
+              "reference_value": 49.24,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-10T14:30:00Z",
+              "end_utc": "2026-09-10T15:30:00Z",
+              "raw_id": 42117,
+              "api_value": 51.5,
+              "api_unit": "\u00b5g/m\u00b3",
+              "reference_value": 76.44,
+              "percent_complete": 50.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-12T08:30:00Z",
+              "end_utc": "2026-09-12T09:30:00Z",
+              "raw_id": 42159,
+              "api_value": 70.9,
+              "api_unit": "\u00b5g/m\u00b3",
+              "reference_value": 88.86,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-10T18:30:00Z",
+              "end_utc": "2026-09-10T19:30:00Z",
+              "raw_id": 42121,
+              "api_value": 59.2,
+              "api_unit": "\u00b5g/m\u00b3",
+              "reference_value": 74.79,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-09T06:30:00Z",
+              "end_utc": "2026-09-09T07:30:00Z",
+              "raw_id": 42085,
+              "api_value": 87.1,
+              "api_unit": "\u00b5g/m\u00b3",
+              "reference_value": 102.18,
+              "percent_complete": 75.0,
+              "has_flags": 0
+            }
+          ],
+          "aggregation_audit": {
+            "checked_at_utc": "2026-11-28T06:00:58.293577+00:00",
+            "recipe": "quarter_hour_conventions_v1",
+            "sensor_id": 12235833,
+            "api_units": [
+              "\u00b5g/m\u00b3"
+            ],
+            "http_receipts": [
+              {
+                "page": 1,
+                "response_sha256": "6187c0c2c768247df004fb976df188389d34e4cae88cd8e6875de598d3b627e3",
+                "rows": 723
+              }
+            ],
+            "requested_start_utc": "2026-09-08T18:15:00Z",
+            "requested_end_utc": "2026-09-16T18:45:00Z",
+            "conventions": {
+              "-15": {
+                "numeric_identity": {
+                  "pairs": 191,
+                  "within_tolerance": 190,
+                  "mae": 0.0025261780104717454,
+                  "rmse": 0.009759878872306659,
+                  "median_reference_over_api": 1.0
+                },
+                "four_points_numeric_identity": {
+                  "pairs": 162,
+                  "within_tolerance": 162,
+                  "mae": 0.0019598765432104655,
+                  "rmse": 0.002685983278585278,
+                  "median_reference_over_api": 1.0
+                },
+                "nox_times_1000_hypothesis": null,
+                "four_points_nox_times_1000": null
+              },
+              "0": {
+                "numeric_identity": {
+                  "pairs": 190,
+                  "within_tolerance": 7,
+                  "mae": 3.833671052631579,
+                  "rmse": 5.95505163306628,
+                  "median_reference_over_api": 0.9930254822192233
+                },
+                "four_points_numeric_identity": {
+                  "pairs": 163,
+                  "within_tolerance": 5,
+                  "mae": 3.67090490797546,
+                  "rmse": 5.574942195496634,
+                  "median_reference_over_api": 0.9928285368352425
+                },
+                "nox_times_1000_hypothesis": null,
+                "four_points_nox_times_1000": null
+              },
+              "15": {
+                "numeric_identity": {
+                  "pairs": 190,
+                  "within_tolerance": 5,
+                  "mae": 7.556350877192982,
+                  "rmse": 11.862306162491764,
+                  "median_reference_over_api": 0.9850389265918922
+                },
+                "four_points_numeric_identity": {
+                  "pairs": 161,
+                  "within_tolerance": 5,
+                  "mae": 7.339627329192547,
+                  "rmse": 11.157875213058547,
+                  "median_reference_over_api": 0.9844097995545656
+                },
+                "nox_times_1000_hypothesis": null,
+                "four_points_nox_times_1000": null
+              }
+            },
+            "note": "Negative 15-minute shift tests original provider timestamp/end-label interpretation; it is not a trained adjustment."
+          }
+        },
+        {
+          "parameter": "no",
+          "api_units": [
+            "ppb"
+          ],
+          "tolerance": 0.010000001,
+          "reference_nonmissing": 191,
+          "reference_missing": 0,
+          "api_missing_when_reference_present": 1,
+          "both_missing": 0,
+          "strict_comparison": {
+            "pairs": 173,
+            "within_tolerance": 4,
+            "mae": 0.02843930635838098,
+            "rmse": 0.031032334432762054,
+            "median_reference_over_api": 0.998019801980198
+          },
+          "hypotheses": {
+            "numeric_identity": {
+              "pairs": 190,
+              "within_tolerance": 4,
+              "mae": 0.028736842105262648,
+              "rmse": 0.03142241908339652,
+              "median_reference_over_api": 0.998019801980198
+            },
+            "apply_published_ppb_to_mass_factor": {
+              "pairs": 190,
+              "within_tolerance": 0,
+              "mae": 2.346136842105263,
+              "rmse": 2.3462601125598743,
+              "median_reference_over_api": 0.998019801980198
+            }
+          },
+          "largest_numeric_differences": [
+            {
+              "start_utc": "2026-09-11T02:30:00Z",
+              "end_utc": "2026-09-11T03:30:00Z",
+              "raw_id": 34764,
+              "api_value": 10.1,
+              "api_unit": "ppb",
+              "reference_value": 10.03,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-15T00:30:00Z",
+              "end_utc": "2026-09-15T01:30:00Z",
+              "raw_id": 34858,
+              "api_value": 10.0,
+              "api_unit": "ppb",
+              "reference_value": 10.07,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-16T05:30:00Z",
+              "end_utc": "2026-09-16T06:30:00Z",
+              "raw_id": 34887,
+              "api_value": 10.0,
+              "api_unit": "ppb",
+              "reference_value": 10.07,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-14T13:30:00Z",
+              "end_utc": "2026-09-14T14:30:00Z",
+              "raw_id": 34847,
+              "api_value": 10.0,
+              "api_unit": "ppb",
+              "reference_value": 10.06,
+              "percent_complete": 75.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-15T02:30:00Z",
+              "end_utc": "2026-09-15T03:30:00Z",
+              "raw_id": 34860,
+              "api_value": 10.1,
+              "api_unit": "ppb",
+              "reference_value": 10.04,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            }
+          ],
+          "aggregation_audit": {
+            "checked_at_utc": "2026-11-28T06:01:00.572652+00:00",
+            "recipe": "quarter_hour_conventions_v1",
+            "sensor_id": 12235830,
+            "api_units": [
+              "ppb"
+            ],
+            "http_receipts": [
+              {
+                "page": 1,
+                "response_sha256": "168c84eb7e07c701c3fc7f97401ec30541255c5564dbbbc408f086fe411ca78d",
+                "rows": 743
+              }
+            ],
+            "requested_start_utc": "2026-09-08T18:15:00Z",
+            "requested_end_utc": "2026-09-16T18:45:00Z",
+            "conventions": {
+              "-15": {
+                "numeric_identity": {
+                  "pairs": 191,
+                  "within_tolerance": 191,
+                  "mae": 0.0017888307155325101,
+                  "rmse": 0.0028804470113957805,
+                  "median_reference_over_api": 1.0
+                },
+                "four_points_numeric_identity": {
+                  "pairs": 171,
+                  "within_tolerance": 171,
+                  "mae": 0.001959064327485624,
+                  "rmse": 0.0030228177087921193,
+                  "median_reference_over_api": 1.0
+                },
+                "nox_times_1000_hypothesis": null,
+                "four_points_nox_times_1000": null
+              },
+              "0": {
+                "numeric_identity": {
+                  "pairs": 190,
+                  "within_tolerance": 130,
+                  "mae": 0.006184210526315906,
+                  "rmse": 0.010396735317548457,
+                  "median_reference_over_api": 1.0
+                },
+                "four_points_numeric_identity": {
+                  "pairs": 173,
+                  "within_tolerance": 121,
+                  "mae": 0.0058092485549134125,
+                  "rmse": 0.009567980078081646,
+                  "median_reference_over_api": 1.0
+                },
+                "nox_times_1000_hypothesis": null,
+                "four_points_nox_times_1000": null
+              },
+              "15": {
+                "numeric_identity": {
+                  "pairs": 190,
+                  "within_tolerance": 102,
+                  "mae": 0.008390350877193009,
+                  "rmse": 0.012810614431215365,
+                  "median_reference_over_api": 1.0
+                },
+                "four_points_numeric_identity": {
+                  "pairs": 172,
+                  "within_tolerance": 95,
+                  "mae": 0.008125000000000037,
+                  "rmse": 0.012408092351927172,
+                  "median_reference_over_api": 1.0
+                },
+                "nox_times_1000_hypothesis": null,
+                "four_points_nox_times_1000": null
+              }
+            },
+            "note": "Negative 15-minute shift tests original provider timestamp/end-label interpretation; it is not a trained adjustment."
+          }
+        },
+        {
+          "parameter": "no2",
+          "api_units": [
+            "ppb"
+          ],
+          "tolerance": 0.010000001,
+          "reference_nonmissing": 191,
+          "reference_missing": 0,
+          "api_missing_when_reference_present": 1,
+          "both_missing": 0,
+          "strict_comparison": {
+            "pairs": 173,
+            "within_tolerance": 152,
+            "mae": 0.004624277456647408,
+            "rmse": 0.009186569739778615,
+            "median_reference_over_api": 1.0
+          },
+          "hypotheses": {
+            "numeric_identity": {
+              "pairs": 190,
+              "within_tolerance": 164,
+              "mae": 0.005105263157894754,
+              "rmse": 0.010078638170329477,
+              "median_reference_over_api": 1.0
+            },
+            "apply_published_ppb_to_mass_factor": {
+              "pairs": 190,
+              "within_tolerance": 0,
+              "mae": 6.222587368421052,
+              "rmse": 6.222612044471356,
+              "median_reference_over_api": 1.0
+            }
+          },
+          "largest_numeric_differences": [
+            {
+              "start_utc": "2026-09-15T04:30:00Z",
+              "end_utc": "2026-09-15T05:30:00Z",
+              "raw_id": 36749,
+              "api_value": 7.08,
+              "api_unit": "ppb",
+              "reference_value": 7.04,
+              "percent_complete": 75.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-16T10:30:00Z",
+              "end_utc": "2026-09-16T11:30:00Z",
+              "raw_id": 36779,
+              "api_value": 7.08,
+              "api_unit": "ppb",
+              "reference_value": 7.04,
+              "percent_complete": 75.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-11T01:30:00Z",
+              "end_utc": "2026-09-11T02:30:00Z",
+              "raw_id": 36650,
+              "api_value": 7.05,
+              "api_unit": "ppb",
+              "reference_value": 7.08,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-15T00:30:00Z",
+              "end_utc": "2026-09-15T01:30:00Z",
+              "raw_id": 36745,
+              "api_value": 7.04,
+              "api_unit": "ppb",
+              "reference_value": 7.07,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-15T03:30:00Z",
+              "end_utc": "2026-09-15T04:30:00Z",
+              "raw_id": 36748,
+              "api_value": 7.05,
+              "api_unit": "ppb",
+              "reference_value": 7.08,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            }
+          ],
+          "aggregation_audit": {
+            "checked_at_utc": "2026-11-28T06:01:04.638274+00:00",
+            "recipe": "quarter_hour_conventions_v1",
+            "sensor_id": 12235831,
+            "api_units": [
+              "ppb"
+            ],
+            "http_receipts": [
+              {
+                "page": 1,
+                "response_sha256": "f7560a4b200eb4061297d78f5b137804a5b2ba088850b65e956a29271e357ca8",
+                "rows": 743
+              }
+            ],
+            "requested_start_utc": "2026-09-08T18:15:00Z",
+            "requested_end_utc": "2026-09-16T18:45:00Z",
+            "conventions": {
+              "-15": {
+                "numeric_identity": {
+                  "pairs": 191,
+                  "within_tolerance": 191,
+                  "mae": 0.001788830715532524,
+                  "rmse": 0.002880447011395782,
+                  "median_reference_over_api": 1.0
+                },
+                "four_points_numeric_identity": {
+                  "pairs": 171,
+                  "within_tolerance": 171,
+                  "mae": 0.00195906432748565,
+                  "rmse": 0.003022817708792132,
+                  "median_reference_over_api": 1.0
+                },
+                "nox_times_1000_hypothesis": null,
+                "four_points_nox_times_1000": null
+              },
+              "0": {
+                "numeric_identity": {
+                  "pairs": 190,
+                  "within_tolerance": 130,
+                  "mae": 0.00618421052631598,
+                  "rmse": 0.010396735317548539,
+                  "median_reference_over_api": 1.0
+                },
+                "four_points_numeric_identity": {
+                  "pairs": 173,
+                  "within_tolerance": 121,
+                  "mae": 0.005809248554913494,
+                  "rmse": 0.009567980078081774,
+                  "median_reference_over_api": 1.0
+                },
+                "nox_times_1000_hypothesis": null,
+                "four_points_nox_times_1000": null
+              },
+              "15": {
+                "numeric_identity": {
+                  "pairs": 190,
+                  "within_tolerance": 102,
+                  "mae": 0.008390350877193139,
+                  "rmse": 0.012810614431215487,
+                  "median_reference_over_api": 1.0
+                },
+                "four_points_numeric_identity": {
+                  "pairs": 172,
+                  "within_tolerance": 95,
+                  "mae": 0.008125000000000165,
+                  "rmse": 0.012408092351927297,
+                  "median_reference_over_api": 1.0
+                },
+                "nox_times_1000_hypothesis": null,
+                "four_points_nox_times_1000": null
+              }
+            },
+            "note": "Negative 15-minute shift tests original provider timestamp/end-label interpretation; it is not a trained adjustment."
+          }
+        },
+        {
+          "parameter": "nox",
+          "api_units": [
+            "ppb"
+          ],
+          "tolerance": 0.010000001,
+          "reference_nonmissing": 191,
+          "reference_missing": 0,
+          "api_missing_when_reference_present": 1,
+          "both_missing": 0,
+          "strict_comparison": {
+            "pairs": 173,
+            "within_tolerance": 0,
+            "mae": 17.124756069364164,
+            "rmse": 17.12477220542981,
+            "median_reference_over_api": 998.2456140350877
+          },
+          "hypotheses": {
+            "numeric_identity": {
+              "pairs": 190,
+              "within_tolerance": 0,
+              "mae": 17.12447894736842,
+              "rmse": 17.12449525570408,
+              "median_reference_over_api": 997.6744186046511
+            },
+            "numeric_times_1000": {
+              "pairs": 190,
+              "within_tolerance": 27,
+              "mae": 0.037421052631577745,
+              "rmse": 0.041782645604175585,
+              "median_reference_over_api": 997.6744186046511
+            }
+          },
+          "largest_numeric_differences": [
+            {
+              "start_utc": "2026-09-12T10:30:00Z",
+              "end_utc": "2026-09-12T11:30:00Z",
+              "raw_id": 38570,
+              "api_value": 0.0172,
+              "api_unit": "ppb",
+              "reference_value": 17.22,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-11T09:30:00Z",
+              "end_utc": "2026-09-11T10:30:00Z",
+              "raw_id": 38545,
+              "api_value": 0.0172,
+              "api_unit": "ppb",
+              "reference_value": 17.2,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-12T11:30:00Z",
+              "end_utc": "2026-09-12T12:30:00Z",
+              "raw_id": 38571,
+              "api_value": 0.0172,
+              "api_unit": "ppb",
+              "reference_value": 17.19,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-11T12:30:00Z",
+              "end_utc": "2026-09-11T13:30:00Z",
+              "raw_id": 38548,
+              "api_value": 0.0172,
+              "api_unit": "ppb",
+              "reference_value": 17.17,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-10T03:30:00Z",
+              "end_utc": "2026-09-10T04:30:00Z",
+              "raw_id": 38515,
+              "api_value": 0.0171,
+              "api_unit": "ppb",
+              "reference_value": 17.16,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            }
+          ],
+          "aggregation_audit": {
+            "checked_at_utc": "2026-11-28T06:01:06.263264+00:00",
+            "recipe": "quarter_hour_conventions_v1",
+            "sensor_id": 14340922,
+            "api_units": [
+              "ppb"
+            ],
+            "http_receipts": [
+              {
+                "page": 1,
+                "response_sha256": "73ae65b4096ed1466fb0b34d15b79db54875854d7c6b87d083d5805dc61da4e5",
+                "rows": 743
+              }
+            ],
+            "requested_start_utc": "2026-09-08T18:15:00Z",
+            "requested_end_utc": "2026-09-16T18:45:00Z",
+            "conventions": {
+              "-15": {
+                "numeric_identity": {
+                  "pairs": 191,
+                  "within_tolerance": 0,
+                  "mae": 17.124585837696333,
+                  "rmse": 17.124602120073543,
+                  "median_reference_over_api": 999.9999999999999
+                },
+                "four_points_numeric_identity": {
+                  "pairs": 171,
+                  "within_tolerance": 0,
+                  "mae": 17.124437222222223,
+                  "rmse": 17.124453354663547,
+                  "median_reference_over_api": 999.9999999999999
+                },
+                "nox_times_1000_hypothesis": {
+                  "pairs": 191,
+                  "within_tolerance": 191,
+                  "mae": 0.001509598603839631,
+                  "rmse": 0.002319705905012059,
+                  "median_reference_over_api": 999.9999999999999
+                },
+                "four_points_nox_times_1000": {
+                  "pairs": 171,
+                  "within_tolerance": 171,
+                  "mae": 0.0015497076023393715,
+                  "rmse": 0.0023570226039551965,
+                  "median_reference_over_api": 999.9999999999999
+                }
+              },
+              "0": {
+                "numeric_identity": {
+                  "pairs": 190,
+                  "within_tolerance": 0,
+                  "mae": 17.124489763157893,
+                  "rmse": 17.124506090351314,
+                  "median_reference_over_api": 999.9999999999999
+                },
+                "four_points_numeric_identity": {
+                  "pairs": 173,
+                  "within_tolerance": 0,
+                  "mae": 17.124765895953757,
+                  "rmse": 17.12478205213322,
+                  "median_reference_over_api": 999.9999999999999
+                },
+                "nox_times_1000_hypothesis": {
+                  "pairs": 190,
+                  "within_tolerance": 128,
+                  "mae": 0.010587719298245708,
+                  "rmse": 0.018918878841204727,
+                  "median_reference_over_api": 999.9999999999999
+                },
+                "four_points_nox_times_1000": {
+                  "pairs": 173,
+                  "within_tolerance": 119,
+                  "mae": 0.010000000000000125,
+                  "rmse": 0.017638797227420424,
+                  "median_reference_over_api": 999.9999999999999
+                }
+              },
+              "15": {
+                "numeric_identity": {
+                  "pairs": 190,
+                  "within_tolerance": 0,
+                  "mae": 17.12448973245614,
+                  "rmse": 17.1245060660203,
+                  "median_reference_over_api": 999.9999999999999
+                },
+                "four_points_numeric_identity": {
+                  "pairs": 172,
+                  "within_tolerance": 0,
+                  "mae": 17.124892834302326,
+                  "rmse": 17.12490931422754,
+                  "median_reference_over_api": 999.9999999999999
+                },
+                "nox_times_1000_hypothesis": {
+                  "pairs": 190,
+                  "within_tolerance": 100,
+                  "mae": 0.015495614035087856,
+                  "rmse": 0.024419203808066347,
+                  "median_reference_over_api": 999.9999999999999
+                },
+                "four_points_nox_times_1000": {
+                  "pairs": 172,
+                  "within_tolerance": 94,
+                  "mae": 0.014781976744186215,
+                  "rmse": 0.023537914738407842,
+                  "median_reference_over_api": 999.9999999999999
+                }
+              }
+            },
+            "note": "Negative 15-minute shift tests original provider timestamp/end-label interpretation; it is not a trained adjustment."
+          }
+        },
+        {
+          "parameter": "so2",
+          "api_units": [
+            "ppb"
+          ],
+          "tolerance": 0.010000001,
+          "reference_nonmissing": 191,
+          "reference_missing": 0,
+          "api_missing_when_reference_present": 1,
+          "both_missing": 0,
+          "strict_comparison": {
+            "pairs": 160,
+            "within_tolerance": 84,
+            "mae": 0.03243750000000065,
+            "rmse": 0.04569600639005562,
+            "median_reference_over_api": 1.0004273504273504
+          },
+          "hypotheses": {
+            "numeric_identity": {
+              "pairs": 190,
+              "within_tolerance": 103,
+              "mae": 0.031263157894737506,
+              "rmse": 0.044449853472021884,
+              "median_reference_over_api": 1.0004273504273504
+            },
+            "apply_published_ppb_to_mass_factor": {
+              "pairs": 190,
+              "within_tolerance": 0,
+              "mae": 37.82570526315789,
+              "rmse": 37.82586379769939,
+              "median_reference_over_api": 1.0004273504273504
+            }
+          },
+          "largest_numeric_differences": [
+            {
+              "start_utc": "2026-09-14T05:30:00Z",
+              "end_utc": "2026-09-14T06:30:00Z",
+              "raw_id": 45437,
+              "api_value": 23.3,
+              "api_unit": "ppb",
+              "reference_value": 23.15,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-15T07:30:00Z",
+              "end_utc": "2026-09-15T08:30:00Z",
+              "raw_id": 45463,
+              "api_value": 23.2,
+              "api_unit": "ppb",
+              "reference_value": 23.35,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-09T00:30:00Z",
+              "end_utc": "2026-09-09T01:30:00Z",
+              "raw_id": 45312,
+              "api_value": 23.3,
+              "api_unit": "ppb",
+              "reference_value": 23.41,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-09T12:30:00Z",
+              "end_utc": "2026-09-09T13:30:00Z",
+              "raw_id": 45324,
+              "api_value": 23.3,
+              "api_unit": "ppb",
+              "reference_value": 23.41,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-09T15:30:00Z",
+              "end_utc": "2026-09-09T16:30:00Z",
+              "raw_id": 45327,
+              "api_value": 23.3,
+              "api_unit": "ppb",
+              "reference_value": 23.41,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            }
+          ],
+          "aggregation_audit": {
+            "checked_at_utc": "2026-11-28T06:01:11.794463+00:00",
+            "recipe": "quarter_hour_conventions_v1",
+            "sensor_id": 12289836,
+            "api_units": [
+              "ppb"
+            ],
+            "http_receipts": [
+              {
+                "page": 1,
+                "response_sha256": "801795502de9564b336b54f1678f8ca4d36604572ecb1743eb37b57ed4a88970",
+                "rows": 717
+              }
+            ],
+            "requested_start_utc": "2026-09-08T18:15:00Z",
+            "requested_end_utc": "2026-09-16T18:45:00Z",
+            "conventions": {
+              "-15": {
+                "numeric_identity": {
+                  "pairs": 191,
+                  "within_tolerance": 191,
+                  "mae": 0.0019153577661438197,
+                  "rmse": 0.0029024522740315945,
+                  "median_reference_over_api": 1.0
+                },
+                "four_points_numeric_identity": {
+                  "pairs": 159,
+                  "within_tolerance": 159,
+                  "mae": 0.001965408805032273,
+                  "rmse": 0.0029473898483651758,
+                  "median_reference_over_api": 1.0
+                },
+                "nox_times_1000_hypothesis": null,
+                "four_points_nox_times_1000": null
+              },
+              "0": {
+                "numeric_identity": {
+                  "pairs": 190,
+                  "within_tolerance": 143,
+                  "mae": 0.01824122807017577,
+                  "rmse": 0.03672080333626736,
+                  "median_reference_over_api": 1.0
+                },
+                "four_points_numeric_identity": {
+                  "pairs": 160,
+                  "within_tolerance": 122,
+                  "mae": 0.018015625000000358,
+                  "rmse": 0.035981223401935665,
+                  "median_reference_over_api": 1.0
+                },
+                "nox_times_1000_hypothesis": null,
+                "four_points_nox_times_1000": null
+              },
+              "15": {
+                "numeric_identity": {
+                  "pairs": 190,
+                  "within_tolerance": 104,
+                  "mae": 0.03221052631578974,
+                  "rmse": 0.05508181049995745,
+                  "median_reference_over_api": 1.0
+                },
+                "four_points_numeric_identity": {
+                  "pairs": 159,
+                  "within_tolerance": 88,
+                  "mae": 0.03185534591195001,
+                  "rmse": 0.05309153126275323,
+                  "median_reference_over_api": 1.0
+                },
+                "nox_times_1000_hypothesis": null,
+                "four_points_nox_times_1000": null
+              }
+            },
+            "note": "Negative 15-minute shift tests original provider timestamp/end-label interpretation; it is not a trained adjustment."
+          }
+        },
+        {
+          "parameter": "co",
+          "api_units": [
+            "ppb"
+          ],
+          "tolerance": 0.010000001,
+          "reference_nonmissing": 191,
+          "reference_missing": 0,
+          "api_missing_when_reference_present": 1,
+          "both_missing": 0,
+          "strict_comparison": {
+            "pairs": 156,
+            "within_tolerance": 156,
+            "mae": 0.0,
+            "rmse": 0.0,
+            "median_reference_over_api": 1.0
+          },
+          "hypotheses": {
+            "numeric_identity": {
+              "pairs": 190,
+              "within_tolerance": 190,
+              "mae": 0.0,
+              "rmse": 0.0,
+              "median_reference_over_api": 1.0
+            },
+            "apply_published_ppb_to_mass_factor": {
+              "pairs": 190,
+              "within_tolerance": 0,
+              "mae": 0.4994275,
+              "rmse": 0.4994275,
+              "median_reference_over_api": 1.0
+            }
+          },
+          "largest_numeric_differences": [
+            {
+              "start_utc": "2026-09-08T18:30:00Z",
+              "end_utc": "2026-09-08T19:30:00Z",
+              "raw_id": 33394,
+              "api_value": 0.5,
+              "api_unit": "ppb",
+              "reference_value": 0.5,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-08T19:30:00Z",
+              "end_utc": "2026-09-08T20:30:00Z",
+              "raw_id": 33395,
+              "api_value": 0.5,
+              "api_unit": "ppb",
+              "reference_value": 0.5,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-08T20:30:00Z",
+              "end_utc": "2026-09-08T21:30:00Z",
+              "raw_id": 33396,
+              "api_value": 0.5,
+              "api_unit": "ppb",
+              "reference_value": 0.5,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-08T21:30:00Z",
+              "end_utc": "2026-09-08T22:30:00Z",
+              "raw_id": 33397,
+              "api_value": 0.5,
+              "api_unit": "ppb",
+              "reference_value": 0.5,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-08T22:30:00Z",
+              "end_utc": "2026-09-08T23:30:00Z",
+              "raw_id": 33398,
+              "api_value": 0.5,
+              "api_unit": "ppb",
+              "reference_value": 0.5,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            }
+          ],
+          "aggregation_audit": {
+            "checked_at_utc": "2026-11-28T06:01:15.378506+00:00",
+            "recipe": "quarter_hour_conventions_v1",
+            "sensor_id": 12235829,
+            "api_units": [
+              "ppb"
+            ],
+            "http_receipts": [
+              {
+                "page": 1,
+                "response_sha256": "424bb04523bf9120275c358591698c2428b55f49246c788aa23f69a8d7f01019",
+                "rows": 708
+              }
+            ],
+            "requested_start_utc": "2026-09-08T18:15:00Z",
+            "requested_end_utc": "2026-09-16T18:45:00Z",
+            "conventions": {
+              "-15": {
+                "numeric_identity": {
+                  "pairs": 191,
+                  "within_tolerance": 191,
+                  "mae": 0.0,
+                  "rmse": 0.0,
+                  "median_reference_over_api": 1.0
+                },
+                "four_points_numeric_identity": {
+                  "pairs": 154,
+                  "within_tolerance": 154,
+                  "mae": 0.0,
+                  "rmse": 0.0,
+                  "median_reference_over_api": 1.0
+                },
+                "nox_times_1000_hypothesis": null,
+                "four_points_nox_times_1000": null
+              },
+              "0": {
+                "numeric_identity": {
+                  "pairs": 190,
+                  "within_tolerance": 190,
+                  "mae": 0.0,
+                  "rmse": 0.0,
+                  "median_reference_over_api": 1.0
+                },
+                "four_points_numeric_identity": {
+                  "pairs": 156,
+                  "within_tolerance": 156,
+                  "mae": 0.0,
+                  "rmse": 0.0,
+                  "median_reference_over_api": 1.0
+                },
+                "nox_times_1000_hypothesis": null,
+                "four_points_nox_times_1000": null
+              },
+              "15": {
+                "numeric_identity": {
+                  "pairs": 190,
+                  "within_tolerance": 190,
+                  "mae": 0.0,
+                  "rmse": 0.0,
+                  "median_reference_over_api": 1.0
+                },
+                "four_points_numeric_identity": {
+                  "pairs": 155,
+                  "within_tolerance": 155,
+                  "mae": 0.0,
+                  "rmse": 0.0,
+                  "median_reference_over_api": 1.0
+                },
+                "nox_times_1000_hypothesis": null,
+                "four_points_nox_times_1000": null
+              }
+            },
+            "note": "Negative 15-minute shift tests original provider timestamp/end-label interpretation; it is not a trained adjustment."
+          }
+        },
+        {
+          "parameter": "o3",
+          "api_units": [
+            "\u00b5g/m\u00b3"
+          ],
+          "tolerance": 0.010000001,
+          "reference_nonmissing": 191,
+          "reference_missing": 0,
+          "api_missing_when_reference_present": 1,
+          "both_missing": 0,
+          "strict_comparison": {
+            "pairs": 150,
+            "within_tolerance": 11,
+            "mae": 0.08019999999999997,
+            "rmse": 0.09749188000375561,
+            "median_reference_over_api": 1.0005281821575216
+          },
+          "hypotheses": {
+            "numeric_identity": {
+              "pairs": 190,
+              "within_tolerance": 14,
+              "mae": 0.08352631578947374,
+              "rmse": 0.10314272176276718,
+              "median_reference_over_api": 1.0003539834097688
+            }
+          },
+          "largest_numeric_differences": [
+            {
+              "start_utc": "2026-09-09T00:30:00Z",
+              "end_utc": "2026-09-09T01:30:00Z",
+              "raw_id": 40375,
+              "api_value": 28.4,
+              "api_unit": "\u00b5g/m\u00b3",
+              "reference_value": 28.76,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-14T00:30:00Z",
+              "end_utc": "2026-09-14T01:30:00Z",
+              "raw_id": 40495,
+              "api_value": 28.4,
+              "api_unit": "\u00b5g/m\u00b3",
+              "reference_value": 28.1,
+              "percent_complete": 50.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-10T15:30:00Z",
+              "end_utc": "2026-09-10T16:30:00Z",
+              "raw_id": 40414,
+              "api_value": 28.0,
+              "api_unit": "\u00b5g/m\u00b3",
+              "reference_value": 28.26,
+              "percent_complete": 50.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-11T02:30:00Z",
+              "end_utc": "2026-09-11T03:30:00Z",
+              "raw_id": 40425,
+              "api_value": 28.8,
+              "api_unit": "\u00b5g/m\u00b3",
+              "reference_value": 28.55,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            },
+            {
+              "start_utc": "2026-09-14T16:30:00Z",
+              "end_utc": "2026-09-14T17:30:00Z",
+              "raw_id": 40511,
+              "api_value": 28.6,
+              "api_unit": "\u00b5g/m\u00b3",
+              "reference_value": 28.35,
+              "percent_complete": 100.0,
+              "has_flags": 0
+            }
+          ],
+          "aggregation_audit": {
+            "checked_at_utc": "2026-11-28T06:01:18.086268+00:00",
+            "recipe": "quarter_hour_conventions_v1",
+            "sensor_id": 12235832,
+            "api_units": [
+              "\u00b5g/m\u00b3"
+            ],
+            "http_receipts": [
+              {
+                "page": 1,
+                "response_sha256": "a0bff5fe9496861e25723fddeabad27a5755e21637520c559d2c62864e1d9e05",
+                "rows": 697
+              }
+            ],
+            "requested_start_utc": "2026-09-08T18:15:00Z",
+            "requested_end_utc": "2026-09-16T18:45:00Z",
+            "conventions": {
+              "-15": {
+                "numeric_identity": {
+                  "pairs": 191,
+                  "within_tolerance": 190,
+                  "mae": 0.0037129144851658956,
+                  "rmse": 0.017639887999443802,
+                  "median_reference_over_api": 1.0000000000000002
+                },
+                "four_points_numeric_identity": {
+                  "pairs": 150,
+                  "within_tolerance": 150,
+                  "mae": 0.002416666666666861,
+                  "rmse": 0.0029930474993446897,
+                  "median_reference_over_api": 1.0000000000000002
+                },
+                "nox_times_1000_hypothesis": null,
+                "four_points_nox_times_1000": null
+              },
+              "0": {
+                "numeric_identity": {
+                  "pairs": 190,
+                  "within_tolerance": 18,
+                  "mae": 0.07796491228070179,
+                  "rmse": 0.09953947320106842,
+                  "median_reference_over_api": 1.0001758396342537
+                },
+                "four_points_numeric_identity": {
+                  "pairs": 150,
+                  "within_tolerance": 9,
+                  "mae": 0.07473333333333339,
+                  "rmse": 0.09347236668306495,
+                  "median_reference_over_api": 1.0001764624061122
+                },
+                "nox_times_1000_hypothesis": null,
+                "four_points_nox_times_1000": null
+              },
+              "15": {
+                "numeric_identity": {
+                  "pairs": 190,
+                  "within_tolerance": 7,
+                  "mae": 0.12671052631578952,
+                  "rmse": 0.15631995510034258,
+                  "median_reference_over_api": 1.000395449886025
+                },
+                "four_points_numeric_identity": {
+                  "pairs": 148,
+                  "within_tolerance": 7,
+                  "mae": 0.11864864864864869,
+                  "rmse": 0.14549803797321142,
+                  "median_reference_over_api": 1.0001323103838375
+                },
+                "nox_times_1000_hypothesis": null,
+                "four_points_nox_times_1000": null
+              }
+            },
+            "note": "Negative 15-minute shift tests original provider timestamp/end-label interpretation; it is not a trained adjustment."
+          }
+        }
+      ]
+    }
+  ],
+  "unit_decisions": [
+    {
+      "location_id": 6945,
+      "parameter": "pm25",
+      "scope": "Only these source files and dates; not all stations or all historical dates",
+      "factor_to_export_numeric_scale": 1,
+      "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+      "workbook_explicit_unit": null,
+      "quarter_hour_grouping_offset_minutes": -15,
+      "complete_comparisons": {
+        "pairs": 189,
+        "within_tolerance": 189,
+        "mae": 0.002116402116402258,
+        "rmse": 0.002721655269758905,
+        "median_reference_over_api": 1.0
+      },
+      "status": "numeric_parity_for_complete_hours",
+      "automatic_database_correction_enabled": false
+    },
+    {
+      "location_id": 6945,
+      "parameter": "pm10",
+      "scope": "Only these source files and dates; not all stations or all historical dates",
+      "factor_to_export_numeric_scale": 1,
+      "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+      "workbook_explicit_unit": null,
+      "quarter_hour_grouping_offset_minutes": -15,
+      "complete_comparisons": {
+        "pairs": 162,
+        "within_tolerance": 162,
+        "mae": 0.0019598765432104655,
+        "rmse": 0.002685983278585278,
+        "median_reference_over_api": 1.0
+      },
+      "status": "numeric_parity_for_complete_hours",
+      "automatic_database_correction_enabled": false
+    },
+    {
+      "location_id": 6945,
+      "parameter": "no",
+      "scope": "Only these source files and dates; not all stations or all historical dates",
+      "factor_to_export_numeric_scale": 1,
+      "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+      "workbook_explicit_unit": null,
+      "quarter_hour_grouping_offset_minutes": -15,
+      "complete_comparisons": {
+        "pairs": 171,
+        "within_tolerance": 171,
+        "mae": 0.001959064327485624,
+        "rmse": 0.0030228177087921193,
+        "median_reference_over_api": 1.0
+      },
+      "status": "numeric_parity_for_complete_hours",
+      "automatic_database_correction_enabled": false
+    },
+    {
+      "location_id": 6945,
+      "parameter": "no2",
+      "scope": "Only these source files and dates; not all stations or all historical dates",
+      "factor_to_export_numeric_scale": 1,
+      "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+      "workbook_explicit_unit": null,
+      "quarter_hour_grouping_offset_minutes": -15,
+      "complete_comparisons": {
+        "pairs": 171,
+        "within_tolerance": 171,
+        "mae": 0.00195906432748565,
+        "rmse": 0.003022817708792132,
+        "median_reference_over_api": 1.0
+      },
+      "status": "numeric_parity_for_complete_hours",
+      "automatic_database_correction_enabled": false
+    },
+    {
+      "location_id": 6945,
+      "parameter": "nox",
+      "scope": "Only these source files and dates; not all stations or all historical dates",
+      "factor_to_export_numeric_scale": 1000,
+      "inferred_export_unit_from_cpcb_protocol": "ppb",
+      "workbook_explicit_unit": null,
+      "quarter_hour_grouping_offset_minutes": -15,
+      "complete_comparisons": {
+        "pairs": 171,
+        "within_tolerance": 171,
+        "mae": 0.0015497076023393715,
+        "rmse": 0.0023570226039551965,
+        "median_reference_over_api": 999.9999999999999
+      },
+      "status": "numeric_parity_for_complete_hours",
+      "automatic_database_correction_enabled": false
+    },
+    {
+      "location_id": 6945,
+      "parameter": "so2",
+      "scope": "Only these source files and dates; not all stations or all historical dates",
+      "factor_to_export_numeric_scale": 1,
+      "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+      "workbook_explicit_unit": null,
+      "quarter_hour_grouping_offset_minutes": -15,
+      "complete_comparisons": {
+        "pairs": 159,
+        "within_tolerance": 159,
+        "mae": 0.001965408805032273,
+        "rmse": 0.0029473898483651758,
+        "median_reference_over_api": 1.0
+      },
+      "status": "numeric_parity_for_complete_hours",
+      "automatic_database_correction_enabled": false
+    },
+    {
+      "location_id": 6945,
+      "parameter": "co",
+      "scope": "Only these source files and dates; not all stations or all historical dates",
+      "factor_to_export_numeric_scale": 1,
+      "inferred_export_unit_from_cpcb_protocol": "mg/m3",
+      "workbook_explicit_unit": null,
+      "quarter_hour_grouping_offset_minutes": -15,
+      "complete_comparisons": {
+        "pairs": 154,
+        "within_tolerance": 154,
+        "mae": 0.0,
+        "rmse": 0.0,
+        "median_reference_over_api": 1.0
+      },
+      "status": "numeric_parity_for_complete_hours",
+      "automatic_database_correction_enabled": false
+    },
+    {
+      "location_id": 6945,
+      "parameter": "o3",
+      "scope": "Only these source files and dates; not all stations or all historical dates",
+      "factor_to_export_numeric_scale": 1,
+      "inferred_export_unit_from_cpcb_protocol": "ug/m3",
+      "workbook_explicit_unit": null,
+      "quarter_hour_grouping_offset_minutes": -15,
+      "complete_comparisons": {
+        "pairs": 150,
+        "within_tolerance": 150,
+        "mae": 0.002416666666666861,
+        "rmse": 0.0029930474993446897,
+        "median_reference_over_api": 1.0000000000000002
+      },
+      "status": "numeric_parity_for_complete_hours",
+      "automatic_database_correction_enabled": false
+    }
+  ],
+  "source_files": [
+    {
+      "path": "data/download/cpcb/kurla_mpcb/Advance_Search_1795845412892.xlsx",
+      "sha256": "ce7e6a8c450577db4a65b0a993a020c2bcdc5d6c017231e07d78882775b5f462"
+    }
+  ],
+  "summary": {
+    "complete_quarter_hour_comparisons": 1327,
+    "complete_matches_within_0_005": 1327,
+    "all_available_quarter_hour_comparisons": 1528,
+    "all_available_matches_within_0_005": 1525,
+    "limitations": [
+      "No model accuracy claim; this is source reconciliation.",
+      "Workbook units are absent; proposed labels follow CPCB protocol, not workbook metadata.",
+      "Partial-hour exceptions are not forced into agreement.",
+      "Coverage and parity are limited to the selected station/date scope.",
+      "The missing final hour in each export remains unavailable.",
+      "Existing hourly rows cannot recover missing quarter-hours by shifting their labels."
+    ]
+  }
+}

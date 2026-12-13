@@ -1,0 +1,880 @@
+{
+  "generated_at_utc": "2026-11-29T04:27:23.099529+00:00",
+  "scope": "26 verified Mumbai stations",
+  "stage": "all supplied workbooks imported and audited; source consistency review remains",
+  "workbook_import_exact": true,
+  "verified_fields": 1245556,
+  "reported_fields": 649377,
+  "missing_fields": 596179,
+  "official_aqi_aggregate": {
+    "paired_hours": 30644,
+    "exact_matches": 18123,
+    "within_one_point": 24225,
+    "mae": 2.445535830831484,
+    "rmse": 14.71204150526289,
+    "official_hours_without_calculated": 1022,
+    "stations_with_no_official_values": [
+      "Bandra, Mumbai - MPCB"
+    ]
+  },
+  "regulatory_parity_fully_validated": false,
+  "forecast_accuracy_tested": true,
+  "source_health": [
+    {
+      "source_code": "cpcb_datagov",
+      "current_state": "feed_unavailable",
+      "feeds": 1,
+      "newest": null
+    },
+    {
+      "source_code": "openaq",
+      "current_state": "stale_or_missing_measurements",
+      "feeds": 47,
+      "newest": "2026-11-29 01:15:00"
+    },
+    {
+      "source_code": "openaq",
+      "current_state": "recent_measurements",
+      "feeds": 16,
+      "newest": "2026-11-29 01:30:00"
+    },
+    {
+      "source_code": "openaq_hours",
+      "current_state": "stale_or_missing_measurements",
+      "feeds": 170,
+      "newest": "2026-11-28 23:30:00"
+    }
+  ],
+  "limitations": [
+    "Source gaps remain NULL; complete import does not mean complete measurement coverage.",
+    "No official November AQI export supplied; November calculated AQI cannot be directly reconciled.",
+    "NH3 is included using government calculator anchors and protocol-interpreted units; Pb was not supplied.",
+    "NO/NOx and weather units without independent evidence remain unresolved.",
+    "CPCB protocol-inferred mass units are not explicit labels in the supplied workbooks.",
+    "Four CPCB-only station coordinates are absent from these workbooks and remain NULL.",
+    "Legacy OpenAQ payloads without lossless text retain their original checksums; original byte equality cannot be asserted from MySQL JSON alone."
+  ],
+  "reports": [
+    "mumbai_data_completion.json",
+    "mumbai_data_audit.json"
+  ],
+  "live_refresh": {
+    "worker_pid": 8356,
+    "watch_mode": true,
+    "completed_at_utc": "2026-11-29T04:27:03.308718Z",
+    "primary_source": "openaq",
+    "phase": "waiting",
+    "native_hourly_collection": {
+      "requested_stations": 22,
+      "requested_feeds": 170,
+      "new_hours": 1708,
+      "unchanged_hours": 9736,
+      "successful_feeds": 170,
+      "catchup_pending": 0,
+      "failures": []
+    },
+    "cpcb": {
+      "status": "request_failed",
+      "error_type": "TimeoutError"
+    },
+    "verified_quarter_collection": {
+      "inserted_quarters": 1303,
+      "unchanged_quarters": 12878,
+      "failed_feeds": 0,
+      "live_policy_id": 201,
+      "hourly_rows": 5607
+    },
+    "live_reconciliation": {
+      "stations": 22,
+      "totals": {
+        "expected_hours": 16320,
+        "recorded_hours": 12589,
+        "missing_hours": 3731,
+        "null_value_hours": 0,
+        "native_strict_hours": 7618,
+        "unresolved_mass_hours": 7931
+      }
+    },
+    "next_poll_minutes": 240
+  },
+  "unverified_coordinate_stations": [
+    "Bandra Kurla Complex, Mumbai - IITM",
+    "Bandra, Mumbai - MPCB",
+    "Mazgaon, Mumbai - IITM",
+    "Navy Nagar-Colaba, Mumbai - IITM"
+  ],
+  "station_truth_status": [
+    {
+      "station_id": 36,
+      "station": "Bandra Kurla Complex, Mumbai - IITM",
+      "period_start_utc": "2026-08-31 18:30:00",
+      "period_end_exclusive_utc": "2026-11-27 18:30:00",
+      "source_workbook_sha256": "e7b557f35b7170ed6c5237577831526068868c4c5e7994e9f5ee082afdaede22",
+      "status": "source_reconciliation_required",
+      "coordinate_status": "conflicting_source_metadata",
+      "training_truth_eligible": false,
+      "spatial_truth_eligible": false,
+      "eligibility_note": "Station source gate only; each pollutant/hour must independently pass unit, coverage and QC checks."
+    },
+    {
+      "station_id": 2,
+      "station": "Bandra Kurla Complex, Mumbai - MPCB",
+      "period_start_utc": "2026-08-31 18:30:00",
+      "period_end_exclusive_utc": "2026-11-27 18:30:00",
+      "source_workbook_sha256": "297fd30e577d3b8d6339c9e5af5b9a876f23cae68cdb372863f0409fb666b9ff",
+      "status": "source_values_present",
+      "coordinate_status": "verified_existing_metadata",
+      "training_truth_eligible": true,
+      "spatial_truth_eligible": true,
+      "eligibility_note": "Station source gate only; each pollutant/hour must independently pass unit, coverage and QC checks."
+    },
+    {
+      "station_id": 37,
+      "station": "Bandra, Mumbai - MPCB",
+      "period_start_utc": "2026-08-31 18:30:00",
+      "period_end_exclusive_utc": "2026-11-27 18:30:00",
+      "source_workbook_sha256": "e8777d3db2a0a3472d1187dfacfd1275fc458c610d76b0e767ed1446affe91eb",
+      "status": "source_empty_for_period",
+      "coordinate_status": "historical_only_not_currently_verified",
+      "training_truth_eligible": false,
+      "spatial_truth_eligible": false,
+      "eligibility_note": "Station source gate only; each pollutant/hour must independently pass unit, coverage and QC checks."
+    },
+    {
+      "station_id": 11,
+      "station": "Borivali East, Mumbai - IITM",
+      "period_start_utc": "2026-08-31 18:30:00",
+      "period_end_exclusive_utc": "2026-11-27 18:30:00",
+      "source_workbook_sha256": "bf0557476d69ca69d48804214dcda1f028a96a39392d01b8a8c0b1d9b0ac03e5",
+      "status": "source_values_present",
+      "coordinate_status": "verified_existing_metadata",
+      "training_truth_eligible": true,
+      "spatial_truth_eligible": true,
+      "eligibility_note": "Station source gate only; each pollutant/hour must independently pass unit, coverage and QC checks."
+    },
+    {
+      "station_id": 8,
+      "station": "Borivali East, Mumbai - MPCB",
+      "period_start_utc": "2026-08-31 18:30:00",
+      "period_end_exclusive_utc": "2026-11-27 18:30:00",
+      "source_workbook_sha256": "c365ab3d8cd4f10915120761c1823c4f413ec7c611e0ea8099221fec78440242",
+      "status": "source_values_present",
+      "coordinate_status": "verified_existing_metadata",
+      "training_truth_eligible": true,
+      "spatial_truth_eligible": true,
+      "eligibility_note": "Station source gate only; each pollutant/hour must independently pass unit, coverage and QC checks."
+    },
+    {
+      "station_id": 31,
+      "station": "Byculla, Mumbai - BMC",
+      "period_start_utc": "2026-08-31 18:30:00",
+      "period_end_exclusive_utc": "2026-11-27 18:30:00",
+      "source_workbook_sha256": "7ea0339c30c6ff38d7ee6fa1d4eb08f25df3f8e294f9c020f78774396ddaa625",
+      "status": "source_values_present",
+      "coordinate_status": "verified_existing_metadata",
+      "training_truth_eligible": true,
+      "spatial_truth_eligible": true,
+      "eligibility_note": "Station source gate only; each pollutant/hour must independently pass unit, coverage and QC checks."
+    },
+    {
+      "station_id": 13,
+      "station": "Chakala-Andheri East, Mumbai - IITM",
+      "period_start_utc": "2026-08-31 18:30:00",
+      "period_end_exclusive_utc": "2026-11-27 18:30:00",
+      "source_workbook_sha256": "6990c6e1e6261048281cbd61ae8dad26b551c1f7787c2ef75e038f1fdf88de9b",
+      "status": "source_values_present",
+      "coordinate_status": "verified_existing_metadata",
+      "training_truth_eligible": true,
+      "spatial_truth_eligible": true,
+      "eligibility_note": "Station source gate only; each pollutant/hour must independently pass unit, coverage and QC checks."
+    },
+    {
+      "station_id": 27,
+      "station": "Chembur, Mumbai - MPCB",
+      "period_start_utc": "2026-08-31 18:30:00",
+      "period_end_exclusive_utc": "2026-11-27 18:30:00",
+      "source_workbook_sha256": "2fe40dc3fa0033883c23e4a9e600922da803f1182b6c0ad7d438dd5563328bae",
+      "status": "source_values_present",
+      "coordinate_status": "verified_existing_metadata",
+      "training_truth_eligible": true,
+      "spatial_truth_eligible": true,
+      "eligibility_note": "Station source gate only; each pollutant/hour must independently pass unit, coverage and QC checks."
+    },
+    {
+      "station_id": 3,
+      "station": "Colaba, Mumbai - MPCB",
+      "period_start_utc": "2026-08-31 18:30:00",
+      "period_end_exclusive_utc": "2026-11-27 18:30:00",
+      "source_workbook_sha256": "8d93983c1869514d9913da779589e8f5d1572b6818b7ac38589f7270511f97be",
+      "status": "source_values_present",
+      "coordinate_status": "verified_existing_metadata",
+      "training_truth_eligible": true,
+      "spatial_truth_eligible": true,
+      "eligibility_note": "Station source gate only; each pollutant/hour must independently pass unit, coverage and QC checks."
+    },
+    {
+      "station_id": 18,
+      "station": "Deonar, Mumbai - IITM",
+      "period_start_utc": "2026-08-31 18:30:00",
+      "period_end_exclusive_utc": "2026-11-27 18:30:00",
+      "source_workbook_sha256": "38e665594fcc45bcad514b7eba46c1bd45a03104a5745792c360a6f2b43d7b57",
+      "status": "source_values_present",
+      "coordinate_status": "verified_existing_metadata",
+      "training_truth_eligible": true,
+      "spatial_truth_eligible": true,
+      "eligibility_note": "Station source gate only; each pollutant/hour must independently pass unit, coverage and QC checks."
+    },
+    {
+      "station_id": 35,
+      "station": "Ghatkopar, Mumbai - BMC",
+      "period_start_utc": "2026-08-31 18:30:00",
+      "period_end_exclusive_utc": "2026-11-27 18:30:00",
+      "source_workbook_sha256": "d07a4f8ede98e257d1e4d7be0afea0baf24f2dd3fcb3c2734f6d96d5a8780c33",
+      "status": "source_values_present",
+      "coordinate_status": "verified_existing_metadata",
+      "training_truth_eligible": true,
+      "spatial_truth_eligible": true,
+      "eligibility_note": "Station source gate only; each pollutant/hour must independently pass unit, coverage and QC checks."
+    },
+    {
+      "station_id": 33,
+      "station": "Kandivali West, Mumbai - BMC",
+      "period_start_utc": "2026-08-31 18:30:00",
+      "period_end_exclusive_utc": "2026-11-27 18:30:00",
+      "source_workbook_sha256": "12d41cb6368d9fbc1a2b2fa4484c2070bba4ca0a80309ff8c6cab1aa19f59e8a",
+      "status": "source_values_present",
+      "coordinate_status": "verified_existing_metadata",
+      "training_truth_eligible": true,
+      "spatial_truth_eligible": true,
+      "eligibility_note": "Station source gate only; each pollutant/hour must independently pass unit, coverage and QC checks."
+    },
+    {
+      "station_id": 30,
+      "station": "Kherwadi_Bandra East, Mumbai - MPCB",
+      "period_start_utc": "2026-08-31 18:30:00",
+      "period_end_exclusive_utc": "2026-11-27 18:30:00",
+      "source_workbook_sha256": "81a3198be26829e6cdd4e94bf3b8115903b020000a6980958910a2b96b22450e",
+      "status": "source_values_present",
+      "coordinate_status": "verified_existing_metadata",
+      "training_truth_eligible": true,
+      "spatial_truth_eligible": true,
+      "eligibility_note": "Station source gate only; each pollutant/hour must independently pass unit, coverage and QC checks."
+    },
+    {
+      "station_id": 14,
+      "station": "Khindipada-Bhandup West, Mumbai - IITM",
+      "period_start_utc": "2026-08-31 18:30:00",
+      "period_end_exclusive_utc": "2026-11-27 18:30:00",
+      "source_workbook_sha256": "6474a26041f70e0af30c3430f8729bc14b15adf453d6ca56d58d2d11e5368260",
+      "status": "source_values_present",
+      "coordinate_status": "verified_existing_metadata",
+      "training_truth_eligible": true,
+      "spatial_truth_eligible": true,
+      "eligibility_note": "Station source gate only; each pollutant/hour must independently pass unit, coverage and QC checks."
+    },
+    {
+      "station_id": 1,
+      "station": "Kurla, Mumbai - MPCB",
+      "period_start_utc": "2026-08-31 18:30:00",
+      "period_end_exclusive_utc": "2026-11-27 18:30:00",
+      "source_workbook_sha256": "d6c42438b8a7eb9a09255670b11697a9acd73725494e292f858fca6461e822d6",
+      "status": "source_values_present",
+      "coordinate_status": "verified_existing_metadata",
+      "training_truth_eligible": true,
+      "spatial_truth_eligible": true,
+      "eligibility_note": "Station source gate only; each pollutant/hour must independently pass unit, coverage and QC checks."
+    },
+    {
+      "station_id": 12,
+      "station": "Malad West, Mumbai - IITM",
+      "period_start_utc": "2026-08-31 18:30:00",
+      "period_end_exclusive_utc": "2026-11-27 18:30:00",
+      "source_workbook_sha256": "eeae0c085783fddc84aedf01f99728571b545ea5c4b3822a29b080dfdd834844",
+      "status": "source_values_present",
+      "coordinate_status": "verified_existing_metadata",
+      "training_truth_eligible": true,
+      "spatial_truth_eligible": true,
+      "eligibility_note": "Station source gate only; each pollutant/hour must independently pass unit, coverage and QC checks."
+    },
+    {
+      "station_id": 38,
+      "station": "Mazgaon, Mumbai - IITM",
+      "period_start_utc": "2026-08-31 18:30:00",
+      "period_end_exclusive_utc": "2026-11-27 18:30:00",
+      "source_workbook_sha256": "157b7490c6cb4a1d9ea03a210afe12a25bb42d42bc9ea25190df84d024793345",
+      "status": "source_values_present",
+      "coordinate_status": "unverified",
+      "training_truth_eligible": true,
+      "spatial_truth_eligible": false,
+      "eligibility_note": "Station source gate only; each pollutant/hour must independently pass unit, coverage and QC checks."
+    },
+    {
+      "station_id": 26,
+      "station": "Mindspace-Malad West, Mumbai - MPCB",
+      "period_start_utc": "2026-08-31 18:30:00",
+      "period_end_exclusive_utc": "2026-11-27 18:30:00",
+      "source_workbook_sha256": "6b4e1f785292f880c41b8616f6e28f97fd7a580680c976ec309d996db2851fe4",
+      "status": "source_values_present",
+      "coordinate_status": "verified_existing_metadata",
+      "training_truth_eligible": true,
+      "spatial_truth_eligible": true,
+      "eligibility_note": "Station source gate only; each pollutant/hour must independently pass unit, coverage and QC checks."
+    },
+    {
+      "station_id": 15,
+      "station": "Mulund West, Mumbai - MPCB",
+      "period_start_utc": "2026-08-31 18:30:00",
+      "period_end_exclusive_utc": "2026-11-27 18:30:00",
+      "source_workbook_sha256": "3219b9eac4cd5e5c86d11e55a98a67c04e545d5b3e592c20d83bce24608c2ce2",
+      "status": "source_values_present",
+      "coordinate_status": "verified_existing_metadata",
+      "training_truth_eligible": true,
+      "spatial_truth_eligible": true,
+      "eligibility_note": "Station source gate only; each pollutant/hour must independently pass unit, coverage and QC checks."
+    },
+    {
+      "station_id": 39,
+      "station": "Navy Nagar-Colaba, Mumbai - IITM",
+      "period_start_utc": "2026-08-31 18:30:00",
+      "period_end_exclusive_utc": "2026-11-27 18:30:00",
+      "source_workbook_sha256": "a1768df6c3fafc72aa397c9ac4986c07eb4bd1e4a8859b08a5558034bc6c2e7d",
+      "status": "source_values_present",
+      "coordinate_status": "unverified",
+      "training_truth_eligible": true,
+      "spatial_truth_eligible": false,
+      "eligibility_note": "Station source gate only; each pollutant/hour must independently pass unit, coverage and QC checks."
+    },
+    {
+      "station_id": 6,
+      "station": "Powai, Mumbai - MPCB",
+      "period_start_utc": "2026-08-31 18:30:00",
+      "period_end_exclusive_utc": "2026-11-27 18:30:00",
+      "source_workbook_sha256": "8b5e2cc8b3ebd2430fdc13b3f7bb146ee257d0fd81e3b394cfaa1b7328ec6b99",
+      "status": "source_values_present",
+      "coordinate_status": "verified_existing_metadata",
+      "training_truth_eligible": true,
+      "spatial_truth_eligible": true,
+      "eligibility_note": "Station source gate only; each pollutant/hour must independently pass unit, coverage and QC checks."
+    },
+    {
+      "station_id": 34,
+      "station": "Sewri, Mumbai - BMC",
+      "period_start_utc": "2026-08-31 18:30:00",
+      "period_end_exclusive_utc": "2026-11-27 18:30:00",
+      "source_workbook_sha256": "11338e777d30576d5da0df1cca76f27eeee68a145967217aa69594e37dddc031",
+      "status": "source_values_present",
+      "coordinate_status": "verified_existing_metadata",
+      "training_truth_eligible": true,
+      "spatial_truth_eligible": true,
+      "eligibility_note": "Station source gate only; each pollutant/hour must independently pass unit, coverage and QC checks."
+    },
+    {
+      "station_id": 32,
+      "station": "Shivaji Nagar, Mumbai - BMC",
+      "period_start_utc": "2026-08-31 18:30:00",
+      "period_end_exclusive_utc": "2026-11-27 18:30:00",
+      "source_workbook_sha256": "aa43f5cecd60846aa487ad3997d25e693dc20a5430f2039960d0c96a2e8bce76",
+      "status": "source_values_present",
+      "coordinate_status": "verified_existing_metadata",
+      "training_truth_eligible": true,
+      "spatial_truth_eligible": true,
+      "eligibility_note": "Station source gate only; each pollutant/hour must independently pass unit, coverage and QC checks."
+    },
+    {
+      "station_id": 7,
+      "station": "Siddharth Nagar-Worli, Mumbai - IITM",
+      "period_start_utc": "2026-08-31 18:30:00",
+      "period_end_exclusive_utc": "2026-11-27 18:30:00",
+      "source_workbook_sha256": "0a3893933ad9b1f545a9c90d575e08d5a5d6c2279b023e9e5ec0d5f4f9541a88",
+      "status": "source_values_present",
+      "coordinate_status": "verified_existing_metadata",
+      "training_truth_eligible": true,
+      "spatial_truth_eligible": true,
+      "eligibility_note": "Station source gate only; each pollutant/hour must independently pass unit, coverage and QC checks."
+    },
+    {
+      "station_id": 9,
+      "station": "Sion, Mumbai - MPCB",
+      "period_start_utc": "2026-08-31 18:30:00",
+      "period_end_exclusive_utc": "2026-11-27 18:30:00",
+      "source_workbook_sha256": "c3f78361aa8159e088214b298d0e35952b8f38104a6920db1dde0a0b2d6bc11a",
+      "status": "source_values_present",
+      "coordinate_status": "verified_existing_metadata",
+      "training_truth_eligible": true,
+      "spatial_truth_eligible": true,
+      "eligibility_note": "Station source gate only; each pollutant/hour must independently pass unit, coverage and QC checks."
+    },
+    {
+      "station_id": 17,
+      "station": "Worli, Mumbai - MPCB",
+      "period_start_utc": "2026-08-31 18:30:00",
+      "period_end_exclusive_utc": "2026-11-27 18:30:00",
+      "source_workbook_sha256": "50af113ce22de80610d168d3338c65154c3a359b3f334b48dc222f499b4fbd36",
+      "status": "source_values_present",
+      "coordinate_status": "verified_existing_metadata",
+      "training_truth_eligible": true,
+      "spatial_truth_eligible": true,
+      "eligibility_note": "Station source gate only; each pollutant/hour must independently pass unit, coverage and QC checks."
+    }
+  ],
+  "source_review_report": "data_foundation_review.json",
+  "weather_archive": {
+    "runs_verified": 90,
+    "station_hours_verified": 71412,
+    "weather_fields_verified": 642708,
+    "missing_values": {
+      "temperature_2m": 0,
+      "relative_humidity_2m": 0,
+      "wind_speed_10m": 0,
+      "wind_direction_10m": 0,
+      "precipitation": 1980,
+      "shortwave_radiation": 1980,
+      "surface_pressure": 0,
+      "cloud_cover": 1980,
+      "boundary_layer_height": 0
+    },
+    "future_24h_station_hours": 47520,
+    "future_24h_missing_values": {
+      "temperature_2m": 0,
+      "relative_humidity_2m": 0,
+      "wind_speed_10m": 0,
+      "wind_direction_10m": 0,
+      "precipitation": 0,
+      "shortwave_radiation": 0,
+      "surface_pressure": 0,
+      "cloud_cover": 0,
+      "boundary_layer_height": 0
+    },
+    "historical_publication_times_verified": false,
+    "strict_verified_view_rows": 0,
+    "source_latency_snapshot": [
+      {
+        "source_code": "cpcb_datagov",
+        "minimum_ingestion_lag_minutes": null,
+        "maximum_ingestion_lag_minutes": null,
+        "maximum_reading_age_minutes": null
+      },
+      {
+        "source_code": "openaq",
+        "minimum_ingestion_lag_minutes": "175.6171",
+        "maximum_ingestion_lag_minutes": "431.1785",
+        "maximum_reading_age_minutes": "1613.5950"
+      },
+      {
+        "source_code": "openaq_hours",
+        "minimum_ingestion_lag_minutes": "288.0067",
+        "maximum_ingestion_lag_minutes": "87496.7076",
+        "maximum_reading_age_minutes": "89078.5950"
+      }
+    ],
+    "unique_model_grid_points": 6,
+    "status": "passed",
+    "completed_at_utc": "2026-11-29T05:09:06.110393+00:00",
+    "interpretation": "All stored model-run values match originals; this does not verify historical API publication time. Weather grid values are modelled, not station measurements. Pollution/weather timestamp alignment has not been performed or assumed."
+  },
+  "forecast_weather_strict_backtest_ready": false,
+  "measured_weather_units_fully_verified": false,
+  "final_data_review": {
+    "verified_at_utc": "2026-11-29T05:13:09.750367+00:00",
+    "tests_passed": 121,
+    "models_trained": false,
+    "production_aqi_rules_changed": false,
+    "original_shwas_modified": false,
+    "frontend_modified": false,
+    "automatic_startup_configured": false,
+    "collector_lease_active": true,
+    "unverified_coordinate_stations": 4,
+    "source_empty_station_periods": 1,
+    "weather_runs": 90,
+    "weather_archive_audit": "passed",
+    "strict_publication_verified_rows": 0,
+    "latency_columns": [
+      "ingestion_lag_minutes",
+      "reading_age_minutes"
+    ],
+    "remaining_requirements": [
+      "Resolve BKC-IITM concentration versus official AQI source discrepancy.",
+      "Verify four current station coordinates/operator feed identities before spatial use.",
+      "Obtain station-specific weather units, particularly BP mmHg versus hPa.",
+      "Historical forecast publication times are not independently verified; strict backtests exclude those runs."
+    ]
+  },
+  "data_use_policy": {
+    "version": "mumbai_core_data_use_v1",
+    "policy_sha256": "8eb101db6e785d0aab46f5164569ccd510e28d925e23ae98602d1dd7d56f8686",
+    "definition": {
+      "version": "mumbai_core_data_use_v1",
+      "bkc_iitm": {
+        "decision": "exclude_supplied_period_from_training_and_spatial_truth",
+        "reason": "Unresolved concentration versus official AQI mismatch; original records retained",
+        "station_id": 36,
+        "reinstatement": "New source evidence plus repeated reconciliation, not lower benchmark error"
+      },
+      "coordinates": {
+        "decision": "exclude_unverified_coordinates_from_spatial_truth",
+        "station_ids": [
+          36,
+          37,
+          38,
+          39
+        ],
+        "acceptance": "Current site identity and operator matched to authoritative station coordinates; no neighbourhood geocoding, stale-feed substitution or map-pixel inference"
+      },
+      "workbook_weather": {
+        "decision": "exclude_until_station_unit_verified",
+        "acceptance": "Unit label or station/operator metadata linked to original workbook; protocol units and plausible ranges alone are insufficient",
+        "pressure": "mmHg versus hPa unresolved; no inferred conversion",
+        "qc": "Range/flatline screens do not establish instrument quality"
+      },
+      "historical_weather": {
+        "default": "strict_verified_as_issued",
+        "default_view": "weather_verified_as_issued",
+        "unknown_publication": "exclude_from_primary_weather_enabled_backtests; pollutant-history-only baseline remains possible",
+        "scenario_view": "weather_assumed_8h_scenario",
+        "scenario_use": "Supplementary sensitivity experiment only, labelled assumed availability; never pooled into strict headline scores",
+        "scenario_minimum_initialization_age_hours": 8,
+        "older_fallback": "Earlier cycle permitted only with actual initialization and unchanged issue recorded; no newer-run substitution",
+        "prospective_evidence": "Successful complete exact-run retrieval proves availability by retrieval time only; store receipt and never backdate it to initialization",
+        "time_alignment": "UTC exact validity join only until an explicit interval alignment policy is frozen; no silent nearest-hour shift",
+        "sources": [
+          "https://open-meteo.com/en/docs/single-runs-api",
+          "https://open-meteo.com/en/docs/model-updates"
+        ]
+      },
+      "reporting": {
+        "raw_scoreboard": "Keep original full-source reconciliation metrics and exclusion counts visible",
+        "no_test_filtering": "Do not remove high errors to claim improved model accuracy",
+        "station_gate": "Each pollutant/hour still requires source semantics, units, QC and completeness; these views do not certify forecast skill"
+      },
+      "training_views": {
+        "temporal_pollutants": "mumbai_training_pollutants",
+        "spatial_pollutants": "mumbai_spatial_training_pollutants",
+        "calculated_aqi": "mumbai_training_aqi",
+        "measured_weather": "mumbai_verified_measured_weather"
+      },
+      "unreviewed_periods": "fail_closed_until_reviewed"
+    },
+    "applied_at_utc": "2026-11-29 05:21:35.806111",
+    "view_rows": {
+      "mumbai_training_pollutants": 295256,
+      "mumbai_spatial_training_pollutants": 268102,
+      "mumbai_training_aqi": 45375,
+      "mumbai_verified_measured_weather": 0,
+      "weather_verified_as_issued": 0,
+      "weather_assumed_8h_scenario": 47520
+    },
+    "station_reviews": [
+      {
+        "station_id": 1,
+        "source_status": "source_values_present",
+        "coordinate_status": "verified_existing_metadata",
+        "training_truth_eligible": 1,
+        "spatial_truth_eligible": 1
+      },
+      {
+        "station_id": 2,
+        "source_status": "source_values_present",
+        "coordinate_status": "verified_existing_metadata",
+        "training_truth_eligible": 1,
+        "spatial_truth_eligible": 1
+      },
+      {
+        "station_id": 3,
+        "source_status": "source_values_present",
+        "coordinate_status": "verified_existing_metadata",
+        "training_truth_eligible": 1,
+        "spatial_truth_eligible": 1
+      },
+      {
+        "station_id": 6,
+        "source_status": "source_values_present",
+        "coordinate_status": "verified_existing_metadata",
+        "training_truth_eligible": 1,
+        "spatial_truth_eligible": 1
+      },
+      {
+        "station_id": 7,
+        "source_status": "source_values_present",
+        "coordinate_status": "verified_existing_metadata",
+        "training_truth_eligible": 1,
+        "spatial_truth_eligible": 1
+      },
+      {
+        "station_id": 8,
+        "source_status": "source_values_present",
+        "coordinate_status": "verified_existing_metadata",
+        "training_truth_eligible": 1,
+        "spatial_truth_eligible": 1
+      },
+      {
+        "station_id": 9,
+        "source_status": "source_values_present",
+        "coordinate_status": "verified_existing_metadata",
+        "training_truth_eligible": 1,
+        "spatial_truth_eligible": 1
+      },
+      {
+        "station_id": 11,
+        "source_status": "source_values_present",
+        "coordinate_status": "verified_existing_metadata",
+        "training_truth_eligible": 1,
+        "spatial_truth_eligible": 1
+      },
+      {
+        "station_id": 12,
+        "source_status": "source_values_present",
+        "coordinate_status": "verified_existing_metadata",
+        "training_truth_eligible": 1,
+        "spatial_truth_eligible": 1
+      },
+      {
+        "station_id": 13,
+        "source_status": "source_values_present",
+        "coordinate_status": "verified_existing_metadata",
+        "training_truth_eligible": 1,
+        "spatial_truth_eligible": 1
+      },
+      {
+        "station_id": 14,
+        "source_status": "source_values_present",
+        "coordinate_status": "verified_existing_metadata",
+        "training_truth_eligible": 1,
+        "spatial_truth_eligible": 1
+      },
+      {
+        "station_id": 15,
+        "source_status": "source_values_present",
+        "coordinate_status": "verified_existing_metadata",
+        "training_truth_eligible": 1,
+        "spatial_truth_eligible": 1
+      },
+      {
+        "station_id": 17,
+        "source_status": "source_values_present",
+        "coordinate_status": "verified_existing_metadata",
+        "training_truth_eligible": 1,
+        "spatial_truth_eligible": 1
+      },
+      {
+        "station_id": 18,
+        "source_status": "source_values_present",
+        "coordinate_status": "verified_existing_metadata",
+        "training_truth_eligible": 1,
+        "spatial_truth_eligible": 1
+      },
+      {
+        "station_id": 26,
+        "source_status": "source_values_present",
+        "coordinate_status": "verified_existing_metadata",
+        "training_truth_eligible": 1,
+        "spatial_truth_eligible": 1
+      },
+      {
+        "station_id": 27,
+        "source_status": "source_values_present",
+        "coordinate_status": "verified_existing_metadata",
+        "training_truth_eligible": 1,
+        "spatial_truth_eligible": 1
+      },
+      {
+        "station_id": 30,
+        "source_status": "source_values_present",
+        "coordinate_status": "verified_existing_metadata",
+        "training_truth_eligible": 1,
+        "spatial_truth_eligible": 1
+      },
+      {
+        "station_id": 31,
+        "source_status": "source_values_present",
+        "coordinate_status": "verified_existing_metadata",
+        "training_truth_eligible": 1,
+        "spatial_truth_eligible": 1
+      },
+      {
+        "station_id": 32,
+        "source_status": "source_values_present",
+        "coordinate_status": "verified_existing_metadata",
+        "training_truth_eligible": 1,
+        "spatial_truth_eligible": 1
+      },
+      {
+        "station_id": 33,
+        "source_status": "source_values_present",
+        "coordinate_status": "verified_existing_metadata",
+        "training_truth_eligible": 1,
+        "spatial_truth_eligible": 1
+      },
+      {
+        "station_id": 34,
+        "source_status": "source_values_present",
+        "coordinate_status": "verified_existing_metadata",
+        "training_truth_eligible": 1,
+        "spatial_truth_eligible": 1
+      },
+      {
+        "station_id": 35,
+        "source_status": "source_values_present",
+        "coordinate_status": "verified_existing_metadata",
+        "training_truth_eligible": 1,
+        "spatial_truth_eligible": 1
+      },
+      {
+        "station_id": 36,
+        "source_status": "source_reconciliation_required",
+        "coordinate_status": "conflicting_source_metadata",
+        "training_truth_eligible": 0,
+        "spatial_truth_eligible": 0
+      },
+      {
+        "station_id": 37,
+        "source_status": "source_empty_for_period",
+        "coordinate_status": "historical_only_not_currently_verified",
+        "training_truth_eligible": 0,
+        "spatial_truth_eligible": 0
+      },
+      {
+        "station_id": 38,
+        "source_status": "source_values_present",
+        "coordinate_status": "unverified",
+        "training_truth_eligible": 1,
+        "spatial_truth_eligible": 0
+      },
+      {
+        "station_id": 39,
+        "source_status": "source_values_present",
+        "coordinate_status": "unverified",
+        "training_truth_eligible": 1,
+        "spatial_truth_eligible": 0
+      }
+    ],
+    "raw_values_changed": false,
+    "aqi_formula_changed": false,
+    "models_trained": false,
+    "validation": {
+      "verified_at_utc": "2026-11-29T05:23:22.579421+00:00",
+      "regression_tests_passed": 121,
+      "policy_duplicate_safe": true,
+      "station_gate_counts": [
+        {
+          "training_truth_eligible": 1,
+          "spatial_truth_eligible": 1,
+          "stations": 22
+        },
+        {
+          "training_truth_eligible": 0,
+          "spatial_truth_eligible": 0,
+          "stations": 2
+        },
+        {
+          "training_truth_eligible": 1,
+          "spatial_truth_eligible": 0,
+          "stations": 2
+        }
+      ],
+      "verified_station_weather_profiles": 0,
+      "collector_lease_active": true,
+      "models_trained": false,
+      "source_values_overwritten": false,
+      "new_evidence_needed": [
+        {
+          "stations": [
+            "Bandra Kurla Complex, Mumbai - IITM",
+            "Bandra, Mumbai - MPCB",
+            "Mazgaon, Mumbai - IITM",
+            "Navy Nagar-Colaba, Mumbai - IITM"
+          ],
+          "required": "Current operator/CPCB station metadata with exact site ID and latitude/longitude; candidate neighbourhood or retired coordinates are insufficient"
+        },
+        {
+          "stations": "Workbooks with weather readings",
+          "required": "Station-specific header, operator metadata or instrument export defining AT/RH/WS/WD/SR/BP/RF units; especially pressure mmHg versus hPa"
+        }
+      ],
+      "research_followup": [
+        {
+          "source": "https://ews.tropmet.res.in/mumbai/",
+          "outcome": "Official station names/locations described, but no current CPCB-site-matched exact coordinate evidence established; map pixels not geocoded"
+        },
+        {
+          "source": "https://open-meteo.com/en/docs/single-runs-api",
+          "outcome": "Provider distinguishes initialization from publication; strict availability remains the primary policy and 8h lag only a sensitivity scenario"
+        }
+      ]
+    }
+  },
+  "baseline_development": {
+    "run_id": 1,
+    "protocol_sha256": "11b70687c0b473736ffbeced91a2d4e2fc7a06a1f5ea993f3c9202bc3202a19b",
+    "report": "core_benchmark.json",
+    "targets": [
+      "pm25",
+      "pm10"
+    ],
+    "units": "ug/m3",
+    "final_test_opened": false,
+    "uncertainty_calibrated": false,
+    "verification": {
+      "verified_at_utc": "2026-11-29T05:50:15.331285+00:00",
+      "tests_passed": 130,
+      "sql_recomputed_score_groups": 28,
+      "sql_scores_match_report": true,
+      "prediction_counts": [
+        {
+          "task": "forecast",
+          "n": 3121,
+          "first_target": "2026-11-08 01:30:00",
+          "last_target": "2026-11-14 12:30:00"
+        },
+        {
+          "task": "spatial_zero_history",
+          "n": 1888,
+          "first_target": "2026-11-07 19:30:00",
+          "last_target": "2026-11-14 18:30:00"
+        }
+      ],
+      "final_spatial_ids_not_used_as_targets_or_donors": true,
+      "calibration_and_final_targets_not_scored": true,
+      "sarimax_fits": 42,
+      "sarimax_converged": 42,
+      "collector_lease_active": true
+    }
+  },
+  "forecast_accuracy_scope": "Frozen November22-27 PM2.5/PM10 concentration tests, not annual or official AQI forecast validation",
+  "forecast_final_test_completed": true,
+  "expanded_core_experiment": {
+    "run_id": 2,
+    "report": "core_experiment.json",
+    "protocol": "core_experiment.yaml",
+    "final_test_completed": true,
+    "scope": "PM2.5/PM10 concentrations, limited November holdouts; separate assumed-weather sensitivity",
+    "verification": {
+      "verified_at_utc": "2026-11-29T06:22:44.129984+00:00",
+      "tests_passed": 137,
+      "sql_shared_score_groups_recomputed": 1002,
+      "interval_score_groups_recomputed": 14280,
+      "stored_predictions_verified": 69837,
+      "source_snapshot_matches": true,
+      "weather_snapshot_matches": true,
+      "model_artifact_hashes_match": true,
+      "split_and_station_isolation_passed": true,
+      "collector_lease_active": true,
+      "original_shwas_changed": false,
+      "frontend_changed": false,
+      "production_models_replaced": false
+    },
+    "readable_report": "core_experiment.html",
+    "findings": {
+      "history": "Full history selected on development for both temporal families in both tracks; recency was not automatically beneficial",
+      "forecasting": "No universal winner: SARIMAX/seasonal baselines still win some horizons; BiGRU, LightGBM and their blend win others",
+      "spatial": "Distance GNN improved PM10 zero-history station estimation; pollutant-only spatial LightGBM was stronger for PM2.5. Improvements survive the original all-donor baseline audit",
+      "outage": "Kriging remained strongest for PM2.5 outage reconstruction; PM10 benefited from learned models",
+      "weather_limit": "At06:00 IST origins, future6/12/24h weather vectors are unavailable in this archive. Longer forecasts use available issue-time context and missing flags; this is not a complete future-weather forecast test",
+      "uncertainty_limit": "GNN nominal90% PM2.5 split intervals covered81.9% at Ghatkopar despite92.3% pooled coverage; PM10 GNN intervals were often overly wide. Station-wise reliability remains unresolved",
+      "evaluation_limit": "These final dates have now been opened. Future model tuning requires a new untouched/forward test, not repeated claims of independent performance onNov22-27",
+      "high_concentration_rule": "Hourly concentration thresholds60/100 are analysis strata, not findings of regulatory daily-limit violations",
+      "station_holdout_rule": "Station holdouts, not entire held-out wards; nearby donor monitors may remain"
+    },
+    "station_wise_uncertainty_fully_validated": false,
+    "full_future_weather_6_24h_tested": false
+  }
+}

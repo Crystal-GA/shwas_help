@@ -1,0 +1,669 @@
+{
+  "started_at_utc": "2026-11-29T05:07:03.354947+00:00",
+  "model": "gfs_global",
+  "daily_initialization_hour_utc": 18,
+  "application_issue_offset_hours": 8,
+  "historical_publication_times_verified": false,
+  "strict_backtest_eligible": false,
+  "availability_note": "Application issue = initialization + 8h is a conservative scenario assumption; exact historical API availability is unknown. Strict view rejects these runs until independently verified.",
+  "runs": [
+    {
+      "run_id": 1,
+      "date": "2026-09-01",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 4,
+      "date": "2026-09-02",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 5,
+      "date": "2026-09-03",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 6,
+      "date": "2026-09-04",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 7,
+      "date": "2026-09-05",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 8,
+      "date": "2026-09-06",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 9,
+      "date": "2026-09-07",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 10,
+      "date": "2026-09-08",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 11,
+      "date": "2026-09-09",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 12,
+      "date": "2026-09-10",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 13,
+      "date": "2026-09-11",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 14,
+      "date": "2026-09-12",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 15,
+      "date": "2026-09-13",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 16,
+      "date": "2026-09-14",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 17,
+      "date": "2026-09-15",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 18,
+      "date": "2026-09-16",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 19,
+      "date": "2026-09-17",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 20,
+      "date": "2026-09-18",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 21,
+      "date": "2026-09-19",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 22,
+      "date": "2026-09-20",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 23,
+      "date": "2026-09-21",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 24,
+      "date": "2026-09-22",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 25,
+      "date": "2026-09-23",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 26,
+      "date": "2026-09-24",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 27,
+      "date": "2026-09-25",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 28,
+      "date": "2026-09-26",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 29,
+      "date": "2026-09-27",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 30,
+      "date": "2026-09-28",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 31,
+      "date": "2026-09-29",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 32,
+      "date": "2026-09-30",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 2,
+      "date": "2026-10-01",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 33,
+      "date": "2026-10-02",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 34,
+      "date": "2026-10-03",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 35,
+      "date": "2026-10-04",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 36,
+      "date": "2026-10-05",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 37,
+      "date": "2026-10-06",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 38,
+      "date": "2026-10-07",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 39,
+      "date": "2026-10-08",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 40,
+      "date": "2026-10-09",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 41,
+      "date": "2026-10-10",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 42,
+      "date": "2026-10-11",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 43,
+      "date": "2026-10-12",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 44,
+      "date": "2026-10-13",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 45,
+      "date": "2026-10-14",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 46,
+      "date": "2026-10-15",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 47,
+      "date": "2026-10-16",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 48,
+      "date": "2026-10-17",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 49,
+      "date": "2026-10-18",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 50,
+      "date": "2026-10-19",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 51,
+      "date": "2026-10-20",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 52,
+      "date": "2026-10-21",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 90,
+      "date": "2026-10-22",
+      "inserted_station_hours": 924,
+      "missing_forecast_values": {
+        "temperature_2m": 0,
+        "relative_humidity_2m": 0,
+        "wind_speed_10m": 0,
+        "wind_direction_10m": 0,
+        "precipitation": 22,
+        "shortwave_radiation": 22,
+        "surface_pressure": 0,
+        "cloud_cover": 22,
+        "boundary_layer_height": 0
+      },
+      "source_sha256": "50db44a5fb16a1178827253c15402767335ba047b4223e229c566653578b2740",
+      "fallback": {
+        "nominal_initialization_utc": "2026-10-21 18:00:00",
+        "actual_initialization_utc": "2026-10-21 12:00:00",
+        "reason": "nominal run unavailable; older cycle used; application issue time unchanged"
+      }
+    },
+    {
+      "run_id": 53,
+      "date": "2026-10-23",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 54,
+      "date": "2026-10-24",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 55,
+      "date": "2026-10-25",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 56,
+      "date": "2026-10-26",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 57,
+      "date": "2026-10-27",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 58,
+      "date": "2026-10-28",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 59,
+      "date": "2026-10-29",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 60,
+      "date": "2026-10-30",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 61,
+      "date": "2026-10-31",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 62,
+      "date": "2026-11-01",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 63,
+      "date": "2026-11-02",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 64,
+      "date": "2026-11-03",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 65,
+      "date": "2026-11-04",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 66,
+      "date": "2026-11-05",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 67,
+      "date": "2026-11-06",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 68,
+      "date": "2026-11-07",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 69,
+      "date": "2026-11-08",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 70,
+      "date": "2026-11-09",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 71,
+      "date": "2026-11-10",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 72,
+      "date": "2026-11-11",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 73,
+      "date": "2026-11-12",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 74,
+      "date": "2026-11-13",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 75,
+      "date": "2026-11-14",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 76,
+      "date": "2026-11-15",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 77,
+      "date": "2026-11-16",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 78,
+      "date": "2026-11-17",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 79,
+      "date": "2026-11-18",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 80,
+      "date": "2026-11-19",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 81,
+      "date": "2026-11-20",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 82,
+      "date": "2026-11-21",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 83,
+      "date": "2026-11-22",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 84,
+      "date": "2026-11-23",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 85,
+      "date": "2026-11-24",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 86,
+      "date": "2026-11-25",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 87,
+      "date": "2026-11-26",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 88,
+      "date": "2026-11-27",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 89,
+      "date": "2026-11-28",
+      "unchanged_station_hours": 792
+    },
+    {
+      "run_id": 3,
+      "date": "2026-11-29",
+      "unchanged_station_hours": 792
+    }
+  ],
+  "failures": [],
+  "stations": [
+    {
+      "station_id": 1,
+      "name": "Kurla, Mumbai - MPCB",
+      "latitude": 19.0863,
+      "longitude": 72.8888
+    },
+    {
+      "station_id": 2,
+      "name": "Bandra Kurla Complex, Mumbai - MPCB",
+      "latitude": 19.065931,
+      "longitude": 72.862131
+    },
+    {
+      "station_id": 3,
+      "name": "Colaba, Mumbai - MPCB",
+      "latitude": 18.91,
+      "longitude": 72.82
+    },
+    {
+      "station_id": 6,
+      "name": "Powai, Mumbai - MPCB",
+      "latitude": 19.1375,
+      "longitude": 72.915056
+    },
+    {
+      "station_id": 7,
+      "name": "Siddharth Nagar-Worli, Mumbai - IITM",
+      "latitude": 19.000083,
+      "longitude": 72.813993
+    },
+    {
+      "station_id": 8,
+      "name": "Borivali East, Mumbai - MPCB",
+      "latitude": 19.227474,
+      "longitude": 72.864394
+    },
+    {
+      "station_id": 9,
+      "name": "Sion, Mumbai - MPCB",
+      "latitude": 19.047,
+      "longitude": 72.8746
+    },
+    {
+      "station_id": 11,
+      "name": "Borivali East, Mumbai - IITM",
+      "latitude": 19.23241,
+      "longitude": 72.86895
+    },
+    {
+      "station_id": 12,
+      "name": "Malad West, Mumbai - IITM",
+      "latitude": 19.19709,
+      "longitude": 72.82204
+    },
+    {
+      "station_id": 13,
+      "name": "Chakala-Andheri East, Mumbai - IITM",
+      "latitude": 19.11074,
+      "longitude": 72.86084
+    },
+    {
+      "station_id": 14,
+      "name": "Khindipada-Bhandup West, Mumbai - IITM",
+      "latitude": 19.164394,
+      "longitude": 72.928297
+    },
+    {
+      "station_id": 15,
+      "name": "Mulund West, Mumbai - MPCB",
+      "latitude": 19.175,
+      "longitude": 72.9419
+    },
+    {
+      "station_id": 17,
+      "name": "Worli, Mumbai - MPCB",
+      "latitude": 18.9936162,
+      "longitude": 72.8128113
+    },
+    {
+      "station_id": 18,
+      "name": "Deonar, Mumbai - IITM",
+      "latitude": 19.04946,
+      "longitude": 72.923
+    },
+    {
+      "station_id": 26,
+      "name": "Mindspace-Malad West, Mumbai - MPCB",
+      "latitude": 19.1878657,
+      "longitude": 72.8304069
+    },
+    {
+      "station_id": 27,
+      "name": "Chembur, Mumbai - MPCB",
+      "latitude": 19.0364585,
+      "longitude": 72.8954371
+    },
+    {
+      "station_id": 30,
+      "name": "Kherwadi_Bandra East, Mumbai - MPCB",
+      "latitude": 19.0632143,
+      "longitude": 72.8456324
+    },
+    {
+      "station_id": 31,
+      "name": "Byculla, Mumbai - BMC",
+      "latitude": 18.9767,
+      "longitude": 72.838
+    },
+    {
+      "station_id": 32,
+      "name": "Shivaji Nagar, Mumbai - BMC",
+      "latitude": 19.060498,
+      "longitude": 72.923356
+    },
+    {
+      "station_id": 33,
+      "name": "Kandivali West, Mumbai - BMC",
+      "latitude": 19.215859,
+      "longitude": 72.831718
+    },
+    {
+      "station_id": 34,
+      "name": "Sewri, Mumbai - BMC",
+      "latitude": 19.000084,
+      "longitude": 72.85673
+    },
+    {
+      "station_id": 35,
+      "name": "Ghatkopar, Mumbai - BMC",
+      "latitude": 19.083694,
+      "longitude": 72.920967
+    }
+  ],
+  "completed_at_utc": "2026-11-29T05:07:10.424953+00:00",
+  "completed_requested_runs": true,
+  "audit": {
+    "runs_verified": 90,
+    "station_hours_verified": 71412,
+    "weather_fields_verified": 642708,
+    "missing_values": {
+      "temperature_2m": 0,
+      "relative_humidity_2m": 0,
+      "wind_speed_10m": 0,
+      "wind_direction_10m": 0,
+      "precipitation": 1980,
+      "shortwave_radiation": 1980,
+      "surface_pressure": 0,
+      "cloud_cover": 1980,
+      "boundary_layer_height": 0
+    },
+    "future_24h_station_hours": 47520,
+    "future_24h_missing_values": {
+      "temperature_2m": 0,
+      "relative_humidity_2m": 0,
+      "wind_speed_10m": 0,
+      "wind_direction_10m": 0,
+      "precipitation": 0,
+      "shortwave_radiation": 0,
+      "surface_pressure": 0,
+      "cloud_cover": 0,
+      "boundary_layer_height": 0
+    },
+    "historical_publication_times_verified": false,
+    "strict_verified_view_rows": 0,
+    "source_latency_snapshot": [
+      {
+        "source_code": "cpcb_datagov",
+        "minimum_ingestion_lag_minutes": null,
+        "maximum_ingestion_lag_minutes": null,
+        "maximum_reading_age_minutes": null
+      },
+      {
+        "source_code": "openaq",
+        "minimum_ingestion_lag_minutes": "175.6171",
+        "maximum_ingestion_lag_minutes": "431.1785",
+        "maximum_reading_age_minutes": "1613.5950"
+      },
+      {
+        "source_code": "openaq_hours",
+        "minimum_ingestion_lag_minutes": "288.0067",
+        "maximum_ingestion_lag_minutes": "87496.7076",
+        "maximum_reading_age_minutes": "89078.5950"
+      }
+    ],
+    "unique_model_grid_points": 6,
+    "status": "passed",
+    "completed_at_utc": "2026-11-29T05:09:06.110393+00:00",
+    "interpretation": "All stored model-run values match originals; this does not verify historical API publication time. Weather grid values are modelled, not station measurements. Pollution/weather timestamp alignment has not been performed or assumed."
+  }
+}

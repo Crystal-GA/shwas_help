@@ -1,0 +1,11 @@
+{
+  "requested_stations": 35,
+  "requested_feeds": 271,
+  "already_current_feeds": 132,
+  "new_hours": 3878,
+  "unchanged_hours": 8853,
+  "successful_feeds": 139,
+  "catchup_pending": 0,
+  "failures": [],
+  "supplemental_catchup_completed": true
+}

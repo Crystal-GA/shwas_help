@@ -1,0 +1,5387 @@
+{
+  "policy_id": 2,
+  "policy_sha256": "a4b1d81e3125f867f372c102535245cb1e8b3d98da33656dd0c1fe4cbf86d933",
+  "input_sha256": "e1a971b544c1fcbe79fb7fe0935eb66f852e5d095984b55401bd1eaf8c5732b6",
+  "raw_count_unchanged": 455029,
+  "stations": 35,
+  "feeds": 271,
+  "grid_rows": 565848,
+  "recorded": 455014,
+  "inserted": 0,
+  "updated": 0,
+  "unchanged": 565848,
+  "native_strict": 384453,
+  "mass_strict": 147166,
+  "mass_conversion_pending": 284754,
+  "flags": {
+    "missing_hour": 110834,
+    "partial_hour": 63829,
+    "pm_size_inconsistency": 64,
+    "outside_or_overlapping_requested_boundary": 3,
+    "suspect_flatline_12h": 7760
+  },
+  "sensors": [
+    {
+      "location_id": 6945,
+      "station": "Kurla, Mumbai - MPCB",
+      "parameter": "pm25",
+      "sensor_id": 1,
+      "upstream_sensor_id": 12235834,
+      "grid_hours": 2088,
+      "recorded": 1677,
+      "missing": 411,
+      "native_strict": 1554,
+      "mass_strict": 1554,
+      "flags": {
+        "missing_hour": 411,
+        "partial_hour": 123,
+        "pm_size_inconsistency": 1
+      }
+    },
+    {
+      "location_id": 3409482,
+      "station": "Bandra Kurla Complex, Mumbai - MPCB",
+      "parameter": "pm25",
+      "sensor_id": 2,
+      "upstream_sensor_id": 12238375,
+      "grid_hours": 2088,
+      "recorded": 1710,
+      "missing": 378,
+      "native_strict": 1429,
+      "mass_strict": 1429,
+      "flags": {
+        "outside_or_overlapping_requested_boundary": 2,
+        "partial_hour": 281,
+        "missing_hour": 378
+      }
+    },
+    {
+      "location_id": 3409482,
+      "station": "Bandra Kurla Complex, Mumbai - MPCB",
+      "parameter": "pm10",
+      "sensor_id": 3,
+      "upstream_sensor_id": 12238374,
+      "grid_hours": 2088,
+      "recorded": 1704,
+      "missing": 384,
+      "native_strict": 1425,
+      "mass_strict": 1425,
+      "flags": {
+        "partial_hour": 279,
+        "missing_hour": 384,
+        "outside_or_overlapping_requested_boundary": 1
+      }
+    },
+    {
+      "location_id": 3409482,
+      "station": "Bandra Kurla Complex, Mumbai - MPCB",
+      "parameter": "co",
+      "sensor_id": 4,
+      "upstream_sensor_id": 12238370,
+      "grid_hours": 2088,
+      "recorded": 1565,
+      "missing": 523,
+      "native_strict": 1307,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 258,
+        "missing_hour": 523
+      }
+    },
+    {
+      "location_id": 3409482,
+      "station": "Bandra Kurla Complex, Mumbai - MPCB",
+      "parameter": "no",
+      "sensor_id": 5,
+      "upstream_sensor_id": 12238371,
+      "grid_hours": 2088,
+      "recorded": 1591,
+      "missing": 497,
+      "native_strict": 1267,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 324,
+        "missing_hour": 497,
+        "suspect_flatline_12h": 1
+      }
+    },
+    {
+      "location_id": 3409482,
+      "station": "Bandra Kurla Complex, Mumbai - MPCB",
+      "parameter": "no2",
+      "sensor_id": 6,
+      "upstream_sensor_id": 12238372,
+      "grid_hours": 2088,
+      "recorded": 1632,
+      "missing": 456,
+      "native_strict": 1309,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 323,
+        "missing_hour": 456
+      }
+    },
+    {
+      "location_id": 3409482,
+      "station": "Bandra Kurla Complex, Mumbai - MPCB",
+      "parameter": "nox",
+      "sensor_id": 7,
+      "upstream_sensor_id": 14341573,
+      "grid_hours": 2088,
+      "recorded": 1642,
+      "missing": 446,
+      "native_strict": 1382,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 260,
+        "missing_hour": 446
+      }
+    },
+    {
+      "location_id": 3409482,
+      "station": "Bandra Kurla Complex, Mumbai - MPCB",
+      "parameter": "o3",
+      "sensor_id": 8,
+      "upstream_sensor_id": 12238373,
+      "grid_hours": 2088,
+      "recorded": 1665,
+      "missing": 423,
+      "native_strict": 1396,
+      "mass_strict": 1396,
+      "flags": {
+        "partial_hour": 269,
+        "missing_hour": 423
+      }
+    },
+    {
+      "location_id": 3409482,
+      "station": "Bandra Kurla Complex, Mumbai - MPCB",
+      "parameter": "so2",
+      "sensor_id": 9,
+      "upstream_sensor_id": 12238377,
+      "grid_hours": 2088,
+      "recorded": 1718,
+      "missing": 370,
+      "native_strict": 1449,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 269,
+        "missing_hour": 370
+      }
+    },
+    {
+      "location_id": 6927,
+      "station": "Colaba, Mumbai - MPCB",
+      "parameter": "co",
+      "sensor_id": 10,
+      "upstream_sensor_id": 12235921,
+      "grid_hours": 2088,
+      "recorded": 387,
+      "missing": 1701,
+      "native_strict": 329,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 1701,
+        "partial_hour": 58
+      }
+    },
+    {
+      "location_id": 6927,
+      "station": "Colaba, Mumbai - MPCB",
+      "parameter": "no",
+      "sensor_id": 11,
+      "upstream_sensor_id": 12235922,
+      "grid_hours": 2088,
+      "recorded": 1110,
+      "missing": 978,
+      "native_strict": 497,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 978,
+        "partial_hour": 145,
+        "suspect_flatline_12h": 532
+      }
+    },
+    {
+      "location_id": 6927,
+      "station": "Colaba, Mumbai - MPCB",
+      "parameter": "no2",
+      "sensor_id": 12,
+      "upstream_sensor_id": 12235923,
+      "grid_hours": 2088,
+      "recorded": 1110,
+      "missing": 978,
+      "native_strict": 376,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 978,
+        "partial_hour": 145,
+        "suspect_flatline_12h": 661
+      }
+    },
+    {
+      "location_id": 6927,
+      "station": "Colaba, Mumbai - MPCB",
+      "parameter": "nox",
+      "sensor_id": 13,
+      "upstream_sensor_id": 14341960,
+      "grid_hours": 2088,
+      "recorded": 1110,
+      "missing": 978,
+      "native_strict": 785,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 978,
+        "partial_hour": 145,
+        "suspect_flatline_12h": 213
+      }
+    },
+    {
+      "location_id": 6927,
+      "station": "Colaba, Mumbai - MPCB",
+      "parameter": "o3",
+      "sensor_id": 14,
+      "upstream_sensor_id": 12235924,
+      "grid_hours": 2088,
+      "recorded": 388,
+      "missing": 1700,
+      "native_strict": 326,
+      "mass_strict": 326,
+      "flags": {
+        "missing_hour": 1700,
+        "partial_hour": 62
+      }
+    },
+    {
+      "location_id": 6927,
+      "station": "Colaba, Mumbai - MPCB",
+      "parameter": "pm10",
+      "sensor_id": 15,
+      "upstream_sensor_id": 12235925,
+      "grid_hours": 2088,
+      "recorded": 1107,
+      "missing": 981,
+      "native_strict": 977,
+      "mass_strict": 977,
+      "flags": {
+        "missing_hour": 981,
+        "partial_hour": 130
+      }
+    },
+    {
+      "location_id": 6927,
+      "station": "Colaba, Mumbai - MPCB",
+      "parameter": "pm25",
+      "sensor_id": 16,
+      "upstream_sensor_id": 12235926,
+      "grid_hours": 2088,
+      "recorded": 1107,
+      "missing": 981,
+      "native_strict": 995,
+      "mass_strict": 995,
+      "flags": {
+        "missing_hour": 981,
+        "partial_hour": 112
+      }
+    },
+    {
+      "location_id": 6927,
+      "station": "Colaba, Mumbai - MPCB",
+      "parameter": "so2",
+      "sensor_id": 17,
+      "upstream_sensor_id": 12235928,
+      "grid_hours": 2088,
+      "recorded": 1075,
+      "missing": 1013,
+      "native_strict": 942,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 1013,
+        "partial_hour": 128,
+        "suspect_flatline_12h": 6
+      }
+    },
+    {
+      "location_id": 6943,
+      "station": "Mahape, Navi Mumbai - MPCB",
+      "parameter": "co",
+      "sensor_id": 18,
+      "upstream_sensor_id": 12235900,
+      "grid_hours": 2088,
+      "recorded": 297,
+      "missing": 1791,
+      "native_strict": 254,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 8,
+        "missing_hour": 1791,
+        "suspect_flatline_12h": 36
+      }
+    },
+    {
+      "location_id": 6943,
+      "station": "Mahape, Navi Mumbai - MPCB",
+      "parameter": "no",
+      "sensor_id": 19,
+      "upstream_sensor_id": 12235901,
+      "grid_hours": 2088,
+      "recorded": 1766,
+      "missing": 322,
+      "native_strict": 1522,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 244,
+        "missing_hour": 322
+      }
+    },
+    {
+      "location_id": 6943,
+      "station": "Mahape, Navi Mumbai - MPCB",
+      "parameter": "no2",
+      "sensor_id": 20,
+      "upstream_sensor_id": 12235902,
+      "grid_hours": 2088,
+      "recorded": 1766,
+      "missing": 322,
+      "native_strict": 1522,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 244,
+        "missing_hour": 322
+      }
+    },
+    {
+      "location_id": 6943,
+      "station": "Mahape, Navi Mumbai - MPCB",
+      "parameter": "nox",
+      "sensor_id": 21,
+      "upstream_sensor_id": 14340937,
+      "grid_hours": 2088,
+      "recorded": 1766,
+      "missing": 322,
+      "native_strict": 1522,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 244,
+        "missing_hour": 322
+      }
+    },
+    {
+      "location_id": 6943,
+      "station": "Mahape, Navi Mumbai - MPCB",
+      "parameter": "o3",
+      "sensor_id": 22,
+      "upstream_sensor_id": 12235903,
+      "grid_hours": 2088,
+      "recorded": 1764,
+      "missing": 324,
+      "native_strict": 1493,
+      "mass_strict": 1493,
+      "flags": {
+        "partial_hour": 271,
+        "missing_hour": 324
+      }
+    },
+    {
+      "location_id": 6943,
+      "station": "Mahape, Navi Mumbai - MPCB",
+      "parameter": "pm10",
+      "sensor_id": 23,
+      "upstream_sensor_id": 12235904,
+      "grid_hours": 2088,
+      "recorded": 1705,
+      "missing": 383,
+      "native_strict": 1469,
+      "mass_strict": 1469,
+      "flags": {
+        "partial_hour": 236,
+        "missing_hour": 383
+      }
+    },
+    {
+      "location_id": 6943,
+      "station": "Mahape, Navi Mumbai - MPCB",
+      "parameter": "pm25",
+      "sensor_id": 24,
+      "upstream_sensor_id": 12235905,
+      "grid_hours": 2088,
+      "recorded": 1727,
+      "missing": 361,
+      "native_strict": 1414,
+      "mass_strict": 1414,
+      "flags": {
+        "partial_hour": 313,
+        "missing_hour": 361
+      }
+    },
+    {
+      "location_id": 6943,
+      "station": "Mahape, Navi Mumbai - MPCB",
+      "parameter": "so2",
+      "sensor_id": 25,
+      "upstream_sensor_id": 12235907,
+      "grid_hours": 2088,
+      "recorded": 1765,
+      "missing": 323,
+      "native_strict": 1468,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 297,
+        "missing_hour": 323
+      }
+    },
+    {
+      "location_id": 6945,
+      "station": "Kurla, Mumbai - MPCB",
+      "parameter": "co",
+      "sensor_id": 26,
+      "upstream_sensor_id": 12235829,
+      "grid_hours": 2088,
+      "recorded": 1314,
+      "missing": 774,
+      "native_strict": 105,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 280,
+        "suspect_flatline_12h": 1182,
+        "missing_hour": 774
+      }
+    },
+    {
+      "location_id": 6945,
+      "station": "Kurla, Mumbai - MPCB",
+      "parameter": "no",
+      "sensor_id": 27,
+      "upstream_sensor_id": 12235830,
+      "grid_hours": 2088,
+      "recorded": 1887,
+      "missing": 201,
+      "native_strict": 1176,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 259,
+        "suspect_flatline_12h": 512,
+        "missing_hour": 201
+      }
+    },
+    {
+      "location_id": 6945,
+      "station": "Kurla, Mumbai - MPCB",
+      "parameter": "no2",
+      "sensor_id": 28,
+      "upstream_sensor_id": 12235831,
+      "grid_hours": 2088,
+      "recorded": 1887,
+      "missing": 201,
+      "native_strict": 1592,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 259,
+        "missing_hour": 201,
+        "suspect_flatline_12h": 44
+      }
+    },
+    {
+      "location_id": 6945,
+      "station": "Kurla, Mumbai - MPCB",
+      "parameter": "nox",
+      "sensor_id": 29,
+      "upstream_sensor_id": 14340922,
+      "grid_hours": 2088,
+      "recorded": 1887,
+      "missing": 201,
+      "native_strict": 1591,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 259,
+        "missing_hour": 201,
+        "suspect_flatline_12h": 45
+      }
+    },
+    {
+      "location_id": 6945,
+      "station": "Kurla, Mumbai - MPCB",
+      "parameter": "o3",
+      "sensor_id": 30,
+      "upstream_sensor_id": 12235832,
+      "grid_hours": 2088,
+      "recorded": 1887,
+      "missing": 201,
+      "native_strict": 1446,
+      "mass_strict": 1446,
+      "flags": {
+        "partial_hour": 441,
+        "missing_hour": 201
+      }
+    },
+    {
+      "location_id": 6945,
+      "station": "Kurla, Mumbai - MPCB",
+      "parameter": "pm10",
+      "sensor_id": 31,
+      "upstream_sensor_id": 12235833,
+      "grid_hours": 2088,
+      "recorded": 1386,
+      "missing": 702,
+      "native_strict": 1142,
+      "mass_strict": 1142,
+      "flags": {
+        "missing_hour": 702,
+        "partial_hour": 244,
+        "pm_size_inconsistency": 1
+      }
+    },
+    {
+      "location_id": 6945,
+      "station": "Kurla, Mumbai - MPCB",
+      "parameter": "so2",
+      "sensor_id": 32,
+      "upstream_sensor_id": 12289836,
+      "grid_hours": 2088,
+      "recorded": 1887,
+      "missing": 201,
+      "native_strict": 1352,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 365,
+        "missing_hour": 201,
+        "suspect_flatline_12h": 226
+      }
+    },
+    {
+      "location_id": 6948,
+      "station": "Chhatrapati Shivaji Intl. Airport (T2), Mumbai - MPCB",
+      "parameter": "no",
+      "sensor_id": 33,
+      "upstream_sensor_id": 12235856,
+      "grid_hours": 2088,
+      "recorded": 938,
+      "missing": 1150,
+      "native_strict": 787,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 151,
+        "missing_hour": 1150
+      }
+    },
+    {
+      "location_id": 6948,
+      "station": "Chhatrapati Shivaji Intl. Airport (T2), Mumbai - MPCB",
+      "parameter": "no2",
+      "sensor_id": 34,
+      "upstream_sensor_id": 12235857,
+      "grid_hours": 2088,
+      "recorded": 938,
+      "missing": 1150,
+      "native_strict": 789,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 149,
+        "missing_hour": 1150
+      }
+    },
+    {
+      "location_id": 6948,
+      "station": "Chhatrapati Shivaji Intl. Airport (T2), Mumbai - MPCB",
+      "parameter": "nox",
+      "sensor_id": 35,
+      "upstream_sensor_id": 14340928,
+      "grid_hours": 2088,
+      "recorded": 937,
+      "missing": 1151,
+      "native_strict": 787,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 150,
+        "missing_hour": 1151
+      }
+    },
+    {
+      "location_id": 6948,
+      "station": "Chhatrapati Shivaji Intl. Airport (T2), Mumbai - MPCB",
+      "parameter": "pm10",
+      "sensor_id": 36,
+      "upstream_sensor_id": 12235859,
+      "grid_hours": 2088,
+      "recorded": 924,
+      "missing": 1164,
+      "native_strict": 908,
+      "mass_strict": 908,
+      "flags": {
+        "missing_hour": 1164,
+        "partial_hour": 16
+      }
+    },
+    {
+      "location_id": 6948,
+      "station": "Chhatrapati Shivaji Intl. Airport (T2), Mumbai - MPCB",
+      "parameter": "pm25",
+      "sensor_id": 37,
+      "upstream_sensor_id": 12235860,
+      "grid_hours": 2088,
+      "recorded": 924,
+      "missing": 1164,
+      "native_strict": 880,
+      "mass_strict": 880,
+      "flags": {
+        "partial_hour": 44,
+        "missing_hour": 1164
+      }
+    },
+    {
+      "location_id": 6948,
+      "station": "Chhatrapati Shivaji Intl. Airport (T2), Mumbai - MPCB",
+      "parameter": "so2",
+      "sensor_id": 38,
+      "upstream_sensor_id": 12235862,
+      "grid_hours": 2088,
+      "recorded": 938,
+      "missing": 1150,
+      "native_strict": 862,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 76,
+        "missing_hour": 1150
+      }
+    },
+    {
+      "location_id": 6956,
+      "station": "Powai, Mumbai - MPCB",
+      "parameter": "no",
+      "sensor_id": 39,
+      "upstream_sensor_id": 12235892,
+      "grid_hours": 2088,
+      "recorded": 1562,
+      "missing": 526,
+      "native_strict": 1460,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 526,
+        "partial_hour": 102
+      }
+    },
+    {
+      "location_id": 6956,
+      "station": "Powai, Mumbai - MPCB",
+      "parameter": "no2",
+      "sensor_id": 40,
+      "upstream_sensor_id": 12235893,
+      "grid_hours": 2088,
+      "recorded": 1050,
+      "missing": 1038,
+      "native_strict": 995,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 1038,
+        "partial_hour": 55
+      }
+    },
+    {
+      "location_id": 6956,
+      "station": "Powai, Mumbai - MPCB",
+      "parameter": "nox",
+      "sensor_id": 41,
+      "upstream_sensor_id": 14340934,
+      "grid_hours": 2088,
+      "recorded": 1562,
+      "missing": 526,
+      "native_strict": 1460,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 526,
+        "partial_hour": 102
+      }
+    },
+    {
+      "location_id": 6956,
+      "station": "Powai, Mumbai - MPCB",
+      "parameter": "o3",
+      "sensor_id": 42,
+      "upstream_sensor_id": 12235894,
+      "grid_hours": 2088,
+      "recorded": 187,
+      "missing": 1901,
+      "native_strict": 150,
+      "mass_strict": 150,
+      "flags": {
+        "missing_hour": 1901,
+        "partial_hour": 29,
+        "suspect_flatline_12h": 11
+      }
+    },
+    {
+      "location_id": 6956,
+      "station": "Powai, Mumbai - MPCB",
+      "parameter": "pm10",
+      "sensor_id": 43,
+      "upstream_sensor_id": 12235895,
+      "grid_hours": 2088,
+      "recorded": 1132,
+      "missing": 956,
+      "native_strict": 974,
+      "mass_strict": 974,
+      "flags": {
+        "partial_hour": 158,
+        "missing_hour": 956,
+        "pm_size_inconsistency": 2
+      }
+    },
+    {
+      "location_id": 6956,
+      "station": "Powai, Mumbai - MPCB",
+      "parameter": "pm25",
+      "sensor_id": 44,
+      "upstream_sensor_id": 12235896,
+      "grid_hours": 2088,
+      "recorded": 1132,
+      "missing": 956,
+      "native_strict": 973,
+      "mass_strict": 973,
+      "flags": {
+        "partial_hour": 157,
+        "missing_hour": 956,
+        "pm_size_inconsistency": 2
+      }
+    },
+    {
+      "location_id": 6956,
+      "station": "Powai, Mumbai - MPCB",
+      "parameter": "so2",
+      "sensor_id": 45,
+      "upstream_sensor_id": 12235898,
+      "grid_hours": 2088,
+      "recorded": 1538,
+      "missing": 550,
+      "native_strict": 1433,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 550,
+        "partial_hour": 105
+      }
+    },
+    {
+      "location_id": 6959,
+      "station": "Siddharth Nagar-Worli, Mumbai - IITM",
+      "parameter": "co",
+      "sensor_id": 46,
+      "upstream_sensor_id": 12236430,
+      "grid_hours": 2088,
+      "recorded": 1719,
+      "missing": 369,
+      "native_strict": 1124,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 369,
+        "partial_hour": 257,
+        "suspect_flatline_12h": 384
+      }
+    },
+    {
+      "location_id": 6959,
+      "station": "Siddharth Nagar-Worli, Mumbai - IITM",
+      "parameter": "no",
+      "sensor_id": 47,
+      "upstream_sensor_id": 12236431,
+      "grid_hours": 2088,
+      "recorded": 1694,
+      "missing": 394,
+      "native_strict": 1487,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 394,
+        "partial_hour": 207
+      }
+    },
+    {
+      "location_id": 6959,
+      "station": "Siddharth Nagar-Worli, Mumbai - IITM",
+      "parameter": "no2",
+      "sensor_id": 48,
+      "upstream_sensor_id": 12236432,
+      "grid_hours": 2088,
+      "recorded": 1696,
+      "missing": 392,
+      "native_strict": 1473,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 392,
+        "partial_hour": 223
+      }
+    },
+    {
+      "location_id": 6959,
+      "station": "Siddharth Nagar-Worli, Mumbai - IITM",
+      "parameter": "nox",
+      "sensor_id": 49,
+      "upstream_sensor_id": 14342065,
+      "grid_hours": 2088,
+      "recorded": 1709,
+      "missing": 379,
+      "native_strict": 1529,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 379,
+        "partial_hour": 180
+      }
+    },
+    {
+      "location_id": 6959,
+      "station": "Siddharth Nagar-Worli, Mumbai - IITM",
+      "parameter": "o3",
+      "sensor_id": 50,
+      "upstream_sensor_id": 12236433,
+      "grid_hours": 2088,
+      "recorded": 1714,
+      "missing": 374,
+      "native_strict": 1449,
+      "mass_strict": 1449,
+      "flags": {
+        "missing_hour": 374,
+        "partial_hour": 265
+      }
+    },
+    {
+      "location_id": 6959,
+      "station": "Siddharth Nagar-Worli, Mumbai - IITM",
+      "parameter": "pm10",
+      "sensor_id": 51,
+      "upstream_sensor_id": 12236434,
+      "grid_hours": 2088,
+      "recorded": 1687,
+      "missing": 401,
+      "native_strict": 1487,
+      "mass_strict": 1487,
+      "flags": {
+        "missing_hour": 401,
+        "partial_hour": 200
+      }
+    },
+    {
+      "location_id": 6959,
+      "station": "Siddharth Nagar-Worli, Mumbai - IITM",
+      "parameter": "pm25",
+      "sensor_id": 52,
+      "upstream_sensor_id": 12236435,
+      "grid_hours": 2088,
+      "recorded": 1747,
+      "missing": 341,
+      "native_strict": 1549,
+      "mass_strict": 1549,
+      "flags": {
+        "missing_hour": 341,
+        "partial_hour": 198
+      }
+    },
+    {
+      "location_id": 6965,
+      "station": "Borivali East, Mumbai - MPCB",
+      "parameter": "co",
+      "sensor_id": 53,
+      "upstream_sensor_id": 12252653,
+      "grid_hours": 2088,
+      "recorded": 1471,
+      "missing": 617,
+      "native_strict": 1212,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 259,
+        "missing_hour": 617
+      }
+    },
+    {
+      "location_id": 6965,
+      "station": "Borivali East, Mumbai - MPCB",
+      "parameter": "no",
+      "sensor_id": 54,
+      "upstream_sensor_id": 12252654,
+      "grid_hours": 2088,
+      "recorded": 1505,
+      "missing": 583,
+      "native_strict": 401,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 218,
+        "suspect_flatline_12h": 1004,
+        "missing_hour": 583
+      }
+    },
+    {
+      "location_id": 6965,
+      "station": "Borivali East, Mumbai - MPCB",
+      "parameter": "no2",
+      "sensor_id": 55,
+      "upstream_sensor_id": 12252655,
+      "grid_hours": 2088,
+      "recorded": 1505,
+      "missing": 583,
+      "native_strict": 182,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 219,
+        "suspect_flatline_12h": 1268,
+        "missing_hour": 583
+      }
+    },
+    {
+      "location_id": 6965,
+      "station": "Borivali East, Mumbai - MPCB",
+      "parameter": "nox",
+      "sensor_id": 56,
+      "upstream_sensor_id": 14341949,
+      "grid_hours": 2088,
+      "recorded": 1505,
+      "missing": 583,
+      "native_strict": 837,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 218,
+        "suspect_flatline_12h": 494,
+        "missing_hour": 583
+      }
+    },
+    {
+      "location_id": 6965,
+      "station": "Borivali East, Mumbai - MPCB",
+      "parameter": "pm10",
+      "sensor_id": 57,
+      "upstream_sensor_id": 12252657,
+      "grid_hours": 2088,
+      "recorded": 1461,
+      "missing": 627,
+      "native_strict": 1239,
+      "mass_strict": 1239,
+      "flags": {
+        "partial_hour": 222,
+        "missing_hour": 627
+      }
+    },
+    {
+      "location_id": 6965,
+      "station": "Borivali East, Mumbai - MPCB",
+      "parameter": "pm25",
+      "sensor_id": 58,
+      "upstream_sensor_id": 12252658,
+      "grid_hours": 2088,
+      "recorded": 1479,
+      "missing": 609,
+      "native_strict": 1336,
+      "mass_strict": 1336,
+      "flags": {
+        "partial_hour": 143,
+        "missing_hour": 609
+      }
+    },
+    {
+      "location_id": 6965,
+      "station": "Borivali East, Mumbai - MPCB",
+      "parameter": "so2",
+      "sensor_id": 59,
+      "upstream_sensor_id": 12252660,
+      "grid_hours": 2088,
+      "recorded": 1487,
+      "missing": 601,
+      "native_strict": 1253,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 234,
+        "missing_hour": 601
+      }
+    },
+    {
+      "location_id": 6967,
+      "station": "Sion, Mumbai - MPCB",
+      "parameter": "co",
+      "sensor_id": 60,
+      "upstream_sensor_id": 12243925,
+      "grid_hours": 2088,
+      "recorded": 1740,
+      "missing": 348,
+      "native_strict": 1601,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 348,
+        "partial_hour": 117,
+        "suspect_flatline_12h": 22
+      }
+    },
+    {
+      "location_id": 6967,
+      "station": "Sion, Mumbai - MPCB",
+      "parameter": "no",
+      "sensor_id": 61,
+      "upstream_sensor_id": 12243926,
+      "grid_hours": 2088,
+      "recorded": 1529,
+      "missing": 559,
+      "native_strict": 1425,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 559,
+        "partial_hour": 104
+      }
+    },
+    {
+      "location_id": 6967,
+      "station": "Sion, Mumbai - MPCB",
+      "parameter": "no2",
+      "sensor_id": 62,
+      "upstream_sensor_id": 12243927,
+      "grid_hours": 2088,
+      "recorded": 1529,
+      "missing": 559,
+      "native_strict": 1160,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 559,
+        "partial_hour": 104,
+        "suspect_flatline_12h": 296
+      }
+    },
+    {
+      "location_id": 6967,
+      "station": "Sion, Mumbai - MPCB",
+      "parameter": "nox",
+      "sensor_id": 63,
+      "upstream_sensor_id": 14340938,
+      "grid_hours": 2088,
+      "recorded": 1529,
+      "missing": 559,
+      "native_strict": 1410,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 559,
+        "partial_hour": 104,
+        "suspect_flatline_12h": 15
+      }
+    },
+    {
+      "location_id": 6967,
+      "station": "Sion, Mumbai - MPCB",
+      "parameter": "pm10",
+      "sensor_id": 64,
+      "upstream_sensor_id": 12243929,
+      "grid_hours": 2088,
+      "recorded": 1545,
+      "missing": 543,
+      "native_strict": 1400,
+      "mass_strict": 1400,
+      "flags": {
+        "missing_hour": 543,
+        "partial_hour": 145,
+        "suspect_flatline_12h": 1
+      }
+    },
+    {
+      "location_id": 6967,
+      "station": "Sion, Mumbai - MPCB",
+      "parameter": "pm25",
+      "sensor_id": 65,
+      "upstream_sensor_id": 12243930,
+      "grid_hours": 2088,
+      "recorded": 1545,
+      "missing": 543,
+      "native_strict": 1399,
+      "mass_strict": 1399,
+      "flags": {
+        "partial_hour": 146,
+        "missing_hour": 543,
+        "suspect_flatline_12h": 1
+      }
+    },
+    {
+      "location_id": 6967,
+      "station": "Sion, Mumbai - MPCB",
+      "parameter": "so2",
+      "sensor_id": 66,
+      "upstream_sensor_id": 12243932,
+      "grid_hours": 2088,
+      "recorded": 1551,
+      "missing": 537,
+      "native_strict": 1444,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 537,
+        "partial_hour": 107
+      }
+    },
+    {
+      "location_id": 7752,
+      "station": "Khadakpada, Kalyan - MPCB",
+      "parameter": "no",
+      "sensor_id": 67,
+      "upstream_sensor_id": 12235918,
+      "grid_hours": 2088,
+      "recorded": 1529,
+      "missing": 559,
+      "native_strict": 1389,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 559,
+        "partial_hour": 135,
+        "suspect_flatline_12h": 5
+      }
+    },
+    {
+      "location_id": 7752,
+      "station": "Khadakpada, Kalyan - MPCB",
+      "parameter": "no2",
+      "sensor_id": 68,
+      "upstream_sensor_id": 12235919,
+      "grid_hours": 2088,
+      "recorded": 1529,
+      "missing": 559,
+      "native_strict": 1385,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 559,
+        "partial_hour": 135,
+        "suspect_flatline_12h": 9
+      }
+    },
+    {
+      "location_id": 7752,
+      "station": "Khadakpada, Kalyan - MPCB",
+      "parameter": "nox",
+      "sensor_id": 69,
+      "upstream_sensor_id": 14341957,
+      "grid_hours": 2088,
+      "recorded": 1529,
+      "missing": 559,
+      "native_strict": 1386,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 559,
+        "partial_hour": 135,
+        "suspect_flatline_12h": 9
+      }
+    },
+    {
+      "location_id": 7752,
+      "station": "Khadakpada, Kalyan - MPCB",
+      "parameter": "o3",
+      "sensor_id": 70,
+      "upstream_sensor_id": 12244842,
+      "grid_hours": 2088,
+      "recorded": 1534,
+      "missing": 554,
+      "native_strict": 1391,
+      "mass_strict": 1391,
+      "flags": {
+        "missing_hour": 554,
+        "partial_hour": 143
+      }
+    },
+    {
+      "location_id": 7752,
+      "station": "Khadakpada, Kalyan - MPCB",
+      "parameter": "pm10",
+      "sensor_id": 71,
+      "upstream_sensor_id": 12244843,
+      "grid_hours": 2088,
+      "recorded": 1497,
+      "missing": 591,
+      "native_strict": 1355,
+      "mass_strict": 1355,
+      "flags": {
+        "missing_hour": 591,
+        "partial_hour": 142
+      }
+    },
+    {
+      "location_id": 7752,
+      "station": "Khadakpada, Kalyan - MPCB",
+      "parameter": "pm25",
+      "sensor_id": 72,
+      "upstream_sensor_id": 12235920,
+      "grid_hours": 2088,
+      "recorded": 1492,
+      "missing": 596,
+      "native_strict": 1351,
+      "mass_strict": 1351,
+      "flags": {
+        "missing_hour": 596,
+        "partial_hour": 141
+      }
+    },
+    {
+      "location_id": 7752,
+      "station": "Khadakpada, Kalyan - MPCB",
+      "parameter": "so2",
+      "sensor_id": 73,
+      "upstream_sensor_id": 12244845,
+      "grid_hours": 2088,
+      "recorded": 322,
+      "missing": 1766,
+      "native_strict": 0,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 1766,
+        "partial_hour": 322
+      }
+    },
+    {
+      "location_id": 11606,
+      "station": "Borivali East, Mumbai - IITM",
+      "parameter": "co",
+      "sensor_id": 74,
+      "upstream_sensor_id": 12236413,
+      "grid_hours": 2088,
+      "recorded": 1919,
+      "missing": 169,
+      "native_strict": 1680,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 239,
+        "missing_hour": 169
+      }
+    },
+    {
+      "location_id": 11606,
+      "station": "Borivali East, Mumbai - IITM",
+      "parameter": "no",
+      "sensor_id": 75,
+      "upstream_sensor_id": 12236414,
+      "grid_hours": 2088,
+      "recorded": 1821,
+      "missing": 267,
+      "native_strict": 1676,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 145,
+        "missing_hour": 267
+      }
+    },
+    {
+      "location_id": 11606,
+      "station": "Borivali East, Mumbai - IITM",
+      "parameter": "no2",
+      "sensor_id": 76,
+      "upstream_sensor_id": 12236415,
+      "grid_hours": 2088,
+      "recorded": 1821,
+      "missing": 267,
+      "native_strict": 1676,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 145,
+        "missing_hour": 267
+      }
+    },
+    {
+      "location_id": 11606,
+      "station": "Borivali East, Mumbai - IITM",
+      "parameter": "nox",
+      "sensor_id": 77,
+      "upstream_sensor_id": 14341020,
+      "grid_hours": 2088,
+      "recorded": 1821,
+      "missing": 267,
+      "native_strict": 1694,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 267,
+        "partial_hour": 127
+      }
+    },
+    {
+      "location_id": 11606,
+      "station": "Borivali East, Mumbai - IITM",
+      "parameter": "o3",
+      "sensor_id": 78,
+      "upstream_sensor_id": 12236416,
+      "grid_hours": 2088,
+      "recorded": 1644,
+      "missing": 444,
+      "native_strict": 1439,
+      "mass_strict": 1439,
+      "flags": {
+        "partial_hour": 205,
+        "missing_hour": 444
+      }
+    },
+    {
+      "location_id": 11606,
+      "station": "Borivali East, Mumbai - IITM",
+      "parameter": "pm10",
+      "sensor_id": 79,
+      "upstream_sensor_id": 12236417,
+      "grid_hours": 2088,
+      "recorded": 1864,
+      "missing": 224,
+      "native_strict": 1704,
+      "mass_strict": 1704,
+      "flags": {
+        "partial_hour": 160,
+        "missing_hour": 224
+      }
+    },
+    {
+      "location_id": 11606,
+      "station": "Borivali East, Mumbai - IITM",
+      "parameter": "pm25",
+      "sensor_id": 80,
+      "upstream_sensor_id": 12236418,
+      "grid_hours": 2088,
+      "recorded": 1899,
+      "missing": 189,
+      "native_strict": 1740,
+      "mass_strict": 1740,
+      "flags": {
+        "partial_hour": 159,
+        "missing_hour": 189
+      }
+    },
+    {
+      "location_id": 11611,
+      "station": "Malad West, Mumbai - IITM",
+      "parameter": "co",
+      "sensor_id": 81,
+      "upstream_sensor_id": 12236421,
+      "grid_hours": 2088,
+      "recorded": 1933,
+      "missing": 155,
+      "native_strict": 1719,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 214,
+        "missing_hour": 155
+      }
+    },
+    {
+      "location_id": 11611,
+      "station": "Malad West, Mumbai - IITM",
+      "parameter": "no",
+      "sensor_id": 82,
+      "upstream_sensor_id": 12236422,
+      "grid_hours": 2088,
+      "recorded": 1847,
+      "missing": 241,
+      "native_strict": 1668,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 179,
+        "missing_hour": 241
+      }
+    },
+    {
+      "location_id": 11611,
+      "station": "Malad West, Mumbai - IITM",
+      "parameter": "no2",
+      "sensor_id": 83,
+      "upstream_sensor_id": 12236423,
+      "grid_hours": 2088,
+      "recorded": 1851,
+      "missing": 237,
+      "native_strict": 1658,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 193,
+        "missing_hour": 237
+      }
+    },
+    {
+      "location_id": 11611,
+      "station": "Malad West, Mumbai - IITM",
+      "parameter": "nox",
+      "sensor_id": 84,
+      "upstream_sensor_id": 14341021,
+      "grid_hours": 2088,
+      "recorded": 1848,
+      "missing": 240,
+      "native_strict": 1712,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 240,
+        "partial_hour": 136
+      }
+    },
+    {
+      "location_id": 11611,
+      "station": "Malad West, Mumbai - IITM",
+      "parameter": "o3",
+      "sensor_id": 85,
+      "upstream_sensor_id": 12236424,
+      "grid_hours": 2088,
+      "recorded": 1922,
+      "missing": 166,
+      "native_strict": 1695,
+      "mass_strict": 1695,
+      "flags": {
+        "partial_hour": 227,
+        "missing_hour": 166
+      }
+    },
+    {
+      "location_id": 11611,
+      "station": "Malad West, Mumbai - IITM",
+      "parameter": "pm10",
+      "sensor_id": 86,
+      "upstream_sensor_id": 12236425,
+      "grid_hours": 2088,
+      "recorded": 1910,
+      "missing": 178,
+      "native_strict": 1745,
+      "mass_strict": 1745,
+      "flags": {
+        "missing_hour": 178,
+        "partial_hour": 165
+      }
+    },
+    {
+      "location_id": 11611,
+      "station": "Malad West, Mumbai - IITM",
+      "parameter": "pm25",
+      "sensor_id": 87,
+      "upstream_sensor_id": 12236426,
+      "grid_hours": 2088,
+      "recorded": 1903,
+      "missing": 185,
+      "native_strict": 1726,
+      "mass_strict": 1726,
+      "flags": {
+        "partial_hour": 177,
+        "missing_hour": 185
+      }
+    },
+    {
+      "location_id": 11611,
+      "station": "Malad West, Mumbai - IITM",
+      "parameter": "so2",
+      "sensor_id": 88,
+      "upstream_sensor_id": 12236428,
+      "grid_hours": 2088,
+      "recorded": 1869,
+      "missing": 219,
+      "native_strict": 1629,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 240,
+        "missing_hour": 219
+      }
+    },
+    {
+      "location_id": 12024,
+      "station": "Chakala-Andheri East, Mumbai - IITM",
+      "parameter": "co",
+      "sensor_id": 89,
+      "upstream_sensor_id": 12236406,
+      "grid_hours": 2088,
+      "recorded": 1897,
+      "missing": 191,
+      "native_strict": 1726,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 171,
+        "missing_hour": 191
+      }
+    },
+    {
+      "location_id": 12024,
+      "station": "Chakala-Andheri East, Mumbai - IITM",
+      "parameter": "no",
+      "sensor_id": 90,
+      "upstream_sensor_id": 12236407,
+      "grid_hours": 2088,
+      "recorded": 1826,
+      "missing": 262,
+      "native_strict": 1665,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 161,
+        "missing_hour": 262
+      }
+    },
+    {
+      "location_id": 12024,
+      "station": "Chakala-Andheri East, Mumbai - IITM",
+      "parameter": "no2",
+      "sensor_id": 91,
+      "upstream_sensor_id": 12236408,
+      "grid_hours": 2088,
+      "recorded": 1826,
+      "missing": 262,
+      "native_strict": 1664,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 162,
+        "missing_hour": 262
+      }
+    },
+    {
+      "location_id": 12024,
+      "station": "Chakala-Andheri East, Mumbai - IITM",
+      "parameter": "nox",
+      "sensor_id": 92,
+      "upstream_sensor_id": 14341017,
+      "grid_hours": 2088,
+      "recorded": 1828,
+      "missing": 260,
+      "native_strict": 1688,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 140,
+        "missing_hour": 260
+      }
+    },
+    {
+      "location_id": 12024,
+      "station": "Chakala-Andheri East, Mumbai - IITM",
+      "parameter": "o3",
+      "sensor_id": 93,
+      "upstream_sensor_id": 12236409,
+      "grid_hours": 2088,
+      "recorded": 1892,
+      "missing": 196,
+      "native_strict": 1719,
+      "mass_strict": 1719,
+      "flags": {
+        "partial_hour": 173,
+        "missing_hour": 196
+      }
+    },
+    {
+      "location_id": 12024,
+      "station": "Chakala-Andheri East, Mumbai - IITM",
+      "parameter": "pm10",
+      "sensor_id": 94,
+      "upstream_sensor_id": 12442195,
+      "grid_hours": 2088,
+      "recorded": 1872,
+      "missing": 216,
+      "native_strict": 1687,
+      "mass_strict": 1687,
+      "flags": {
+        "partial_hour": 185,
+        "missing_hour": 216
+      }
+    },
+    {
+      "location_id": 12024,
+      "station": "Chakala-Andheri East, Mumbai - IITM",
+      "parameter": "pm25",
+      "sensor_id": 95,
+      "upstream_sensor_id": 12442196,
+      "grid_hours": 2088,
+      "recorded": 1868,
+      "missing": 220,
+      "native_strict": 1676,
+      "mass_strict": 1676,
+      "flags": {
+        "partial_hour": 192,
+        "missing_hour": 220
+      }
+    },
+    {
+      "location_id": 12024,
+      "station": "Chakala-Andheri East, Mumbai - IITM",
+      "parameter": "so2",
+      "sensor_id": 96,
+      "upstream_sensor_id": 12236411,
+      "grid_hours": 2088,
+      "recorded": 1843,
+      "missing": 245,
+      "native_strict": 1479,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 364,
+        "missing_hour": 245
+      }
+    },
+    {
+      "location_id": 12039,
+      "station": "Khindipada-Bhandup West, Mumbai - IITM",
+      "parameter": "co",
+      "sensor_id": 97,
+      "upstream_sensor_id": 12236389,
+      "grid_hours": 2088,
+      "recorded": 1909,
+      "missing": 179,
+      "native_strict": 1751,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 158,
+        "missing_hour": 179
+      }
+    },
+    {
+      "location_id": 12039,
+      "station": "Khindipada-Bhandup West, Mumbai - IITM",
+      "parameter": "no",
+      "sensor_id": 98,
+      "upstream_sensor_id": 12236390,
+      "grid_hours": 2088,
+      "recorded": 1856,
+      "missing": 232,
+      "native_strict": 1691,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 165,
+        "missing_hour": 232
+      }
+    },
+    {
+      "location_id": 12039,
+      "station": "Khindipada-Bhandup West, Mumbai - IITM",
+      "parameter": "no2",
+      "sensor_id": 99,
+      "upstream_sensor_id": 12236391,
+      "grid_hours": 2088,
+      "recorded": 1851,
+      "missing": 237,
+      "native_strict": 1677,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 174,
+        "missing_hour": 237
+      }
+    },
+    {
+      "location_id": 12039,
+      "station": "Khindipada-Bhandup West, Mumbai - IITM",
+      "parameter": "nox",
+      "sensor_id": 100,
+      "upstream_sensor_id": 14342056,
+      "grid_hours": 2088,
+      "recorded": 1856,
+      "missing": 232,
+      "native_strict": 1691,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 165,
+        "missing_hour": 232
+      }
+    },
+    {
+      "location_id": 12039,
+      "station": "Khindipada-Bhandup West, Mumbai - IITM",
+      "parameter": "o3",
+      "sensor_id": 101,
+      "upstream_sensor_id": 12236392,
+      "grid_hours": 2088,
+      "recorded": 1865,
+      "missing": 223,
+      "native_strict": 1660,
+      "mass_strict": 1660,
+      "flags": {
+        "partial_hour": 205,
+        "missing_hour": 223
+      }
+    },
+    {
+      "location_id": 12039,
+      "station": "Khindipada-Bhandup West, Mumbai - IITM",
+      "parameter": "pm10",
+      "sensor_id": 102,
+      "upstream_sensor_id": 12236393,
+      "grid_hours": 2088,
+      "recorded": 1888,
+      "missing": 200,
+      "native_strict": 1713,
+      "mass_strict": 1713,
+      "flags": {
+        "partial_hour": 175,
+        "missing_hour": 200
+      }
+    },
+    {
+      "location_id": 12039,
+      "station": "Khindipada-Bhandup West, Mumbai - IITM",
+      "parameter": "pm25",
+      "sensor_id": 103,
+      "upstream_sensor_id": 12236394,
+      "grid_hours": 2088,
+      "recorded": 1850,
+      "missing": 238,
+      "native_strict": 1665,
+      "mass_strict": 1665,
+      "flags": {
+        "partial_hour": 185,
+        "missing_hour": 238
+      }
+    },
+    {
+      "location_id": 12039,
+      "station": "Khindipada-Bhandup West, Mumbai - IITM",
+      "parameter": "so2",
+      "sensor_id": 104,
+      "upstream_sensor_id": 12236396,
+      "grid_hours": 2088,
+      "recorded": 1850,
+      "missing": 238,
+      "native_strict": 1638,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 212,
+        "missing_hour": 238
+      }
+    },
+    {
+      "location_id": 12040,
+      "station": "Mulund West, Mumbai - MPCB",
+      "parameter": "co",
+      "sensor_id": 105,
+      "upstream_sensor_id": 12236476,
+      "grid_hours": 2088,
+      "recorded": 145,
+      "missing": 1943,
+      "native_strict": 8,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 1943,
+        "partial_hour": 137
+      }
+    },
+    {
+      "location_id": 12040,
+      "station": "Mulund West, Mumbai - MPCB",
+      "parameter": "no",
+      "sensor_id": 106,
+      "upstream_sensor_id": 12236477,
+      "grid_hours": 2088,
+      "recorded": 1788,
+      "missing": 300,
+      "native_strict": 360,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 1428,
+        "missing_hour": 300
+      }
+    },
+    {
+      "location_id": 12040,
+      "station": "Mulund West, Mumbai - MPCB",
+      "parameter": "no2",
+      "sensor_id": 107,
+      "upstream_sensor_id": 12236478,
+      "grid_hours": 2088,
+      "recorded": 1788,
+      "missing": 300,
+      "native_strict": 360,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 1428,
+        "missing_hour": 300
+      }
+    },
+    {
+      "location_id": 12040,
+      "station": "Mulund West, Mumbai - MPCB",
+      "parameter": "nox",
+      "sensor_id": 108,
+      "upstream_sensor_id": 14342082,
+      "grid_hours": 2088,
+      "recorded": 1788,
+      "missing": 300,
+      "native_strict": 360,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 1428,
+        "missing_hour": 300
+      }
+    },
+    {
+      "location_id": 12040,
+      "station": "Mulund West, Mumbai - MPCB",
+      "parameter": "pm10",
+      "sensor_id": 109,
+      "upstream_sensor_id": 12236480,
+      "grid_hours": 2088,
+      "recorded": 962,
+      "missing": 1126,
+      "native_strict": 13,
+      "mass_strict": 13,
+      "flags": {
+        "missing_hour": 1126,
+        "partial_hour": 949,
+        "pm_size_inconsistency": 1
+      }
+    },
+    {
+      "location_id": 12040,
+      "station": "Mulund West, Mumbai - MPCB",
+      "parameter": "pm25",
+      "sensor_id": 110,
+      "upstream_sensor_id": 12236481,
+      "grid_hours": 2088,
+      "recorded": 1797,
+      "missing": 291,
+      "native_strict": 1671,
+      "mass_strict": 1671,
+      "flags": {
+        "partial_hour": 126,
+        "missing_hour": 291,
+        "pm_size_inconsistency": 1
+      }
+    },
+    {
+      "location_id": 12040,
+      "station": "Mulund West, Mumbai - MPCB",
+      "parameter": "so2",
+      "sensor_id": 111,
+      "upstream_sensor_id": 12236483,
+      "grid_hours": 2088,
+      "recorded": 458,
+      "missing": 1630,
+      "native_strict": 8,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 1630,
+        "partial_hour": 450
+      }
+    },
+    {
+      "location_id": 3409322,
+      "station": "Pimpleshwar Mandir, Thane - MPCB",
+      "parameter": "co",
+      "sensor_id": 112,
+      "upstream_sensor_id": 12235639,
+      "grid_hours": 2088,
+      "recorded": 1696,
+      "missing": 392,
+      "native_strict": 1271,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 230,
+        "missing_hour": 392,
+        "suspect_flatline_12h": 206
+      }
+    },
+    {
+      "location_id": 3409322,
+      "station": "Pimpleshwar Mandir, Thane - MPCB",
+      "parameter": "no",
+      "sensor_id": 113,
+      "upstream_sensor_id": 12235640,
+      "grid_hours": 2088,
+      "recorded": 1524,
+      "missing": 564,
+      "native_strict": 1248,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 276,
+        "missing_hour": 564
+      }
+    },
+    {
+      "location_id": 3409322,
+      "station": "Pimpleshwar Mandir, Thane - MPCB",
+      "parameter": "no2",
+      "sensor_id": 114,
+      "upstream_sensor_id": 12235641,
+      "grid_hours": 2088,
+      "recorded": 1533,
+      "missing": 555,
+      "native_strict": 1351,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 182,
+        "missing_hour": 555
+      }
+    },
+    {
+      "location_id": 3409322,
+      "station": "Pimpleshwar Mandir, Thane - MPCB",
+      "parameter": "nox",
+      "sensor_id": 115,
+      "upstream_sensor_id": 14341878,
+      "grid_hours": 2088,
+      "recorded": 1535,
+      "missing": 553,
+      "native_strict": 1353,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 182,
+        "missing_hour": 553
+      }
+    },
+    {
+      "location_id": 3409322,
+      "station": "Pimpleshwar Mandir, Thane - MPCB",
+      "parameter": "o3",
+      "sensor_id": 116,
+      "upstream_sensor_id": 12235642,
+      "grid_hours": 2088,
+      "recorded": 1601,
+      "missing": 487,
+      "native_strict": 1393,
+      "mass_strict": 1393,
+      "flags": {
+        "partial_hour": 208,
+        "missing_hour": 487
+      }
+    },
+    {
+      "location_id": 3409322,
+      "station": "Pimpleshwar Mandir, Thane - MPCB",
+      "parameter": "pm10",
+      "sensor_id": 117,
+      "upstream_sensor_id": 12235643,
+      "grid_hours": 2088,
+      "recorded": 1602,
+      "missing": 486,
+      "native_strict": 1351,
+      "mass_strict": 1351,
+      "flags": {
+        "partial_hour": 250,
+        "missing_hour": 486,
+        "pm_size_inconsistency": 2
+      }
+    },
+    {
+      "location_id": 3409322,
+      "station": "Pimpleshwar Mandir, Thane - MPCB",
+      "parameter": "pm25",
+      "sensor_id": 118,
+      "upstream_sensor_id": 12235644,
+      "grid_hours": 2088,
+      "recorded": 1315,
+      "missing": 773,
+      "native_strict": 1033,
+      "mass_strict": 1033,
+      "flags": {
+        "missing_hour": 773,
+        "partial_hour": 282,
+        "pm_size_inconsistency": 2
+      }
+    },
+    {
+      "location_id": 3409322,
+      "station": "Pimpleshwar Mandir, Thane - MPCB",
+      "parameter": "so2",
+      "sensor_id": 119,
+      "upstream_sensor_id": 12235646,
+      "grid_hours": 2088,
+      "recorded": 1728,
+      "missing": 360,
+      "native_strict": 1370,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 358,
+        "missing_hour": 360
+      }
+    },
+    {
+      "location_id": 3409323,
+      "station": "Worli, Mumbai - MPCB",
+      "parameter": "co",
+      "sensor_id": 120,
+      "upstream_sensor_id": 12235909,
+      "grid_hours": 2088,
+      "recorded": 1830,
+      "missing": 258,
+      "native_strict": 1618,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 212,
+        "missing_hour": 258
+      }
+    },
+    {
+      "location_id": 3409323,
+      "station": "Worli, Mumbai - MPCB",
+      "parameter": "no",
+      "sensor_id": 121,
+      "upstream_sensor_id": 12235910,
+      "grid_hours": 2088,
+      "recorded": 1775,
+      "missing": 313,
+      "native_strict": 1529,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 246,
+        "missing_hour": 313
+      }
+    },
+    {
+      "location_id": 3409323,
+      "station": "Worli, Mumbai - MPCB",
+      "parameter": "no2",
+      "sensor_id": 122,
+      "upstream_sensor_id": 12235911,
+      "grid_hours": 2088,
+      "recorded": 1779,
+      "missing": 309,
+      "native_strict": 1544,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 235,
+        "missing_hour": 309
+      }
+    },
+    {
+      "location_id": 3409323,
+      "station": "Worli, Mumbai - MPCB",
+      "parameter": "nox",
+      "sensor_id": 123,
+      "upstream_sensor_id": 14341954,
+      "grid_hours": 2088,
+      "recorded": 1779,
+      "missing": 309,
+      "native_strict": 1556,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 223,
+        "missing_hour": 309
+      }
+    },
+    {
+      "location_id": 3409323,
+      "station": "Worli, Mumbai - MPCB",
+      "parameter": "o3",
+      "sensor_id": 124,
+      "upstream_sensor_id": 12235912,
+      "grid_hours": 2088,
+      "recorded": 1816,
+      "missing": 272,
+      "native_strict": 1521,
+      "mass_strict": 1521,
+      "flags": {
+        "partial_hour": 295,
+        "missing_hour": 272
+      }
+    },
+    {
+      "location_id": 3409323,
+      "station": "Worli, Mumbai - MPCB",
+      "parameter": "pm10",
+      "sensor_id": 125,
+      "upstream_sensor_id": 12235913,
+      "grid_hours": 2088,
+      "recorded": 1708,
+      "missing": 380,
+      "native_strict": 1521,
+      "mass_strict": 1521,
+      "flags": {
+        "missing_hour": 380,
+        "partial_hour": 185,
+        "pm_size_inconsistency": 2
+      }
+    },
+    {
+      "location_id": 3409323,
+      "station": "Worli, Mumbai - MPCB",
+      "parameter": "pm25",
+      "sensor_id": 126,
+      "upstream_sensor_id": 12235914,
+      "grid_hours": 2088,
+      "recorded": 1740,
+      "missing": 348,
+      "native_strict": 1500,
+      "mass_strict": 1500,
+      "flags": {
+        "missing_hour": 348,
+        "partial_hour": 240,
+        "pm_size_inconsistency": 2
+      }
+    },
+    {
+      "location_id": 3409323,
+      "station": "Worli, Mumbai - MPCB",
+      "parameter": "so2",
+      "sensor_id": 127,
+      "upstream_sensor_id": 12235916,
+      "grid_hours": 2088,
+      "recorded": 1692,
+      "missing": 396,
+      "native_strict": 1395,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 297,
+        "missing_hour": 396
+      }
+    },
+    {
+      "location_id": 3409329,
+      "station": "Deonar, Mumbai - IITM",
+      "parameter": "co",
+      "sensor_id": 128,
+      "upstream_sensor_id": 12236380,
+      "grid_hours": 2088,
+      "recorded": 1894,
+      "missing": 194,
+      "native_strict": 1660,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 234,
+        "missing_hour": 194
+      }
+    },
+    {
+      "location_id": 3409329,
+      "station": "Deonar, Mumbai - IITM",
+      "parameter": "no",
+      "sensor_id": 129,
+      "upstream_sensor_id": 12236381,
+      "grid_hours": 2088,
+      "recorded": 1845,
+      "missing": 243,
+      "native_strict": 1575,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 270,
+        "missing_hour": 243
+      }
+    },
+    {
+      "location_id": 3409329,
+      "station": "Deonar, Mumbai - IITM",
+      "parameter": "no2",
+      "sensor_id": 130,
+      "upstream_sensor_id": 12236382,
+      "grid_hours": 2088,
+      "recorded": 1858,
+      "missing": 230,
+      "native_strict": 1603,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 255,
+        "missing_hour": 230
+      }
+    },
+    {
+      "location_id": 3409329,
+      "station": "Deonar, Mumbai - IITM",
+      "parameter": "nox",
+      "sensor_id": 131,
+      "upstream_sensor_id": 14341011,
+      "grid_hours": 2088,
+      "recorded": 1846,
+      "missing": 242,
+      "native_strict": 1719,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 127,
+        "missing_hour": 242
+      }
+    },
+    {
+      "location_id": 3409329,
+      "station": "Deonar, Mumbai - IITM",
+      "parameter": "o3",
+      "sensor_id": 132,
+      "upstream_sensor_id": 12236383,
+      "grid_hours": 2088,
+      "recorded": 1811,
+      "missing": 277,
+      "native_strict": 1521,
+      "mass_strict": 1521,
+      "flags": {
+        "partial_hour": 290,
+        "missing_hour": 277
+      }
+    },
+    {
+      "location_id": 3409329,
+      "station": "Deonar, Mumbai - IITM",
+      "parameter": "pm10",
+      "sensor_id": 133,
+      "upstream_sensor_id": 12236384,
+      "grid_hours": 2088,
+      "recorded": 1879,
+      "missing": 209,
+      "native_strict": 1698,
+      "mass_strict": 1698,
+      "flags": {
+        "partial_hour": 181,
+        "missing_hour": 209
+      }
+    },
+    {
+      "location_id": 3409329,
+      "station": "Deonar, Mumbai - IITM",
+      "parameter": "pm25",
+      "sensor_id": 134,
+      "upstream_sensor_id": 12236385,
+      "grid_hours": 2088,
+      "recorded": 1809,
+      "missing": 279,
+      "native_strict": 1612,
+      "mass_strict": 1612,
+      "flags": {
+        "partial_hour": 197,
+        "missing_hour": 279
+      }
+    },
+    {
+      "location_id": 3409329,
+      "station": "Deonar, Mumbai - IITM",
+      "parameter": "so2",
+      "sensor_id": 135,
+      "upstream_sensor_id": 12236387,
+      "grid_hours": 2088,
+      "recorded": 1887,
+      "missing": 201,
+      "native_strict": 1648,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 239,
+        "missing_hour": 201
+      }
+    },
+    {
+      "location_id": 3409469,
+      "station": "Kasarvadavali, Thane - MPCB",
+      "parameter": "co",
+      "sensor_id": 136,
+      "upstream_sensor_id": 12238253,
+      "grid_hours": 2088,
+      "recorded": 1895,
+      "missing": 193,
+      "native_strict": 1734,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 161,
+        "missing_hour": 193
+      }
+    },
+    {
+      "location_id": 3409469,
+      "station": "Kasarvadavali, Thane - MPCB",
+      "parameter": "no",
+      "sensor_id": 137,
+      "upstream_sensor_id": 12238254,
+      "grid_hours": 2088,
+      "recorded": 1536,
+      "missing": 552,
+      "native_strict": 1158,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 552,
+        "partial_hour": 378
+      }
+    },
+    {
+      "location_id": 3409469,
+      "station": "Kasarvadavali, Thane - MPCB",
+      "parameter": "no2",
+      "sensor_id": 138,
+      "upstream_sensor_id": 12238255,
+      "grid_hours": 2088,
+      "recorded": 1641,
+      "missing": 447,
+      "native_strict": 1481,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 447,
+        "partial_hour": 160
+      }
+    },
+    {
+      "location_id": 3409469,
+      "station": "Kasarvadavali, Thane - MPCB",
+      "parameter": "nox",
+      "sensor_id": 139,
+      "upstream_sensor_id": 14341537,
+      "grid_hours": 2088,
+      "recorded": 1642,
+      "missing": 446,
+      "native_strict": 1481,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 446,
+        "partial_hour": 161
+      }
+    },
+    {
+      "location_id": 3409469,
+      "station": "Kasarvadavali, Thane - MPCB",
+      "parameter": "o3",
+      "sensor_id": 140,
+      "upstream_sensor_id": 12238256,
+      "grid_hours": 2088,
+      "recorded": 1860,
+      "missing": 228,
+      "native_strict": 1682,
+      "mass_strict": 1682,
+      "flags": {
+        "partial_hour": 178,
+        "missing_hour": 228
+      }
+    },
+    {
+      "location_id": 3409469,
+      "station": "Kasarvadavali, Thane - MPCB",
+      "parameter": "pm10",
+      "sensor_id": 141,
+      "upstream_sensor_id": 12238257,
+      "grid_hours": 2088,
+      "recorded": 1880,
+      "missing": 208,
+      "native_strict": 1688,
+      "mass_strict": 1688,
+      "flags": {
+        "partial_hour": 186,
+        "missing_hour": 208,
+        "suspect_flatline_12h": 10
+      }
+    },
+    {
+      "location_id": 3409469,
+      "station": "Kasarvadavali, Thane - MPCB",
+      "parameter": "pm25",
+      "sensor_id": 142,
+      "upstream_sensor_id": 12238258,
+      "grid_hours": 2088,
+      "recorded": 1849,
+      "missing": 239,
+      "native_strict": 1663,
+      "mass_strict": 1663,
+      "flags": {
+        "partial_hour": 186,
+        "missing_hour": 239
+      }
+    },
+    {
+      "location_id": 3409469,
+      "station": "Kasarvadavali, Thane - MPCB",
+      "parameter": "so2",
+      "sensor_id": 143,
+      "upstream_sensor_id": 12238260,
+      "grid_hours": 2088,
+      "recorded": 1832,
+      "missing": 256,
+      "native_strict": 1659,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 256,
+        "partial_hour": 173
+      }
+    },
+    {
+      "location_id": 3409471,
+      "station": "Sector-2E Kalamboli, Navi Mumbai - MPCB",
+      "parameter": "co",
+      "sensor_id": 144,
+      "upstream_sensor_id": 12238271,
+      "grid_hours": 2088,
+      "recorded": 1787,
+      "missing": 301,
+      "native_strict": 1515,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 272,
+        "missing_hour": 301
+      }
+    },
+    {
+      "location_id": 3409471,
+      "station": "Sector-2E Kalamboli, Navi Mumbai - MPCB",
+      "parameter": "no",
+      "sensor_id": 145,
+      "upstream_sensor_id": 12238272,
+      "grid_hours": 2088,
+      "recorded": 1785,
+      "missing": 303,
+      "native_strict": 1512,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 273,
+        "missing_hour": 303
+      }
+    },
+    {
+      "location_id": 3409471,
+      "station": "Sector-2E Kalamboli, Navi Mumbai - MPCB",
+      "parameter": "no2",
+      "sensor_id": 146,
+      "upstream_sensor_id": 12238273,
+      "grid_hours": 2088,
+      "recorded": 1768,
+      "missing": 320,
+      "native_strict": 1482,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 286,
+        "missing_hour": 320
+      }
+    },
+    {
+      "location_id": 3409471,
+      "station": "Sector-2E Kalamboli, Navi Mumbai - MPCB",
+      "parameter": "nox",
+      "sensor_id": 147,
+      "upstream_sensor_id": 14341543,
+      "grid_hours": 2088,
+      "recorded": 1785,
+      "missing": 303,
+      "native_strict": 1517,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 268,
+        "missing_hour": 303
+      }
+    },
+    {
+      "location_id": 3409471,
+      "station": "Sector-2E Kalamboli, Navi Mumbai - MPCB",
+      "parameter": "o3",
+      "sensor_id": 148,
+      "upstream_sensor_id": 12238274,
+      "grid_hours": 2088,
+      "recorded": 1742,
+      "missing": 346,
+      "native_strict": 1470,
+      "mass_strict": 1470,
+      "flags": {
+        "partial_hour": 272,
+        "missing_hour": 346
+      }
+    },
+    {
+      "location_id": 3409471,
+      "station": "Sector-2E Kalamboli, Navi Mumbai - MPCB",
+      "parameter": "pm10",
+      "sensor_id": 149,
+      "upstream_sensor_id": 12238275,
+      "grid_hours": 2088,
+      "recorded": 1848,
+      "missing": 240,
+      "native_strict": 1519,
+      "mass_strict": 1519,
+      "flags": {
+        "partial_hour": 329,
+        "missing_hour": 240,
+        "pm_size_inconsistency": 13
+      }
+    },
+    {
+      "location_id": 3409471,
+      "station": "Sector-2E Kalamboli, Navi Mumbai - MPCB",
+      "parameter": "pm25",
+      "sensor_id": 150,
+      "upstream_sensor_id": 12238276,
+      "grid_hours": 2088,
+      "recorded": 1843,
+      "missing": 245,
+      "native_strict": 1502,
+      "mass_strict": 1502,
+      "flags": {
+        "partial_hour": 341,
+        "missing_hour": 245,
+        "pm_size_inconsistency": 13
+      }
+    },
+    {
+      "location_id": 3409471,
+      "station": "Sector-2E Kalamboli, Navi Mumbai - MPCB",
+      "parameter": "so2",
+      "sensor_id": 151,
+      "upstream_sensor_id": 12238278,
+      "grid_hours": 2088,
+      "recorded": 1849,
+      "missing": 239,
+      "native_strict": 1562,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 287,
+        "missing_hour": 239
+      }
+    },
+    {
+      "location_id": 3409472,
+      "station": "Upvan Fort, Thane - MPCB",
+      "parameter": "co",
+      "sensor_id": 152,
+      "upstream_sensor_id": 12238280,
+      "grid_hours": 2088,
+      "recorded": 1617,
+      "missing": 471,
+      "native_strict": 1367,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 250,
+        "missing_hour": 471
+      }
+    },
+    {
+      "location_id": 3409472,
+      "station": "Upvan Fort, Thane - MPCB",
+      "parameter": "no",
+      "sensor_id": 153,
+      "upstream_sensor_id": 12238281,
+      "grid_hours": 2088,
+      "recorded": 1580,
+      "missing": 508,
+      "native_strict": 1146,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 434,
+        "missing_hour": 508
+      }
+    },
+    {
+      "location_id": 3409472,
+      "station": "Upvan Fort, Thane - MPCB",
+      "parameter": "no2",
+      "sensor_id": 154,
+      "upstream_sensor_id": 12238282,
+      "grid_hours": 2088,
+      "recorded": 1689,
+      "missing": 399,
+      "native_strict": 1460,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 229,
+        "missing_hour": 399
+      }
+    },
+    {
+      "location_id": 3409472,
+      "station": "Upvan Fort, Thane - MPCB",
+      "parameter": "nox",
+      "sensor_id": 155,
+      "upstream_sensor_id": 14341546,
+      "grid_hours": 2088,
+      "recorded": 1695,
+      "missing": 393,
+      "native_strict": 1481,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 213,
+        "missing_hour": 393,
+        "suspect_flatline_12h": 1
+      }
+    },
+    {
+      "location_id": 3409472,
+      "station": "Upvan Fort, Thane - MPCB",
+      "parameter": "o3",
+      "sensor_id": 156,
+      "upstream_sensor_id": 12238283,
+      "grid_hours": 2088,
+      "recorded": 1695,
+      "missing": 393,
+      "native_strict": 1483,
+      "mass_strict": 1483,
+      "flags": {
+        "partial_hour": 212,
+        "missing_hour": 393
+      }
+    },
+    {
+      "location_id": 3409472,
+      "station": "Upvan Fort, Thane - MPCB",
+      "parameter": "pm10",
+      "sensor_id": 157,
+      "upstream_sensor_id": 12238284,
+      "grid_hours": 2088,
+      "recorded": 1743,
+      "missing": 345,
+      "native_strict": 1515,
+      "mass_strict": 1515,
+      "flags": {
+        "partial_hour": 228,
+        "missing_hour": 345
+      }
+    },
+    {
+      "location_id": 3409472,
+      "station": "Upvan Fort, Thane - MPCB",
+      "parameter": "pm25",
+      "sensor_id": 158,
+      "upstream_sensor_id": 12238285,
+      "grid_hours": 2088,
+      "recorded": 1757,
+      "missing": 331,
+      "native_strict": 1528,
+      "mass_strict": 1528,
+      "flags": {
+        "partial_hour": 229,
+        "missing_hour": 331
+      }
+    },
+    {
+      "location_id": 3409472,
+      "station": "Upvan Fort, Thane - MPCB",
+      "parameter": "so2",
+      "sensor_id": 159,
+      "upstream_sensor_id": 12238287,
+      "grid_hours": 2088,
+      "recorded": 1727,
+      "missing": 361,
+      "native_strict": 1433,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 294,
+        "missing_hour": 361
+      }
+    },
+    {
+      "location_id": 3409475,
+      "station": "Tondare-Taloja, Navi Mumbai - MPCB",
+      "parameter": "co",
+      "sensor_id": 160,
+      "upstream_sensor_id": 12238307,
+      "grid_hours": 2088,
+      "recorded": 1823,
+      "missing": 265,
+      "native_strict": 1687,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 265,
+        "partial_hour": 136
+      }
+    },
+    {
+      "location_id": 3409475,
+      "station": "Tondare-Taloja, Navi Mumbai - MPCB",
+      "parameter": "no",
+      "sensor_id": 161,
+      "upstream_sensor_id": 12238308,
+      "grid_hours": 2088,
+      "recorded": 1736,
+      "missing": 352,
+      "native_strict": 1381,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 352,
+        "partial_hour": 143,
+        "suspect_flatline_12h": 234
+      }
+    },
+    {
+      "location_id": 3409475,
+      "station": "Tondare-Taloja, Navi Mumbai - MPCB",
+      "parameter": "no2",
+      "sensor_id": 162,
+      "upstream_sensor_id": 12238309,
+      "grid_hours": 2088,
+      "recorded": 1660,
+      "missing": 428,
+      "native_strict": 1491,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 428,
+        "partial_hour": 169
+      }
+    },
+    {
+      "location_id": 3409475,
+      "station": "Tondare-Taloja, Navi Mumbai - MPCB",
+      "parameter": "nox",
+      "sensor_id": 163,
+      "upstream_sensor_id": 14341552,
+      "grid_hours": 2088,
+      "recorded": 1736,
+      "missing": 352,
+      "native_strict": 1579,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 352,
+        "partial_hour": 145,
+        "suspect_flatline_12h": 13
+      }
+    },
+    {
+      "location_id": 3409475,
+      "station": "Tondare-Taloja, Navi Mumbai - MPCB",
+      "parameter": "o3",
+      "sensor_id": 164,
+      "upstream_sensor_id": 12238310,
+      "grid_hours": 2088,
+      "recorded": 1744,
+      "missing": 344,
+      "native_strict": 1534,
+      "mass_strict": 1534,
+      "flags": {
+        "missing_hour": 344,
+        "partial_hour": 210
+      }
+    },
+    {
+      "location_id": 3409475,
+      "station": "Tondare-Taloja, Navi Mumbai - MPCB",
+      "parameter": "pm10",
+      "sensor_id": 165,
+      "upstream_sensor_id": 12238311,
+      "grid_hours": 2088,
+      "recorded": 1742,
+      "missing": 346,
+      "native_strict": 1541,
+      "mass_strict": 1541,
+      "flags": {
+        "missing_hour": 346,
+        "partial_hour": 201
+      }
+    },
+    {
+      "location_id": 3409475,
+      "station": "Tondare-Taloja, Navi Mumbai - MPCB",
+      "parameter": "pm25",
+      "sensor_id": 166,
+      "upstream_sensor_id": 12238312,
+      "grid_hours": 2088,
+      "recorded": 1753,
+      "missing": 335,
+      "native_strict": 1485,
+      "mass_strict": 1485,
+      "flags": {
+        "missing_hour": 335,
+        "partial_hour": 216,
+        "suspect_flatline_12h": 57
+      }
+    },
+    {
+      "location_id": 3409475,
+      "station": "Tondare-Taloja, Navi Mumbai - MPCB",
+      "parameter": "so2",
+      "sensor_id": 167,
+      "upstream_sensor_id": 12238314,
+      "grid_hours": 2088,
+      "recorded": 1770,
+      "missing": 318,
+      "native_strict": 1508,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 318,
+        "partial_hour": 262
+      }
+    },
+    {
+      "location_id": 3409476,
+      "station": "CBD Belapur, Belapur - MPCB",
+      "parameter": "co",
+      "sensor_id": 168,
+      "upstream_sensor_id": 12238316,
+      "grid_hours": 2088,
+      "recorded": 1896,
+      "missing": 192,
+      "native_strict": 1717,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 179,
+        "missing_hour": 192
+      }
+    },
+    {
+      "location_id": 3409476,
+      "station": "CBD Belapur, Belapur - MPCB",
+      "parameter": "no",
+      "sensor_id": 169,
+      "upstream_sensor_id": 12238317,
+      "grid_hours": 2088,
+      "recorded": 1880,
+      "missing": 208,
+      "native_strict": 1679,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 201,
+        "missing_hour": 208
+      }
+    },
+    {
+      "location_id": 3409476,
+      "station": "CBD Belapur, Belapur - MPCB",
+      "parameter": "no2",
+      "sensor_id": 170,
+      "upstream_sensor_id": 12238318,
+      "grid_hours": 2088,
+      "recorded": 1911,
+      "missing": 177,
+      "native_strict": 1741,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 170,
+        "missing_hour": 177
+      }
+    },
+    {
+      "location_id": 3409476,
+      "station": "CBD Belapur, Belapur - MPCB",
+      "parameter": "nox",
+      "sensor_id": 171,
+      "upstream_sensor_id": 14341555,
+      "grid_hours": 2088,
+      "recorded": 1911,
+      "missing": 177,
+      "native_strict": 1741,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 170,
+        "missing_hour": 177
+      }
+    },
+    {
+      "location_id": 3409476,
+      "station": "CBD Belapur, Belapur - MPCB",
+      "parameter": "o3",
+      "sensor_id": 172,
+      "upstream_sensor_id": 12238319,
+      "grid_hours": 2088,
+      "recorded": 1898,
+      "missing": 190,
+      "native_strict": 1726,
+      "mass_strict": 1726,
+      "flags": {
+        "partial_hour": 172,
+        "missing_hour": 190
+      }
+    },
+    {
+      "location_id": 3409476,
+      "station": "CBD Belapur, Belapur - MPCB",
+      "parameter": "pm10",
+      "sensor_id": 173,
+      "upstream_sensor_id": 12238320,
+      "grid_hours": 2088,
+      "recorded": 1913,
+      "missing": 175,
+      "native_strict": 1738,
+      "mass_strict": 1738,
+      "flags": {
+        "partial_hour": 175,
+        "missing_hour": 175
+      }
+    },
+    {
+      "location_id": 3409476,
+      "station": "CBD Belapur, Belapur - MPCB",
+      "parameter": "pm25",
+      "sensor_id": 174,
+      "upstream_sensor_id": 12238321,
+      "grid_hours": 2088,
+      "recorded": 1913,
+      "missing": 175,
+      "native_strict": 1738,
+      "mass_strict": 1738,
+      "flags": {
+        "partial_hour": 175,
+        "missing_hour": 175
+      }
+    },
+    {
+      "location_id": 3409476,
+      "station": "CBD Belapur, Belapur - MPCB",
+      "parameter": "so2",
+      "sensor_id": 175,
+      "upstream_sensor_id": 12238323,
+      "grid_hours": 2088,
+      "recorded": 1868,
+      "missing": 220,
+      "native_strict": 1697,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 171,
+        "missing_hour": 220
+      }
+    },
+    {
+      "location_id": 3409477,
+      "station": "Kopripada-Vashi, Navi Mumbai - MPCB",
+      "parameter": "co",
+      "sensor_id": 176,
+      "upstream_sensor_id": 12238325,
+      "grid_hours": 2088,
+      "recorded": 1740,
+      "missing": 348,
+      "native_strict": 1611,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 129,
+        "missing_hour": 348
+      }
+    },
+    {
+      "location_id": 3409477,
+      "station": "Kopripada-Vashi, Navi Mumbai - MPCB",
+      "parameter": "no",
+      "sensor_id": 177,
+      "upstream_sensor_id": 12238326,
+      "grid_hours": 2088,
+      "recorded": 1695,
+      "missing": 393,
+      "native_strict": 1558,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 137,
+        "missing_hour": 393
+      }
+    },
+    {
+      "location_id": 3409477,
+      "station": "Kopripada-Vashi, Navi Mumbai - MPCB",
+      "parameter": "no2",
+      "sensor_id": 178,
+      "upstream_sensor_id": 12238327,
+      "grid_hours": 2088,
+      "recorded": 1708,
+      "missing": 380,
+      "native_strict": 1566,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 380,
+        "partial_hour": 142
+      }
+    },
+    {
+      "location_id": 3409477,
+      "station": "Kopripada-Vashi, Navi Mumbai - MPCB",
+      "parameter": "nox",
+      "sensor_id": 179,
+      "upstream_sensor_id": 14341558,
+      "grid_hours": 2088,
+      "recorded": 1720,
+      "missing": 368,
+      "native_strict": 1587,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 133,
+        "missing_hour": 368
+      }
+    },
+    {
+      "location_id": 3409477,
+      "station": "Kopripada-Vashi, Navi Mumbai - MPCB",
+      "parameter": "o3",
+      "sensor_id": 180,
+      "upstream_sensor_id": 12238328,
+      "grid_hours": 2088,
+      "recorded": 1511,
+      "missing": 577,
+      "native_strict": 1279,
+      "mass_strict": 1279,
+      "flags": {
+        "partial_hour": 232,
+        "missing_hour": 577
+      }
+    },
+    {
+      "location_id": 3409477,
+      "station": "Kopripada-Vashi, Navi Mumbai - MPCB",
+      "parameter": "pm10",
+      "sensor_id": 181,
+      "upstream_sensor_id": 12238329,
+      "grid_hours": 2088,
+      "recorded": 1683,
+      "missing": 405,
+      "native_strict": 1500,
+      "mass_strict": 1500,
+      "flags": {
+        "partial_hour": 183,
+        "missing_hour": 405
+      }
+    },
+    {
+      "location_id": 3409477,
+      "station": "Kopripada-Vashi, Navi Mumbai - MPCB",
+      "parameter": "pm25",
+      "sensor_id": 182,
+      "upstream_sensor_id": 12238330,
+      "grid_hours": 2088,
+      "recorded": 1715,
+      "missing": 373,
+      "native_strict": 1517,
+      "mass_strict": 1517,
+      "flags": {
+        "partial_hour": 198,
+        "missing_hour": 373
+      }
+    },
+    {
+      "location_id": 3409477,
+      "station": "Kopripada-Vashi, Navi Mumbai - MPCB",
+      "parameter": "so2",
+      "sensor_id": 183,
+      "upstream_sensor_id": 12238332,
+      "grid_hours": 2088,
+      "recorded": 1706,
+      "missing": 382,
+      "native_strict": 1564,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 142,
+        "missing_hour": 382
+      }
+    },
+    {
+      "location_id": 3409478,
+      "station": "Bhayandar West, Mira-Bhayandar - MPCB",
+      "parameter": "co",
+      "sensor_id": 184,
+      "upstream_sensor_id": 12238334,
+      "grid_hours": 2088,
+      "recorded": 1861,
+      "missing": 227,
+      "native_strict": 1575,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 285,
+        "missing_hour": 227,
+        "suspect_flatline_12h": 2
+      }
+    },
+    {
+      "location_id": 3409478,
+      "station": "Bhayandar West, Mira-Bhayandar - MPCB",
+      "parameter": "no",
+      "sensor_id": 185,
+      "upstream_sensor_id": 12238335,
+      "grid_hours": 2088,
+      "recorded": 1858,
+      "missing": 230,
+      "native_strict": 1561,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 297,
+        "missing_hour": 230
+      }
+    },
+    {
+      "location_id": 3409478,
+      "station": "Bhayandar West, Mira-Bhayandar - MPCB",
+      "parameter": "no2",
+      "sensor_id": 186,
+      "upstream_sensor_id": 12238336,
+      "grid_hours": 2088,
+      "recorded": 1867,
+      "missing": 221,
+      "native_strict": 1581,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 286,
+        "missing_hour": 221
+      }
+    },
+    {
+      "location_id": 3409478,
+      "station": "Bhayandar West, Mira-Bhayandar - MPCB",
+      "parameter": "nox",
+      "sensor_id": 187,
+      "upstream_sensor_id": 14341561,
+      "grid_hours": 2088,
+      "recorded": 1866,
+      "missing": 222,
+      "native_strict": 1581,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 285,
+        "missing_hour": 222
+      }
+    },
+    {
+      "location_id": 3409478,
+      "station": "Bhayandar West, Mira-Bhayandar - MPCB",
+      "parameter": "o3",
+      "sensor_id": 188,
+      "upstream_sensor_id": 12238337,
+      "grid_hours": 2088,
+      "recorded": 1722,
+      "missing": 366,
+      "native_strict": 1416,
+      "mass_strict": 1416,
+      "flags": {
+        "partial_hour": 306,
+        "missing_hour": 366
+      }
+    },
+    {
+      "location_id": 3409478,
+      "station": "Bhayandar West, Mira-Bhayandar - MPCB",
+      "parameter": "pm10",
+      "sensor_id": 189,
+      "upstream_sensor_id": 12238338,
+      "grid_hours": 2088,
+      "recorded": 1737,
+      "missing": 351,
+      "native_strict": 1421,
+      "mass_strict": 1421,
+      "flags": {
+        "partial_hour": 316,
+        "missing_hour": 351
+      }
+    },
+    {
+      "location_id": 3409478,
+      "station": "Bhayandar West, Mira-Bhayandar - MPCB",
+      "parameter": "pm25",
+      "sensor_id": 190,
+      "upstream_sensor_id": 12238339,
+      "grid_hours": 2088,
+      "recorded": 1836,
+      "missing": 252,
+      "native_strict": 1496,
+      "mass_strict": 1496,
+      "flags": {
+        "partial_hour": 340,
+        "missing_hour": 252
+      }
+    },
+    {
+      "location_id": 3409478,
+      "station": "Bhayandar West, Mira-Bhayandar - MPCB",
+      "parameter": "so2",
+      "sensor_id": 191,
+      "upstream_sensor_id": 12238341,
+      "grid_hours": 2088,
+      "recorded": 1841,
+      "missing": 247,
+      "native_strict": 1548,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 293,
+        "missing_hour": 247
+      }
+    },
+    {
+      "location_id": 3409479,
+      "station": "Mindspace-Malad West, Mumbai - MPCB",
+      "parameter": "co",
+      "sensor_id": 192,
+      "upstream_sensor_id": 12238343,
+      "grid_hours": 2088,
+      "recorded": 1700,
+      "missing": 388,
+      "native_strict": 1100,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 388,
+        "partial_hour": 599,
+        "suspect_flatline_12h": 13
+      }
+    },
+    {
+      "location_id": 3409479,
+      "station": "Mindspace-Malad West, Mumbai - MPCB",
+      "parameter": "no",
+      "sensor_id": 193,
+      "upstream_sensor_id": 12238344,
+      "grid_hours": 2088,
+      "recorded": 1681,
+      "missing": 407,
+      "native_strict": 1087,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 407,
+        "partial_hour": 594
+      }
+    },
+    {
+      "location_id": 3409479,
+      "station": "Mindspace-Malad West, Mumbai - MPCB",
+      "parameter": "no2",
+      "sensor_id": 194,
+      "upstream_sensor_id": 12238345,
+      "grid_hours": 2088,
+      "recorded": 1689,
+      "missing": 399,
+      "native_strict": 1094,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 399,
+        "partial_hour": 595
+      }
+    },
+    {
+      "location_id": 3409479,
+      "station": "Mindspace-Malad West, Mumbai - MPCB",
+      "parameter": "nox",
+      "sensor_id": 195,
+      "upstream_sensor_id": 14341564,
+      "grid_hours": 2088,
+      "recorded": 1695,
+      "missing": 393,
+      "native_strict": 1085,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 393,
+        "partial_hour": 610
+      }
+    },
+    {
+      "location_id": 3409479,
+      "station": "Mindspace-Malad West, Mumbai - MPCB",
+      "parameter": "o3",
+      "sensor_id": 196,
+      "upstream_sensor_id": 12238346,
+      "grid_hours": 2088,
+      "recorded": 1709,
+      "missing": 379,
+      "native_strict": 1111,
+      "mass_strict": 1111,
+      "flags": {
+        "missing_hour": 379,
+        "partial_hour": 598
+      }
+    },
+    {
+      "location_id": 3409479,
+      "station": "Mindspace-Malad West, Mumbai - MPCB",
+      "parameter": "pm10",
+      "sensor_id": 197,
+      "upstream_sensor_id": 12238347,
+      "grid_hours": 2088,
+      "recorded": 1680,
+      "missing": 408,
+      "native_strict": 1070,
+      "mass_strict": 1070,
+      "flags": {
+        "missing_hour": 408,
+        "partial_hour": 610,
+        "pm_size_inconsistency": 1
+      }
+    },
+    {
+      "location_id": 3409479,
+      "station": "Mindspace-Malad West, Mumbai - MPCB",
+      "parameter": "pm25",
+      "sensor_id": 198,
+      "upstream_sensor_id": 12238348,
+      "grid_hours": 2088,
+      "recorded": 1678,
+      "missing": 410,
+      "native_strict": 1069,
+      "mass_strict": 1069,
+      "flags": {
+        "missing_hour": 410,
+        "partial_hour": 608,
+        "pm_size_inconsistency": 1
+      }
+    },
+    {
+      "location_id": 3409479,
+      "station": "Mindspace-Malad West, Mumbai - MPCB",
+      "parameter": "so2",
+      "sensor_id": 199,
+      "upstream_sensor_id": 12238350,
+      "grid_hours": 2088,
+      "recorded": 1681,
+      "missing": 407,
+      "native_strict": 1080,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 407,
+        "partial_hour": 601
+      }
+    },
+    {
+      "location_id": 3409483,
+      "station": "Chembur, Mumbai - MPCB",
+      "parameter": "co",
+      "sensor_id": 200,
+      "upstream_sensor_id": 12238379,
+      "grid_hours": 2088,
+      "recorded": 1818,
+      "missing": 270,
+      "native_strict": 1661,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 157,
+        "missing_hour": 270
+      }
+    },
+    {
+      "location_id": 3409483,
+      "station": "Chembur, Mumbai - MPCB",
+      "parameter": "no",
+      "sensor_id": 201,
+      "upstream_sensor_id": 12238380,
+      "grid_hours": 2088,
+      "recorded": 1799,
+      "missing": 289,
+      "native_strict": 1647,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 152,
+        "missing_hour": 289
+      }
+    },
+    {
+      "location_id": 3409483,
+      "station": "Chembur, Mumbai - MPCB",
+      "parameter": "no2",
+      "sensor_id": 202,
+      "upstream_sensor_id": 12238381,
+      "grid_hours": 2088,
+      "recorded": 1803,
+      "missing": 285,
+      "native_strict": 1659,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 144,
+        "missing_hour": 285
+      }
+    },
+    {
+      "location_id": 3409483,
+      "station": "Chembur, Mumbai - MPCB",
+      "parameter": "nox",
+      "sensor_id": 203,
+      "upstream_sensor_id": 14341576,
+      "grid_hours": 2088,
+      "recorded": 1804,
+      "missing": 284,
+      "native_strict": 1663,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 141,
+        "missing_hour": 284
+      }
+    },
+    {
+      "location_id": 3409483,
+      "station": "Chembur, Mumbai - MPCB",
+      "parameter": "o3",
+      "sensor_id": 204,
+      "upstream_sensor_id": 12238382,
+      "grid_hours": 2088,
+      "recorded": 1783,
+      "missing": 305,
+      "native_strict": 1561,
+      "mass_strict": 1561,
+      "flags": {
+        "missing_hour": 305,
+        "partial_hour": 222
+      }
+    },
+    {
+      "location_id": 3409483,
+      "station": "Chembur, Mumbai - MPCB",
+      "parameter": "pm10",
+      "sensor_id": 205,
+      "upstream_sensor_id": 12238383,
+      "grid_hours": 2088,
+      "recorded": 1795,
+      "missing": 293,
+      "native_strict": 1641,
+      "mass_strict": 1641,
+      "flags": {
+        "partial_hour": 154,
+        "missing_hour": 293
+      }
+    },
+    {
+      "location_id": 3409483,
+      "station": "Chembur, Mumbai - MPCB",
+      "parameter": "pm25",
+      "sensor_id": 206,
+      "upstream_sensor_id": 12238384,
+      "grid_hours": 2088,
+      "recorded": 1796,
+      "missing": 292,
+      "native_strict": 1640,
+      "mass_strict": 1640,
+      "flags": {
+        "partial_hour": 156,
+        "missing_hour": 292
+      }
+    },
+    {
+      "location_id": 3409483,
+      "station": "Chembur, Mumbai - MPCB",
+      "parameter": "so2",
+      "sensor_id": 207,
+      "upstream_sensor_id": 12238386,
+      "grid_hours": 2088,
+      "recorded": 1826,
+      "missing": 262,
+      "native_strict": 1681,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 145,
+        "missing_hour": 262
+      }
+    },
+    {
+      "location_id": 3409484,
+      "station": "Sidhi Vinayak Nagar, Ulhasnagar - MPCB",
+      "parameter": "co",
+      "sensor_id": 208,
+      "upstream_sensor_id": 12238388,
+      "grid_hours": 2088,
+      "recorded": 1798,
+      "missing": 290,
+      "native_strict": 1604,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 290,
+        "partial_hour": 148,
+        "suspect_flatline_12h": 48
+      }
+    },
+    {
+      "location_id": 3409484,
+      "station": "Sidhi Vinayak Nagar, Ulhasnagar - MPCB",
+      "parameter": "no",
+      "sensor_id": 209,
+      "upstream_sensor_id": 12238389,
+      "grid_hours": 2088,
+      "recorded": 1878,
+      "missing": 210,
+      "native_strict": 1705,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 173,
+        "missing_hour": 210
+      }
+    },
+    {
+      "location_id": 3409484,
+      "station": "Sidhi Vinayak Nagar, Ulhasnagar - MPCB",
+      "parameter": "no2",
+      "sensor_id": 210,
+      "upstream_sensor_id": 12238390,
+      "grid_hours": 2088,
+      "recorded": 1893,
+      "missing": 195,
+      "native_strict": 1746,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 147,
+        "missing_hour": 195
+      }
+    },
+    {
+      "location_id": 3409484,
+      "station": "Sidhi Vinayak Nagar, Ulhasnagar - MPCB",
+      "parameter": "nox",
+      "sensor_id": 211,
+      "upstream_sensor_id": 14341579,
+      "grid_hours": 2088,
+      "recorded": 1893,
+      "missing": 195,
+      "native_strict": 1744,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 149,
+        "missing_hour": 195
+      }
+    },
+    {
+      "location_id": 3409484,
+      "station": "Sidhi Vinayak Nagar, Ulhasnagar - MPCB",
+      "parameter": "o3",
+      "sensor_id": 212,
+      "upstream_sensor_id": 12238391,
+      "grid_hours": 2088,
+      "recorded": 1814,
+      "missing": 274,
+      "native_strict": 1599,
+      "mass_strict": 1599,
+      "flags": {
+        "partial_hour": 215,
+        "missing_hour": 274
+      }
+    },
+    {
+      "location_id": 3409484,
+      "station": "Sidhi Vinayak Nagar, Ulhasnagar - MPCB",
+      "parameter": "pm10",
+      "sensor_id": 213,
+      "upstream_sensor_id": 12238392,
+      "grid_hours": 2088,
+      "recorded": 1782,
+      "missing": 306,
+      "native_strict": 1496,
+      "mass_strict": 1496,
+      "flags": {
+        "partial_hour": 286,
+        "missing_hour": 306,
+        "pm_size_inconsistency": 2
+      }
+    },
+    {
+      "location_id": 3409484,
+      "station": "Sidhi Vinayak Nagar, Ulhasnagar - MPCB",
+      "parameter": "pm25",
+      "sensor_id": 214,
+      "upstream_sensor_id": 12238393,
+      "grid_hours": 2088,
+      "recorded": 1782,
+      "missing": 306,
+      "native_strict": 1558,
+      "mass_strict": 1558,
+      "flags": {
+        "partial_hour": 223,
+        "missing_hour": 306,
+        "pm_size_inconsistency": 2
+      }
+    },
+    {
+      "location_id": 3409484,
+      "station": "Sidhi Vinayak Nagar, Ulhasnagar - MPCB",
+      "parameter": "so2",
+      "sensor_id": 215,
+      "upstream_sensor_id": 12238395,
+      "grid_hours": 2088,
+      "recorded": 1859,
+      "missing": 229,
+      "native_strict": 1608,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 251,
+        "missing_hour": 229
+      }
+    },
+    {
+      "location_id": 3409485,
+      "station": "Gokul Nagar, Bhiwandi - MPCB",
+      "parameter": "co",
+      "sensor_id": 216,
+      "upstream_sensor_id": 12238397,
+      "grid_hours": 2088,
+      "recorded": 1842,
+      "missing": 246,
+      "native_strict": 1681,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 161,
+        "missing_hour": 246
+      }
+    },
+    {
+      "location_id": 3409485,
+      "station": "Gokul Nagar, Bhiwandi - MPCB",
+      "parameter": "no",
+      "sensor_id": 217,
+      "upstream_sensor_id": 12238398,
+      "grid_hours": 2088,
+      "recorded": 1649,
+      "missing": 439,
+      "native_strict": 1433,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 216,
+        "missing_hour": 439
+      }
+    },
+    {
+      "location_id": 3409485,
+      "station": "Gokul Nagar, Bhiwandi - MPCB",
+      "parameter": "no2",
+      "sensor_id": 218,
+      "upstream_sensor_id": 12238399,
+      "grid_hours": 2088,
+      "recorded": 1660,
+      "missing": 428,
+      "native_strict": 1477,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 183,
+        "missing_hour": 428
+      }
+    },
+    {
+      "location_id": 3409485,
+      "station": "Gokul Nagar, Bhiwandi - MPCB",
+      "parameter": "nox",
+      "sensor_id": 219,
+      "upstream_sensor_id": 14341582,
+      "grid_hours": 2088,
+      "recorded": 1644,
+      "missing": 444,
+      "native_strict": 1466,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 178,
+        "missing_hour": 444
+      }
+    },
+    {
+      "location_id": 3409485,
+      "station": "Gokul Nagar, Bhiwandi - MPCB",
+      "parameter": "o3",
+      "sensor_id": 220,
+      "upstream_sensor_id": 12238400,
+      "grid_hours": 2088,
+      "recorded": 1840,
+      "missing": 248,
+      "native_strict": 1677,
+      "mass_strict": 1677,
+      "flags": {
+        "partial_hour": 163,
+        "missing_hour": 248
+      }
+    },
+    {
+      "location_id": 3409485,
+      "station": "Gokul Nagar, Bhiwandi - MPCB",
+      "parameter": "pm10",
+      "sensor_id": 221,
+      "upstream_sensor_id": 12238401,
+      "grid_hours": 2088,
+      "recorded": 1769,
+      "missing": 319,
+      "native_strict": 1504,
+      "mass_strict": 1504,
+      "flags": {
+        "partial_hour": 265,
+        "missing_hour": 319,
+        "pm_size_inconsistency": 3
+      }
+    },
+    {
+      "location_id": 3409485,
+      "station": "Gokul Nagar, Bhiwandi - MPCB",
+      "parameter": "pm25",
+      "sensor_id": 222,
+      "upstream_sensor_id": 12238402,
+      "grid_hours": 2088,
+      "recorded": 1765,
+      "missing": 323,
+      "native_strict": 1442,
+      "mass_strict": 1442,
+      "flags": {
+        "suspect_flatline_12h": 67,
+        "partial_hour": 256,
+        "missing_hour": 323,
+        "pm_size_inconsistency": 3
+      }
+    },
+    {
+      "location_id": 3409485,
+      "station": "Gokul Nagar, Bhiwandi - MPCB",
+      "parameter": "so2",
+      "sensor_id": 223,
+      "upstream_sensor_id": 12238404,
+      "grid_hours": 2088,
+      "recorded": 1819,
+      "missing": 269,
+      "native_strict": 1622,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 197,
+        "missing_hour": 269
+      }
+    },
+    {
+      "location_id": 3409486,
+      "station": "Kherwadi_Bandra East, Mumbai - MPCB",
+      "parameter": "co",
+      "sensor_id": 224,
+      "upstream_sensor_id": 12238406,
+      "grid_hours": 2088,
+      "recorded": 1911,
+      "missing": 177,
+      "native_strict": 1629,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 282,
+        "missing_hour": 177
+      }
+    },
+    {
+      "location_id": 3409486,
+      "station": "Kherwadi_Bandra East, Mumbai - MPCB",
+      "parameter": "no",
+      "sensor_id": 225,
+      "upstream_sensor_id": 12238407,
+      "grid_hours": 2088,
+      "recorded": 1901,
+      "missing": 187,
+      "native_strict": 1617,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 283,
+        "missing_hour": 187,
+        "suspect_flatline_12h": 1
+      }
+    },
+    {
+      "location_id": 3409486,
+      "station": "Kherwadi_Bandra East, Mumbai - MPCB",
+      "parameter": "no2",
+      "sensor_id": 226,
+      "upstream_sensor_id": 12238408,
+      "grid_hours": 2088,
+      "recorded": 1914,
+      "missing": 174,
+      "native_strict": 1633,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 248,
+        "missing_hour": 174,
+        "suspect_flatline_12h": 39
+      }
+    },
+    {
+      "location_id": 3409486,
+      "station": "Kherwadi_Bandra East, Mumbai - MPCB",
+      "parameter": "nox",
+      "sensor_id": 227,
+      "upstream_sensor_id": 14341585,
+      "grid_hours": 2088,
+      "recorded": 1917,
+      "missing": 171,
+      "native_strict": 1680,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 237,
+        "missing_hour": 171
+      }
+    },
+    {
+      "location_id": 3409486,
+      "station": "Kherwadi_Bandra East, Mumbai - MPCB",
+      "parameter": "o3",
+      "sensor_id": 228,
+      "upstream_sensor_id": 12238409,
+      "grid_hours": 2088,
+      "recorded": 1815,
+      "missing": 273,
+      "native_strict": 1548,
+      "mass_strict": 1548,
+      "flags": {
+        "partial_hour": 263,
+        "missing_hour": 273,
+        "suspect_flatline_12h": 4
+      }
+    },
+    {
+      "location_id": 3409486,
+      "station": "Kherwadi_Bandra East, Mumbai - MPCB",
+      "parameter": "pm10",
+      "sensor_id": 229,
+      "upstream_sensor_id": 12238410,
+      "grid_hours": 2088,
+      "recorded": 1912,
+      "missing": 176,
+      "native_strict": 1656,
+      "mass_strict": 1656,
+      "flags": {
+        "partial_hour": 256,
+        "missing_hour": 176
+      }
+    },
+    {
+      "location_id": 3409486,
+      "station": "Kherwadi_Bandra East, Mumbai - MPCB",
+      "parameter": "pm25",
+      "sensor_id": 230,
+      "upstream_sensor_id": 12238411,
+      "grid_hours": 2088,
+      "recorded": 1910,
+      "missing": 178,
+      "native_strict": 1653,
+      "mass_strict": 1653,
+      "flags": {
+        "partial_hour": 257,
+        "missing_hour": 178
+      }
+    },
+    {
+      "location_id": 3409486,
+      "station": "Kherwadi_Bandra East, Mumbai - MPCB",
+      "parameter": "so2",
+      "sensor_id": 231,
+      "upstream_sensor_id": 12238413,
+      "grid_hours": 2088,
+      "recorded": 1906,
+      "missing": 182,
+      "native_strict": 1659,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 247,
+        "missing_hour": 182
+      }
+    },
+    {
+      "location_id": 3409510,
+      "station": "Byculla, Mumbai - BMC",
+      "parameter": "co",
+      "sensor_id": 232,
+      "upstream_sensor_id": 12238562,
+      "grid_hours": 2088,
+      "recorded": 1855,
+      "missing": 233,
+      "native_strict": 1657,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 197,
+        "missing_hour": 233,
+        "suspect_flatline_12h": 2
+      }
+    },
+    {
+      "location_id": 3409510,
+      "station": "Byculla, Mumbai - BMC",
+      "parameter": "no",
+      "sensor_id": 233,
+      "upstream_sensor_id": 12238563,
+      "grid_hours": 2088,
+      "recorded": 1822,
+      "missing": 266,
+      "native_strict": 1651,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 171,
+        "missing_hour": 266
+      }
+    },
+    {
+      "location_id": 3409510,
+      "station": "Byculla, Mumbai - BMC",
+      "parameter": "no2",
+      "sensor_id": 234,
+      "upstream_sensor_id": 12238564,
+      "grid_hours": 2088,
+      "recorded": 1922,
+      "missing": 166,
+      "native_strict": 1764,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 158,
+        "missing_hour": 166
+      }
+    },
+    {
+      "location_id": 3409510,
+      "station": "Byculla, Mumbai - BMC",
+      "parameter": "nox",
+      "sensor_id": 235,
+      "upstream_sensor_id": 14341639,
+      "grid_hours": 2088,
+      "recorded": 1922,
+      "missing": 166,
+      "native_strict": 1760,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 162,
+        "missing_hour": 166
+      }
+    },
+    {
+      "location_id": 3409510,
+      "station": "Byculla, Mumbai - BMC",
+      "parameter": "o3",
+      "sensor_id": 236,
+      "upstream_sensor_id": 12238565,
+      "grid_hours": 2088,
+      "recorded": 1919,
+      "missing": 169,
+      "native_strict": 1695,
+      "mass_strict": 1695,
+      "flags": {
+        "partial_hour": 224,
+        "missing_hour": 169
+      }
+    },
+    {
+      "location_id": 3409510,
+      "station": "Byculla, Mumbai - BMC",
+      "parameter": "pm10",
+      "sensor_id": 237,
+      "upstream_sensor_id": 12238566,
+      "grid_hours": 2088,
+      "recorded": 1851,
+      "missing": 237,
+      "native_strict": 1667,
+      "mass_strict": 1667,
+      "flags": {
+        "partial_hour": 184,
+        "missing_hour": 237
+      }
+    },
+    {
+      "location_id": 3409510,
+      "station": "Byculla, Mumbai - BMC",
+      "parameter": "pm25",
+      "sensor_id": 238,
+      "upstream_sensor_id": 12238567,
+      "grid_hours": 2088,
+      "recorded": 1847,
+      "missing": 241,
+      "native_strict": 1663,
+      "mass_strict": 1663,
+      "flags": {
+        "partial_hour": 184,
+        "missing_hour": 241
+      }
+    },
+    {
+      "location_id": 3409510,
+      "station": "Byculla, Mumbai - BMC",
+      "parameter": "so2",
+      "sensor_id": 239,
+      "upstream_sensor_id": 12238569,
+      "grid_hours": 2088,
+      "recorded": 1746,
+      "missing": 342,
+      "native_strict": 1336,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 410,
+        "missing_hour": 342
+      }
+    },
+    {
+      "location_id": 3409511,
+      "station": "Shivaji Nagar, Mumbai - BMC",
+      "parameter": "co",
+      "sensor_id": 240,
+      "upstream_sensor_id": 12238571,
+      "grid_hours": 2088,
+      "recorded": 1925,
+      "missing": 163,
+      "native_strict": 1812,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 163,
+        "partial_hour": 113
+      }
+    },
+    {
+      "location_id": 3409511,
+      "station": "Shivaji Nagar, Mumbai - BMC",
+      "parameter": "no",
+      "sensor_id": 241,
+      "upstream_sensor_id": 12238572,
+      "grid_hours": 2088,
+      "recorded": 1808,
+      "missing": 280,
+      "native_strict": 1650,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 280,
+        "partial_hour": 158
+      }
+    },
+    {
+      "location_id": 3409511,
+      "station": "Shivaji Nagar, Mumbai - BMC",
+      "parameter": "no2",
+      "sensor_id": 242,
+      "upstream_sensor_id": 12238573,
+      "grid_hours": 2088,
+      "recorded": 1858,
+      "missing": 230,
+      "native_strict": 1689,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 230,
+        "partial_hour": 169
+      }
+    },
+    {
+      "location_id": 3409511,
+      "station": "Shivaji Nagar, Mumbai - BMC",
+      "parameter": "nox",
+      "sensor_id": 243,
+      "upstream_sensor_id": 14341642,
+      "grid_hours": 2088,
+      "recorded": 1855,
+      "missing": 233,
+      "native_strict": 1687,
+      "mass_strict": 0,
+      "flags": {
+        "missing_hour": 233,
+        "partial_hour": 168
+      }
+    },
+    {
+      "location_id": 3409511,
+      "station": "Shivaji Nagar, Mumbai - BMC",
+      "parameter": "o3",
+      "sensor_id": 244,
+      "upstream_sensor_id": 12238574,
+      "grid_hours": 2088,
+      "recorded": 1932,
+      "missing": 156,
+      "native_strict": 1822,
+      "mass_strict": 1822,
+      "flags": {
+        "missing_hour": 156,
+        "partial_hour": 110
+      }
+    },
+    {
+      "location_id": 3409511,
+      "station": "Shivaji Nagar, Mumbai - BMC",
+      "parameter": "pm10",
+      "sensor_id": 245,
+      "upstream_sensor_id": 12238575,
+      "grid_hours": 2088,
+      "recorded": 1779,
+      "missing": 309,
+      "native_strict": 1467,
+      "mass_strict": 1467,
+      "flags": {
+        "missing_hour": 309,
+        "partial_hour": 312,
+        "pm_size_inconsistency": 1
+      }
+    },
+    {
+      "location_id": 3409511,
+      "station": "Shivaji Nagar, Mumbai - BMC",
+      "parameter": "pm25",
+      "sensor_id": 246,
+      "upstream_sensor_id": 12238576,
+      "grid_hours": 2088,
+      "recorded": 1898,
+      "missing": 190,
+      "native_strict": 1757,
+      "mass_strict": 1757,
+      "flags": {
+        "missing_hour": 190,
+        "partial_hour": 141,
+        "pm_size_inconsistency": 1
+      }
+    },
+    {
+      "location_id": 3409511,
+      "station": "Shivaji Nagar, Mumbai - BMC",
+      "parameter": "so2",
+      "sensor_id": 247,
+      "upstream_sensor_id": 12238578,
+      "grid_hours": 2088,
+      "recorded": 1768,
+      "missing": 320,
+      "native_strict": 1570,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 198,
+        "missing_hour": 320
+      }
+    },
+    {
+      "location_id": 3409512,
+      "station": "Kandivali West, Mumbai - BMC",
+      "parameter": "co",
+      "sensor_id": 248,
+      "upstream_sensor_id": 12238580,
+      "grid_hours": 2088,
+      "recorded": 1843,
+      "missing": 245,
+      "native_strict": 1533,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 310,
+        "missing_hour": 245
+      }
+    },
+    {
+      "location_id": 3409512,
+      "station": "Kandivali West, Mumbai - BMC",
+      "parameter": "no",
+      "sensor_id": 249,
+      "upstream_sensor_id": 12238581,
+      "grid_hours": 2088,
+      "recorded": 1721,
+      "missing": 367,
+      "native_strict": 1346,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 375,
+        "missing_hour": 367
+      }
+    },
+    {
+      "location_id": 3409512,
+      "station": "Kandivali West, Mumbai - BMC",
+      "parameter": "no2",
+      "sensor_id": 250,
+      "upstream_sensor_id": 12238582,
+      "grid_hours": 2088,
+      "recorded": 1796,
+      "missing": 292,
+      "native_strict": 1461,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 335,
+        "missing_hour": 292
+      }
+    },
+    {
+      "location_id": 3409512,
+      "station": "Kandivali West, Mumbai - BMC",
+      "parameter": "nox",
+      "sensor_id": 251,
+      "upstream_sensor_id": 14342261,
+      "grid_hours": 2088,
+      "recorded": 1822,
+      "missing": 266,
+      "native_strict": 1533,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 289,
+        "missing_hour": 266
+      }
+    },
+    {
+      "location_id": 3409512,
+      "station": "Kandivali West, Mumbai - BMC",
+      "parameter": "o3",
+      "sensor_id": 252,
+      "upstream_sensor_id": 12238583,
+      "grid_hours": 2088,
+      "recorded": 1844,
+      "missing": 244,
+      "native_strict": 1540,
+      "mass_strict": 1540,
+      "flags": {
+        "partial_hour": 304,
+        "missing_hour": 244
+      }
+    },
+    {
+      "location_id": 3409512,
+      "station": "Kandivali West, Mumbai - BMC",
+      "parameter": "pm10",
+      "sensor_id": 253,
+      "upstream_sensor_id": 12238584,
+      "grid_hours": 2088,
+      "recorded": 1841,
+      "missing": 247,
+      "native_strict": 1542,
+      "mass_strict": 1542,
+      "flags": {
+        "partial_hour": 299,
+        "missing_hour": 247,
+        "pm_size_inconsistency": 1
+      }
+    },
+    {
+      "location_id": 3409512,
+      "station": "Kandivali West, Mumbai - BMC",
+      "parameter": "pm25",
+      "sensor_id": 254,
+      "upstream_sensor_id": 12238585,
+      "grid_hours": 2088,
+      "recorded": 1843,
+      "missing": 245,
+      "native_strict": 1543,
+      "mass_strict": 1543,
+      "flags": {
+        "partial_hour": 300,
+        "missing_hour": 245,
+        "pm_size_inconsistency": 1
+      }
+    },
+    {
+      "location_id": 3409512,
+      "station": "Kandivali West, Mumbai - BMC",
+      "parameter": "so2",
+      "sensor_id": 255,
+      "upstream_sensor_id": 12238587,
+      "grid_hours": 2088,
+      "recorded": 1796,
+      "missing": 292,
+      "native_strict": 1446,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 350,
+        "missing_hour": 292
+      }
+    },
+    {
+      "location_id": 3409513,
+      "station": "Sewri, Mumbai - BMC",
+      "parameter": "co",
+      "sensor_id": 256,
+      "upstream_sensor_id": 12238589,
+      "grid_hours": 2088,
+      "recorded": 1684,
+      "missing": 404,
+      "native_strict": 1522,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 162,
+        "missing_hour": 404
+      }
+    },
+    {
+      "location_id": 3409513,
+      "station": "Sewri, Mumbai - BMC",
+      "parameter": "no",
+      "sensor_id": 257,
+      "upstream_sensor_id": 12238590,
+      "grid_hours": 2088,
+      "recorded": 1281,
+      "missing": 807,
+      "native_strict": 751,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 530,
+        "missing_hour": 807
+      }
+    },
+    {
+      "location_id": 3409513,
+      "station": "Sewri, Mumbai - BMC",
+      "parameter": "no2",
+      "sensor_id": 258,
+      "upstream_sensor_id": 12238591,
+      "grid_hours": 2088,
+      "recorded": 1766,
+      "missing": 322,
+      "native_strict": 1600,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 166,
+        "missing_hour": 322
+      }
+    },
+    {
+      "location_id": 3409513,
+      "station": "Sewri, Mumbai - BMC",
+      "parameter": "nox",
+      "sensor_id": 259,
+      "upstream_sensor_id": 14342264,
+      "grid_hours": 2088,
+      "recorded": 1914,
+      "missing": 174,
+      "native_strict": 1790,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 124,
+        "missing_hour": 174
+      }
+    },
+    {
+      "location_id": 3409513,
+      "station": "Sewri, Mumbai - BMC",
+      "parameter": "o3",
+      "sensor_id": 260,
+      "upstream_sensor_id": 12238592,
+      "grid_hours": 2088,
+      "recorded": 1778,
+      "missing": 310,
+      "native_strict": 1606,
+      "mass_strict": 1606,
+      "flags": {
+        "partial_hour": 172,
+        "missing_hour": 310
+      }
+    },
+    {
+      "location_id": 3409513,
+      "station": "Sewri, Mumbai - BMC",
+      "parameter": "pm10",
+      "sensor_id": 261,
+      "upstream_sensor_id": 12238593,
+      "grid_hours": 2088,
+      "recorded": 1894,
+      "missing": 194,
+      "native_strict": 1671,
+      "mass_strict": 1671,
+      "flags": {
+        "partial_hour": 223,
+        "missing_hour": 194,
+        "pm_size_inconsistency": 2
+      }
+    },
+    {
+      "location_id": 3409513,
+      "station": "Sewri, Mumbai - BMC",
+      "parameter": "pm25",
+      "sensor_id": 262,
+      "upstream_sensor_id": 12238594,
+      "grid_hours": 2088,
+      "recorded": 1880,
+      "missing": 208,
+      "native_strict": 1711,
+      "mass_strict": 1711,
+      "flags": {
+        "partial_hour": 169,
+        "missing_hour": 208,
+        "pm_size_inconsistency": 2
+      }
+    },
+    {
+      "location_id": 3409513,
+      "station": "Sewri, Mumbai - BMC",
+      "parameter": "so2",
+      "sensor_id": 263,
+      "upstream_sensor_id": 12238596,
+      "grid_hours": 2088,
+      "recorded": 1766,
+      "missing": 322,
+      "native_strict": 1450,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 316,
+        "missing_hour": 322
+      }
+    },
+    {
+      "location_id": 3409514,
+      "station": "Ghatkopar, Mumbai - BMC",
+      "parameter": "co",
+      "sensor_id": 264,
+      "upstream_sensor_id": 12238598,
+      "grid_hours": 2088,
+      "recorded": 1822,
+      "missing": 266,
+      "native_strict": 1673,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 137,
+        "missing_hour": 266,
+        "suspect_flatline_12h": 12
+      }
+    },
+    {
+      "location_id": 3409514,
+      "station": "Ghatkopar, Mumbai - BMC",
+      "parameter": "no",
+      "sensor_id": 265,
+      "upstream_sensor_id": 12238599,
+      "grid_hours": 2088,
+      "recorded": 1680,
+      "missing": 408,
+      "native_strict": 1469,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 211,
+        "missing_hour": 408
+      }
+    },
+    {
+      "location_id": 3409514,
+      "station": "Ghatkopar, Mumbai - BMC",
+      "parameter": "no2",
+      "sensor_id": 266,
+      "upstream_sensor_id": 12238600,
+      "grid_hours": 2088,
+      "recorded": 1753,
+      "missing": 335,
+      "native_strict": 1579,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 174,
+        "missing_hour": 335
+      }
+    },
+    {
+      "location_id": 3409514,
+      "station": "Ghatkopar, Mumbai - BMC",
+      "parameter": "nox",
+      "sensor_id": 267,
+      "upstream_sensor_id": 14341645,
+      "grid_hours": 2088,
+      "recorded": 1843,
+      "missing": 245,
+      "native_strict": 1727,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 116,
+        "missing_hour": 245
+      }
+    },
+    {
+      "location_id": 3409514,
+      "station": "Ghatkopar, Mumbai - BMC",
+      "parameter": "o3",
+      "sensor_id": 268,
+      "upstream_sensor_id": 12238601,
+      "grid_hours": 2088,
+      "recorded": 1876,
+      "missing": 212,
+      "native_strict": 1722,
+      "mass_strict": 1722,
+      "flags": {
+        "partial_hour": 154,
+        "missing_hour": 212
+      }
+    },
+    {
+      "location_id": 3409514,
+      "station": "Ghatkopar, Mumbai - BMC",
+      "parameter": "pm10",
+      "sensor_id": 269,
+      "upstream_sensor_id": 12238602,
+      "grid_hours": 2088,
+      "recorded": 1797,
+      "missing": 291,
+      "native_strict": 1607,
+      "mass_strict": 1607,
+      "flags": {
+        "partial_hour": 190,
+        "missing_hour": 291,
+        "pm_size_inconsistency": 1
+      }
+    },
+    {
+      "location_id": 3409514,
+      "station": "Ghatkopar, Mumbai - BMC",
+      "parameter": "pm25",
+      "sensor_id": 270,
+      "upstream_sensor_id": 12238603,
+      "grid_hours": 2088,
+      "recorded": 1823,
+      "missing": 265,
+      "native_strict": 1577,
+      "mass_strict": 1577,
+      "flags": {
+        "partial_hour": 176,
+        "missing_hour": 265,
+        "pm_size_inconsistency": 1,
+        "suspect_flatline_12h": 74
+      }
+    },
+    {
+      "location_id": 3409514,
+      "station": "Ghatkopar, Mumbai - BMC",
+      "parameter": "so2",
+      "sensor_id": 271,
+      "upstream_sensor_id": 12238605,
+      "grid_hours": 2088,
+      "recorded": 1782,
+      "missing": 306,
+      "native_strict": 1493,
+      "mass_strict": 0,
+      "flags": {
+        "partial_hour": 289,
+        "missing_hour": 306
+      }
+    }
+  ],
+  "policy": {
+    "version": "normalization_v2",
+    "locations": [
+      6927,
+      6943,
+      6945,
+      6948,
+      6956,
+      6959,
+      6965,
+      6967,
+      7752,
+      11606,
+      11611,
+      12024,
+      12039,
+      12040,
+      3409322,
+      3409323,
+      3409329,
+      3409469,
+      3409471,
+      3409472,
+      3409475,
+      3409476,
+      3409477,
+      3409478,
+      3409479,
+      3409482,
+      3409483,
+      3409484,
+      3409485,
+      3409486,
+      3409510,
+      3409511,
+      3409512,
+      3409513,
+      3409514
+    ],
+    "start_utc": "2026-08-31 18:30:00",
+    "end_exclusive_utc": "2026-11-26 18:30:00",
+    "code_sha256": "5db2231a2edbe711e469adba465a234b6276993ed727c6e71fc42349c620e003",
+    "selection": "highest raw revision per sensor and exact hour; overlapping active feeds rejected",
+    "missing": "explicit NULL; never imputed",
+    "gas_mass_conversion": "blocked pending feed-specific reference conditions",
+    "nox": "native only; no assumed NO2-equivalent mass basis",
+    "quality": "strict requires 100 percent complete, provider hasFlags=false, no blocking QC",
+    "flatline": "12 consecutive exactly equal hourly values, trailing flag only; heuristic",
+    "pm_consistency": "PM2.5 > 1.05 * PM10 at same interval flags both; heuristic, no deletion",
+    "extremes": "above 1000 preserved and flagged; not rejected on magnitude alone",
+    "limitations": "strict means policy eligible, not validated measurement accuracy or official AQI",
+    "references": [
+      "https://docs.openaq.org/resources/measurements",
+      "https://uk-air.defra.gov.uk/reports/aqeg/fullreport.pdf",
+      "https://app.cpcbccr.com/ccr_docs/Protocol_CAAQM.pdf",
+      "https://caqm.nic.in/WriteReadData/LINKS/SPCB_Functioning_Review1a5eb8ee-b6e5-44ac-84e7-c29d79638eec.pdf"
+    ],
+    "unit_review": "Published CAAQMS factors found; current OpenAQ upstream conversion and feed labels not independently reconciled. No gas mass conversion enabled.",
+    "upstream_sensor_ids": [
+      12235639,
+      12235640,
+      12235641,
+      12235642,
+      12235643,
+      12235644,
+      12235646,
+      12235829,
+      12235830,
+      12235831,
+      12235832,
+      12235833,
+      12235834,
+      12235856,
+      12235857,
+      12235859,
+      12235860,
+      12235862,
+      12235892,
+      12235893,
+      12235894,
+      12235895,
+      12235896,
+      12235898,
+      12235900,
+      12235901,
+      12235902,
+      12235903,
+      12235904,
+      12235905,
+      12235907,
+      12235909,
+      12235910,
+      12235911,
+      12235912,
+      12235913,
+      12235914,
+      12235916,
+      12235918,
+      12235919,
+      12235920,
+      12235921,
+      12235922,
+      12235923,
+      12235924,
+      12235925,
+      12235926,
+      12235928,
+      12236380,
+      12236381,
+      12236382,
+      12236383,
+      12236384,
+      12236385,
+      12236387,
+      12236389,
+      12236390,
+      12236391,
+      12236392,
+      12236393,
+      12236394,
+      12236396,
+      12236406,
+      12236407,
+      12236408,
+      12236409,
+      12236411,
+      12236413,
+      12236414,
+      12236415,
+      12236416,
+      12236417,
+      12236418,
+      12236421,
+      12236422,
+      12236423,
+      12236424,
+      12236425,
+      12236426,
+      12236428,
+      12236430,
+      12236431,
+      12236432,
+      12236433,
+      12236434,
+      12236435,
+      12236476,
+      12236477,
+      12236478,
+      12236480,
+      12236481,
+      12236483,
+      12238253,
+      12238254,
+      12238255,
+      12238256,
+      12238257,
+      12238258,
+      12238260,
+      12238271,
+      12238272,
+      12238273,
+      12238274,
+      12238275,
+      12238276,
+      12238278,
+      12238280,
+      12238281,
+      12238282,
+      12238283,
+      12238284,
+      12238285,
+      12238287,
+      12238307,
+      12238308,
+      12238309,
+      12238310,
+      12238311,
+      12238312,
+      12238314,
+      12238316,
+      12238317,
+      12238318,
+      12238319,
+      12238320,
+      12238321,
+      12238323,
+      12238325,
+      12238326,
+      12238327,
+      12238328,
+      12238329,
+      12238330,
+      12238332,
+      12238334,
+      12238335,
+      12238336,
+      12238337,
+      12238338,
+      12238339,
+      12238341,
+      12238343,
+      12238344,
+      12238345,
+      12238346,
+      12238347,
+      12238348,
+      12238350,
+      12238370,
+      12238371,
+      12238372,
+      12238373,
+      12238374,
+      12238375,
+      12238377,
+      12238379,
+      12238380,
+      12238381,
+      12238382,
+      12238383,
+      12238384,
+      12238386,
+      12238388,
+      12238389,
+      12238390,
+      12238391,
+      12238392,
+      12238393,
+      12238395,
+      12238397,
+      12238398,
+      12238399,
+      12238400,
+      12238401,
+      12238402,
+      12238404,
+      12238406,
+      12238407,
+      12238408,
+      12238409,
+      12238410,
+      12238411,
+      12238413,
+      12238562,
+      12238563,
+      12238564,
+      12238565,
+      12238566,
+      12238567,
+      12238569,
+      12238571,
+      12238572,
+      12238573,
+      12238574,
+      12238575,
+      12238576,
+      12238578,
+      12238580,
+      12238581,
+      12238582,
+      12238583,
+      12238584,
+      12238585,
+      12238587,
+      12238589,
+      12238590,
+      12238591,
+      12238592,
+      12238593,
+      12238594,
+      12238596,
+      12238598,
+      12238599,
+      12238600,
+      12238601,
+      12238602,
+      12238603,
+      12238605,
+      12243925,
+      12243926,
+      12243927,
+      12243929,
+      12243930,
+      12243932,
+      12244842,
+      12244843,
+      12244845,
+      12252653,
+      12252654,
+      12252655,
+      12252657,
+      12252658,
+      12252660,
+      12289836,
+      12442195,
+      12442196,
+      14340922,
+      14340928,
+      14340934,
+      14340937,
+      14340938,
+      14341011,
+      14341017,
+      14341020,
+      14341021,
+      14341537,
+      14341543,
+      14341546,
+      14341552,
+      14341555,
+      14341558,
+      14341561,
+      14341564,
+      14341573,
+      14341576,
+      14341579,
+      14341582,
+      14341585,
+      14341639,
+      14341642,
+      14341645,
+      14341878,
+      14341949,
+      14341954,
+      14341957,
+      14341960,
+      14342056,
+      14342065,
+      14342082,
+      14342261,
+      14342264
+    ]
+  },
+  "source_checks": [
+    {
+      "location_id": 6945,
+      "parameter": "pm25",
+      "sensor_id": 12235834,
+      "start_utc": "2026-09-08T10:30:00Z",
+      "end_utc": "2026-09-08T11:30:00Z",
+      "stored_value": 105.0,
+      "stored_unit": "\u00b5g/m\u00b3",
+      "checked_at_utc": "2026-11-28T03:45:06.020304+00:00",
+      "hours": {
+        "response_sha256": "6ec0af02afe5a79a86481dd116c76610b1936676d731c0e181c3254e27f2be72",
+        "records": [
+          {
+            "value": 105.0,
+            "unit": "\u00b5g/m\u00b3",
+            "parameter": "pm25",
+            "period": {
+              "label": "1hour",
+              "interval": "01:00:00",
+              "datetimeFrom": {
+                "utc": "2026-09-08T10:30:00Z",
+                "local": "2026-09-08T16:00:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-08T11:30:00Z",
+                "local": "2026-09-08T17:00:00+05:30"
+              }
+            },
+            "coverage": {
+              "expectedCount": 4,
+              "expectedInterval": "01:00:00",
+              "observedCount": 2,
+              "observedInterval": "00:30:00",
+              "percentComplete": 50.0,
+              "percentCoverage": 50.0,
+              "datetimeFrom": {
+                "utc": "2026-09-08T10:15:00Z",
+                "local": "2026-09-08T15:45:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-08T11:30:00Z",
+                "local": "2026-09-08T17:00:00+05:30"
+              }
+            },
+            "flagInfo": {
+              "hasFlags": false
+            }
+          }
+        ]
+      },
+      "hourly_value_unit_match": true,
+      "measurements": {
+        "response_sha256": "d3c8d020a7aa0d99ba01a261349fa49d80782b68b732cf0ebfcd52eba952f6df",
+        "records": [
+          {
+            "value": 162.8,
+            "unit": "\u00b5g/m\u00b3",
+            "parameter": "pm25",
+            "period": {
+              "label": "raw",
+              "interval": "00:15:00",
+              "datetimeFrom": {
+                "utc": "2026-09-08T11:00:00Z",
+                "local": "2026-09-08T16:30:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-08T11:15:00Z",
+                "local": "2026-09-08T16:45:00+05:30"
+              }
+            },
+            "coverage": {
+              "expectedCount": 1,
+              "expectedInterval": "00:15:00",
+              "observedCount": 1,
+              "observedInterval": "00:15:00",
+              "percentComplete": 100.0,
+              "percentCoverage": 100.0,
+              "datetimeFrom": {
+                "utc": "2026-09-08T11:00:00Z",
+                "local": "2026-09-08T16:30:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-08T11:15:00Z",
+                "local": "2026-09-08T16:45:00+05:30"
+              }
+            },
+            "flagInfo": {
+              "hasFlags": false
+            }
+          },
+          {
+            "value": 47.2,
+            "unit": "\u00b5g/m\u00b3",
+            "parameter": "pm25",
+            "period": {
+              "label": "raw",
+              "interval": "00:15:00",
+              "datetimeFrom": {
+                "utc": "2026-09-08T11:15:00Z",
+                "local": "2026-09-08T16:45:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-08T11:30:00Z",
+                "local": "2026-09-08T17:00:00+05:30"
+              }
+            },
+            "coverage": {
+              "expectedCount": 1,
+              "expectedInterval": "00:15:00",
+              "observedCount": 1,
+              "observedInterval": "00:15:00",
+              "percentComplete": 100.0,
+              "percentCoverage": 100.0,
+              "datetimeFrom": {
+                "utc": "2026-09-08T11:15:00Z",
+                "local": "2026-09-08T16:45:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-08T11:30:00Z",
+                "local": "2026-09-08T17:00:00+05:30"
+              }
+            },
+            "flagInfo": {
+              "hasFlags": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "location_id": 6945,
+      "parameter": "pm10",
+      "sensor_id": 12235833,
+      "start_utc": "2026-09-08T10:30:00Z",
+      "end_utc": "2026-09-08T11:30:00Z",
+      "stored_value": 92.0,
+      "stored_unit": "\u00b5g/m\u00b3",
+      "checked_at_utc": "2026-11-28T03:45:10.828852+00:00",
+      "hours": {
+        "response_sha256": "29f919ea5095e6a81d3653b79eee43ca3adb525c5cb89e047936c64009ccd6e7",
+        "records": [
+          {
+            "value": 92.0,
+            "unit": "\u00b5g/m\u00b3",
+            "parameter": "pm10",
+            "period": {
+              "label": "1hour",
+              "interval": "01:00:00",
+              "datetimeFrom": {
+                "utc": "2026-09-08T10:30:00Z",
+                "local": "2026-09-08T16:00:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-08T11:30:00Z",
+                "local": "2026-09-08T17:00:00+05:30"
+              }
+            },
+            "coverage": {
+              "expectedCount": 4,
+              "expectedInterval": "01:00:00",
+              "observedCount": 1,
+              "observedInterval": "00:15:00",
+              "percentComplete": 25.0,
+              "percentCoverage": 25.0,
+              "datetimeFrom": {
+                "utc": "2026-09-08T10:30:00Z",
+                "local": "2026-09-08T16:00:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-08T11:30:00Z",
+                "local": "2026-09-08T17:00:00+05:30"
+              }
+            },
+            "flagInfo": {
+              "hasFlags": false
+            }
+          }
+        ]
+      },
+      "hourly_value_unit_match": true,
+      "measurements": {
+        "response_sha256": "90ab82176bdd571129763afa3c40c9a6acab268c1cf6ca97855a99e66fe0e2c1",
+        "records": [
+          {
+            "value": 92.04,
+            "unit": "\u00b5g/m\u00b3",
+            "parameter": "pm10",
+            "period": {
+              "label": "raw",
+              "interval": "00:15:00",
+              "datetimeFrom": {
+                "utc": "2026-09-08T11:15:00Z",
+                "local": "2026-09-08T16:45:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-08T11:30:00Z",
+                "local": "2026-09-08T17:00:00+05:30"
+              }
+            },
+            "coverage": {
+              "expectedCount": 1,
+              "expectedInterval": "00:15:00",
+              "observedCount": 1,
+              "observedInterval": "00:15:00",
+              "percentComplete": 100.0,
+              "percentCoverage": 100.0,
+              "datetimeFrom": {
+                "utc": "2026-09-08T11:15:00Z",
+                "local": "2026-09-08T16:45:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-08T11:30:00Z",
+                "local": "2026-09-08T17:00:00+05:30"
+              }
+            },
+            "flagInfo": {
+              "hasFlags": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "location_id": 6945,
+      "parameter": "co",
+      "sensor_id": 12235829,
+      "start_utc": "2026-09-01T05:30:00Z",
+      "end_utc": "2026-09-01T06:30:00Z",
+      "stored_value": 0.5,
+      "stored_unit": "ppb",
+      "checked_at_utc": "2026-11-28T03:45:13.591087+00:00",
+      "hours": {
+        "response_sha256": "7ce61ab0742665051177314269daf5d138c692dd874743ee073cf4b83de3c3a7",
+        "records": [
+          {
+            "value": 0.5,
+            "unit": "ppb",
+            "parameter": "co",
+            "period": {
+              "label": "1hour",
+              "interval": "01:00:00",
+              "datetimeFrom": {
+                "utc": "2026-09-01T05:30:00Z",
+                "local": "2026-09-01T11:00:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-01T06:30:00Z",
+                "local": "2026-09-01T12:00:00+05:30"
+              }
+            },
+            "coverage": {
+              "expectedCount": 4,
+              "expectedInterval": "01:00:00",
+              "observedCount": 4,
+              "observedInterval": "01:00:00",
+              "percentComplete": 100.0,
+              "percentCoverage": 100.0,
+              "datetimeFrom": {
+                "utc": "2026-09-01T04:45:00Z",
+                "local": "2026-09-01T10:15:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-01T06:30:00Z",
+                "local": "2026-09-01T12:00:00+05:30"
+              }
+            },
+            "flagInfo": {
+              "hasFlags": false
+            }
+          }
+        ]
+      },
+      "hourly_value_unit_match": true,
+      "measurements": {
+        "response_sha256": "c59807a8cef1a6e30c72516957e3485d319a94713f8026ed8b7160abcde203f1",
+        "records": [
+          {
+            "value": 0.5,
+            "unit": "ppb",
+            "parameter": "co",
+            "period": {
+              "label": "raw",
+              "interval": "00:15:00",
+              "datetimeFrom": {
+                "utc": "2026-09-01T05:30:00Z",
+                "local": "2026-09-01T11:00:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-01T05:45:00Z",
+                "local": "2026-09-01T11:15:00+05:30"
+              }
+            },
+            "coverage": {
+              "expectedCount": 1,
+              "expectedInterval": "00:15:00",
+              "observedCount": 1,
+              "observedInterval": "00:15:00",
+              "percentComplete": 100.0,
+              "percentCoverage": 100.0,
+              "datetimeFrom": {
+                "utc": "2026-09-01T05:30:00Z",
+                "local": "2026-09-01T11:00:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-01T05:45:00Z",
+                "local": "2026-09-01T11:15:00+05:30"
+              }
+            },
+            "flagInfo": {
+              "hasFlags": false
+            }
+          },
+          {
+            "value": 0.5,
+            "unit": "ppb",
+            "parameter": "co",
+            "period": {
+              "label": "raw",
+              "interval": "00:15:00",
+              "datetimeFrom": {
+                "utc": "2026-09-01T05:45:00Z",
+                "local": "2026-09-01T11:15:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-01T06:00:00Z",
+                "local": "2026-09-01T11:30:00+05:30"
+              }
+            },
+            "coverage": {
+              "expectedCount": 1,
+              "expectedInterval": "00:15:00",
+              "observedCount": 1,
+              "observedInterval": "00:15:00",
+              "percentComplete": 100.0,
+              "percentCoverage": 100.0,
+              "datetimeFrom": {
+                "utc": "2026-09-01T05:45:00Z",
+                "local": "2026-09-01T11:15:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-01T06:00:00Z",
+                "local": "2026-09-01T11:30:00+05:30"
+              }
+            },
+            "flagInfo": {
+              "hasFlags": false
+            }
+          },
+          {
+            "value": 0.5,
+            "unit": "ppb",
+            "parameter": "co",
+            "period": {
+              "label": "raw",
+              "interval": "00:15:00",
+              "datetimeFrom": {
+                "utc": "2026-09-01T06:00:00Z",
+                "local": "2026-09-01T11:30:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-01T06:15:00Z",
+                "local": "2026-09-01T11:45:00+05:30"
+              }
+            },
+            "coverage": {
+              "expectedCount": 1,
+              "expectedInterval": "00:15:00",
+              "observedCount": 1,
+              "observedInterval": "00:15:00",
+              "percentComplete": 100.0,
+              "percentCoverage": 100.0,
+              "datetimeFrom": {
+                "utc": "2026-09-01T06:00:00Z",
+                "local": "2026-09-01T11:30:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-01T06:15:00Z",
+                "local": "2026-09-01T11:45:00+05:30"
+              }
+            },
+            "flagInfo": {
+              "hasFlags": false
+            }
+          },
+          {
+            "value": 0.5,
+            "unit": "ppb",
+            "parameter": "co",
+            "period": {
+              "label": "raw",
+              "interval": "00:15:00",
+              "datetimeFrom": {
+                "utc": "2026-09-01T06:15:00Z",
+                "local": "2026-09-01T11:45:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-01T06:30:00Z",
+                "local": "2026-09-01T12:00:00+05:30"
+              }
+            },
+            "coverage": {
+              "expectedCount": 1,
+              "expectedInterval": "00:15:00",
+              "observedCount": 1,
+              "observedInterval": "00:15:00",
+              "percentComplete": 100.0,
+              "percentCoverage": 100.0,
+              "datetimeFrom": {
+                "utc": "2026-09-01T06:15:00Z",
+                "local": "2026-09-01T11:45:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-01T06:30:00Z",
+                "local": "2026-09-01T12:00:00+05:30"
+              }
+            },
+            "flagInfo": {
+              "hasFlags": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "location_id": 3409482,
+      "parameter": "co",
+      "sensor_id": 12238370,
+      "start_utc": "2026-09-01T05:30:00Z",
+      "end_utc": "2026-09-01T06:30:00Z",
+      "stored_value": 0.44,
+      "stored_unit": "ppb",
+      "checked_at_utc": "2026-11-28T03:45:17.487202+00:00",
+      "hours": {
+        "response_sha256": "134f1377295c10cf85edd91b3dab76720cde4f982c6441d058e643f609bb7476",
+        "records": [
+          {
+            "value": 0.44,
+            "unit": "ppb",
+            "parameter": "co",
+            "period": {
+              "label": "1hour",
+              "interval": "01:00:00",
+              "datetimeFrom": {
+                "utc": "2026-09-01T05:30:00Z",
+                "local": "2026-09-01T11:00:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-01T06:30:00Z",
+                "local": "2026-09-01T12:00:00+05:30"
+              }
+            },
+            "coverage": {
+              "expectedCount": 4,
+              "expectedInterval": "01:00:00",
+              "observedCount": 4,
+              "observedInterval": "01:00:00",
+              "percentComplete": 100.0,
+              "percentCoverage": 100.0,
+              "datetimeFrom": {
+                "utc": "2026-09-01T04:45:00Z",
+                "local": "2026-09-01T10:15:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-01T06:30:00Z",
+                "local": "2026-09-01T12:00:00+05:30"
+              }
+            },
+            "flagInfo": {
+              "hasFlags": false
+            }
+          }
+        ]
+      },
+      "hourly_value_unit_match": true,
+      "measurements": {
+        "response_sha256": "df9153fc61973bf575a062931b48896304c8a5271e32e9196a05cd96fef6b107",
+        "records": [
+          {
+            "value": 0.43,
+            "unit": "ppb",
+            "parameter": "co",
+            "period": {
+              "label": "raw",
+              "interval": "00:15:00",
+              "datetimeFrom": {
+                "utc": "2026-09-01T05:30:00Z",
+                "local": "2026-09-01T11:00:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-01T05:45:00Z",
+                "local": "2026-09-01T11:15:00+05:30"
+              }
+            },
+            "coverage": {
+              "expectedCount": 1,
+              "expectedInterval": "00:15:00",
+              "observedCount": 1,
+              "observedInterval": "00:15:00",
+              "percentComplete": 100.0,
+              "percentCoverage": 100.0,
+              "datetimeFrom": {
+                "utc": "2026-09-01T05:30:00Z",
+                "local": "2026-09-01T11:00:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-01T05:45:00Z",
+                "local": "2026-09-01T11:15:00+05:30"
+              }
+            },
+            "flagInfo": {
+              "hasFlags": false
+            }
+          },
+          {
+            "value": 0.44,
+            "unit": "ppb",
+            "parameter": "co",
+            "period": {
+              "label": "raw",
+              "interval": "00:15:00",
+              "datetimeFrom": {
+                "utc": "2026-09-01T05:45:00Z",
+                "local": "2026-09-01T11:15:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-01T06:00:00Z",
+                "local": "2026-09-01T11:30:00+05:30"
+              }
+            },
+            "coverage": {
+              "expectedCount": 1,
+              "expectedInterval": "00:15:00",
+              "observedCount": 1,
+              "observedInterval": "00:15:00",
+              "percentComplete": 100.0,
+              "percentCoverage": 100.0,
+              "datetimeFrom": {
+                "utc": "2026-09-01T05:45:00Z",
+                "local": "2026-09-01T11:15:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-01T06:00:00Z",
+                "local": "2026-09-01T11:30:00+05:30"
+              }
+            },
+            "flagInfo": {
+              "hasFlags": false
+            }
+          },
+          {
+            "value": 0.43,
+            "unit": "ppb",
+            "parameter": "co",
+            "period": {
+              "label": "raw",
+              "interval": "00:15:00",
+              "datetimeFrom": {
+                "utc": "2026-09-01T06:00:00Z",
+                "local": "2026-09-01T11:30:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-01T06:15:00Z",
+                "local": "2026-09-01T11:45:00+05:30"
+              }
+            },
+            "coverage": {
+              "expectedCount": 1,
+              "expectedInterval": "00:15:00",
+              "observedCount": 1,
+              "observedInterval": "00:15:00",
+              "percentComplete": 100.0,
+              "percentCoverage": 100.0,
+              "datetimeFrom": {
+                "utc": "2026-09-01T06:00:00Z",
+                "local": "2026-09-01T11:30:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-01T06:15:00Z",
+                "local": "2026-09-01T11:45:00+05:30"
+              }
+            },
+            "flagInfo": {
+              "hasFlags": false
+            }
+          },
+          {
+            "value": 0.46,
+            "unit": "ppb",
+            "parameter": "co",
+            "period": {
+              "label": "raw",
+              "interval": "00:15:00",
+              "datetimeFrom": {
+                "utc": "2026-09-01T06:15:00Z",
+                "local": "2026-09-01T11:45:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-01T06:30:00Z",
+                "local": "2026-09-01T12:00:00+05:30"
+              }
+            },
+            "coverage": {
+              "expectedCount": 1,
+              "expectedInterval": "00:15:00",
+              "observedCount": 1,
+              "observedInterval": "00:15:00",
+              "percentComplete": 100.0,
+              "percentCoverage": 100.0,
+              "datetimeFrom": {
+                "utc": "2026-09-01T06:15:00Z",
+                "local": "2026-09-01T11:45:00+05:30"
+              },
+              "datetimeTo": {
+                "utc": "2026-09-01T06:30:00Z",
+                "local": "2026-09-01T12:00:00+05:30"
+              }
+            },
+            "flagInfo": {
+              "hasFlags": false
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

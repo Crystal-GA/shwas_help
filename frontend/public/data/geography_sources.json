@@ -1,0 +1,35 @@
+{
+  "population": {
+    "source": "BMC Public Health Department, Census 2011 FAQ",
+    "url": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Public%20Health%20Department/Docs/Census%20FAQ%20%26%20Answer.pdf",
+    "reference_year": 2011,
+    "pdf_page": 6,
+    "source_sha256": "5ff12f39f03c16f31f1f104cc9e8b13660b25c2cbe89a458fe5a40439b7990d7",
+    "file": "bmc_population_2011.csv",
+    "file_sha256": "274a6d31190ec087ec89e739e4b86cb7c44fee7ec8f9a361a3cdb3baffd9017a",
+    "total": 12442373,
+    "slum_population": 6534460,
+    "meaning": "Historical census residents assigned to ward AQI bands; not individually measured exposure or a current population estimate.",
+    "corrected_ward_assignments": {
+      "G/N": 599039,
+      "G/S": 377749,
+      "H/E": 557239,
+      "H/W": 307581
+    }
+  },
+  "slums": {
+    "source": "DataMeet Pune chapter; digitized from Slum Rehabilitation Authority map",
+    "url": "https://github.com/datameet/Municipal_Spatial_Data/blob/master/Mumbai/Readme.md",
+    "download_url": "https://raw.githubusercontent.com/datameet/Municipal_Spatial_Data/master/Mumbai/slumClusters.geojson",
+    "license": "CC BY-SA 2.5 India",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5/in/",
+    "file": "slumClusters.geojson",
+    "feature_count": 2542,
+    "file_sha256": "16242d92b8c5e8ee588a65355287e1b13ce232d037649e4d3f9ba38836134913",
+    "canonical_features_verified": true,
+    "reference_year": null,
+    "status": "historical_digitized_footprints",
+    "meaning": "Historical mapped footprints. Reference year and current occupancy are unverified; polygons do not contain resident counts."
+  },
+  "verified_at_utc": "2026-11-30T08:49:39.907343+00:00"
+}

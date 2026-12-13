@@ -1,0 +1,60 @@
+# Environment variables and secrets
+.env
+*.env
+backend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+env/
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Large datasets & raw data dumps
+data/historical/*.csv
+data/raw/*
+data/download/
+!data/historical/.gitkeep
+!data/raw/.gitkeep
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Local isolated runtime and private configuration
+.local/
+backend/.venv/
+frontend/.env.local
+node_modules/
+.pytest_cache/
+frontend/dist/
+data/modeling/
+data/staging/
+backend/models/experiments/

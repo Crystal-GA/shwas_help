@@ -1,0 +1,451 @@
+/* ── Map container ───────────────────────────────────── */
+.shwas-map-wrap {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.shwas-map-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* ── MapLibre control overrides ──────────────────────── */
+.maplibregl-ctrl-logo {
+  display: none !important;
+}
+
+.maplibregl-ctrl-attrib {
+  background: rgba(255, 255, 255, 0.8) !important;
+  font-size: 10px !important;
+  border-radius: var(--radius-sm) !important;
+}
+
+.maplibregl-ctrl-group {
+  border-radius: var(--radius-sm) !important;
+  box-shadow: var(--shadow) !important;
+  border: 1px solid var(--border) !important;
+  overflow: hidden;
+}
+
+.maplibregl-ctrl-group button {
+  width: 32px !important;
+  height: 32px !important;
+  border-bottom: 1px solid var(--border) !important;
+  background: var(--white) !important;
+  color: var(--text) !important;
+  transition: background var(--ease) !important;
+}
+
+.maplibregl-ctrl-group button:last-child {
+  border-bottom: none !important;
+}
+
+.maplibregl-ctrl-group button:hover {
+  background: var(--mist) !important;
+}
+
+/* ── Popup ───────────────────────────────────────────── */
+.shwas-popup .maplibregl-popup-content {
+  padding: 10px 13px;
+  border-radius: var(--radius) !important;
+  box-shadow: var(--shadow-md) !important;
+  border: 1px solid var(--border) !important;
+  font-family: var(--font);
+}
+
+.shwas-popup .maplibregl-popup-tip {
+  border-top-color: var(--white) !important;
+}
+
+.shwas-popup-inner {
+  color: var(--text);
+}
+
+.shwas-popup-name {
+  font-weight: 600;
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.shwas-popup-sub {
+  font-size: 11px;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+.shwas-popup-pop {
+  font-size: 11px;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.shwas-popup-aqi {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.shwas-popup-cat {
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.shwas-popup-nodata {
+  color: var(--muted) !important;
+  font-weight: 400;
+}
+
+.shwas-popup-hint {
+  font-size: 10px;
+  color: var(--sage);
+  margin-top: 4px;
+}
+
+.shwas-popup-stations {
+  font-size: 10px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.aqi-chip {
+  display: inline-block;
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* ── Dashed click-to-estimate pin ────────────────────── */
+.estimate-pin {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2.5px dashed var(--forest);
+  background: rgba(255, 255, 255, 0.90);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.14);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: pinDrop 220ms cubic-bezier(0.34, 1.56, 0.64, 1);
+  cursor: default;
+}
+
+.estimate-pin::after {
+  content: '';
+  display: block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--forest);
+}
+
+@keyframes pinDrop {
+  from {
+    transform: scale(0) translateY(-8px);
+    opacity: 0;
+  }
+
+  to {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ── Heatmap loading indicator ───────────────────────── */
+.heat-progress {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid var(--border);
+  border-radius: 99px;
+  padding: 5px 14px;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--forest);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  z-index: 200;
+}
+
+.heat-progress::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 2px solid var(--light-sage);
+  border-top-color: var(--green);
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ── Dev banner ──────────────────────────────────────── */
+.shwas-dev-banner {
+  position: absolute;
+  bottom: 56px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #FFF3CD;
+  border: 1px solid #F0C040;
+  border-radius: var(--radius-sm);
+  padding: 5px 12px;
+  font-size: 11px;
+  color: #6B4C00;
+  white-space: nowrap;
+  z-index: 200;
+  box-shadow: var(--shadow-sm);
+}
+
+/* ── Population legend (used in App.jsx) ─────────────── */
+.pop-legend {
+  position: absolute;
+  bottom: 210px;
+  right: 16px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 10px 12px;
+  min-width: 140px;
+  z-index: 100;
+}
+
+.pop-legend-title {
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.pop-legend-bar {
+  height: 10px;
+  border-radius: 4px;
+  background: linear-gradient(to right, #F3E5F5, #4A148C);
+  margin-bottom: 4px;
+}
+
+.pop-legend-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  color: var(--muted);
+}
+
+/* ── Map hint bar ────────────────────────────────────── */
+.map-hint {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid var(--border);
+  border-radius: 99px;
+  padding: 6px 16px;
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 500;
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(4px);
+  z-index: 150;
+  pointer-events: none;
+  transition: opacity 400ms;
+}
+
+.map-hint.hidden {
+  opacity: 0;
+}
+
+/* ── Hotspot markers (LCB-gated chronic pollution) ──── */
+.hotspot-marker {
+  position: relative;
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hotspot-marker__pulse {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: rgba(196, 72, 63, 0.18);
+  border: 1.5px solid rgba(196, 72, 63, 0.45);
+  animation: hotspotPulse 2.2s ease-out infinite;
+}
+
+.hotspot-marker__core {
+  position: relative;
+  z-index: 1;
+  background: rgba(255, 255, 255, 0.94);
+  border: 2px solid #C4483F;
+  border-radius: 8px;
+  padding: 3px 7px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(196, 72, 63, 0.28);
+  backdrop-filter: blur(6px);
+  cursor: default;
+}
+
+.hotspot-marker__aqi {
+  font-size: 14px;
+  font-weight: 700;
+  color: #C4483F;
+  line-height: 1.1;
+}
+
+.hotspot-marker__label {
+  font-size: 9px;
+  font-weight: 600;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-top: 1px;
+}
+
+@keyframes hotspotPulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+
+  60% {
+    transform: scale(1.55);
+    opacity: 0.2;
+  }
+
+  100% {
+    transform: scale(1.55);
+    opacity: 0;
+  }
+}
+
+/* ── Sensor-site markers (AI recommended locations) ─── */
+.sensor-marker {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sensor-marker__ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px dashed var(--sage);
+  opacity: 0.7;
+}
+
+.sensor-marker__body {
+  position: relative;
+  z-index: 1;
+  background: rgba(255, 255, 255, 0.94);
+  border: 2px solid var(--green);
+  border-radius: 8px;
+  padding: 3px 7px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(62, 156, 120, 0.22);
+  backdrop-filter: blur(6px);
+  cursor: default;
+}
+
+.sensor-marker__rank {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--forest);
+  line-height: 1.1;
+}
+
+.sensor-marker__label {
+  font-size: 9px;
+  font-weight: 600;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-top: 1px;
+  max-width: 44px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+/* ── Hotspot layer on, but nothing above threshold ───── */
+.hotspot-empty {
+  position: absolute;
+  top: 56px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid var(--border);
+  border-radius: 99px;
+  padding: 5px 14px;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--muted);
+  box-shadow: var(--shadow);
+  z-index: 150;
+  pointer-events: none;
+}
+
+/* ── Waste-burning dump-site markers ─────────────────────────────── */
+.waste-marker { cursor: pointer; }
+.shwas-basemap-status {
+  position: absolute;
+  bottom: 34px;
+  left: 12px;
+  max-width: min(360px, calc(100% - 75px));
+  padding: 8px 12px;
+  border: 1px solid #d5e4dc;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.96);
+  color: #345b4b;
+  font-size: 11px;
+  line-height: 1.5;
+  pointer-events: none;
+  z-index: 150;
+}
+.waste-marker__body {
+  position: relative;
+  display: flex; align-items: center; gap: 4px;
+  padding: 3px 8px; border-radius: 999px;
+  font-size: 11px; font-weight: 600; color: #fff;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.35);
+  white-space: nowrap;
+}
+.waste-marker__body--likely   { background: #d32f2f; }
+.waste-marker__body--possible { background: #f57c00; }
+.waste-marker__body--watch    { background: #f9a825; color: #222; }
+.waste-marker__body--none     { background: #607d8b; }
+.waste-marker__body--likely::before {
+  content: ''; position: absolute; inset: -4px; border-radius: 999px;
+  border: 2px solid #d32f2f; animation: waste-pulse 1.6s ease-out infinite;
+}
+@keyframes waste-pulse {
+  0%   { transform: scale(0.9); opacity: 0.9; }
+  100% { transform: scale(1.5); opacity: 0; }
+}
+.waste-marker{width:30px;height:30px;border:2px solid white;border-radius:7px;background:#8c5935;color:white;font-size:16px;font-weight:700;box-shadow:0 2px 7px #0005;cursor:pointer}
+.waste-marker--thermal_observation{border-radius:50%;background:#c45429}
+.waste-marker:focus-visible{outline:3px solid #183e33;outline-offset:3px}

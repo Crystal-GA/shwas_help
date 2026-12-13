@@ -1,0 +1,327 @@
+{
+  "run_id": 2,
+  "run_sha256": "e8f3577318b92d51b4eee2ee49443aff1392e4128eb97b0afe0a963616f80e34",
+  "source_policy_id": 5,
+  "tests": {
+    "run": 31,
+    "failures": 0,
+    "errors": 0
+  },
+  "pollutant_windows": 1152,
+  "new_pollutant_windows": 0,
+  "station_issue_results": 192,
+  "new_station_results": 0,
+  "stations": [
+    {
+      "name": "Kurla, Mumbai - MPCB",
+      "location_id": 6945,
+      "issue_hours": 192,
+      "calculated_aqi_hours": 175,
+      "statuses": {
+        "insufficient_data": 17,
+        "calculated": 175
+      },
+      "categories": {
+        "Satisfactory": 23,
+        "Good": 152
+      },
+      "minimum_aqi": 29,
+      "maximum_aqi": 59,
+      "first_available": {
+        "issue_time_utc": "2026-09-09T12:30:00Z",
+        "status": "calculated",
+        "aqi": 55,
+        "category": "Satisfactory",
+        "valid_pollutants": 3,
+        "dominant_pollutants": [
+          "pm10"
+        ],
+        "flags": [],
+        "label": "Calculated CPCB-style AQI from reconstructed concentrations; not official CPCB AQI",
+        "pollutant_window_ids": [
+          2407,
+          2408,
+          2409,
+          2410,
+          2411,
+          2412
+        ]
+      },
+      "latest_issue": {
+        "issue_time_utc": "2026-09-16T18:30:00Z",
+        "status": "calculated",
+        "aqi": 36,
+        "category": "Good",
+        "valid_pollutants": 4,
+        "dominant_pollutants": [
+          "pm10"
+        ],
+        "flags": [],
+        "label": "Calculated CPCB-style AQI from reconstructed concentrations; not official CPCB AQI",
+        "pollutant_window_ids": [
+          3451,
+          3452,
+          3453,
+          3454,
+          3455,
+          3456
+        ]
+      },
+      "pollutant_window_statuses": {
+        "pm25": {
+          "insufficient_valid_hours": 15,
+          "available": 177
+        },
+        "pm10": {
+          "insufficient_valid_hours": 17,
+          "available": 175
+        },
+        "no2": {
+          "insufficient_valid_hours": 17,
+          "available": 175
+        },
+        "so2": {
+          "insufficient_valid_hours": 18,
+          "available": 174
+        },
+        "co": {
+          "insufficient_valid_hours": 188,
+          "available": 4
+        },
+        "o3": {
+          "insufficient_valid_hours": 132,
+          "available": 60
+        }
+      }
+    }
+  ],
+  "policy": {
+    "validation_scope": "kurla",
+    "kind": "rolling_aqi_v1",
+    "source_policy_id": 5,
+    "source_policy_sha256": "9b3b1693564060b8aa8e7300c47973f31916c8111babfa4efe71b643a1257eb2",
+    "components": [
+      "pm25",
+      "pm10",
+      "no2",
+      "so2",
+      "co",
+      "o3"
+    ],
+    "excluded_non_aqi": [
+      "no",
+      "nox"
+    ],
+    "unavailable_components": [
+      "nh3",
+      "pb"
+    ],
+    "windows": {
+      "24h": {
+        "minimum_valid_hours": 16
+      },
+      "8h": {
+        "minimum_valid_hours": 8
+      }
+    },
+    "8h_completeness_basis": "Conservative prototype policy: 8/8 required; short CPCB guidance does not resolve missing-hour allowance for 8h pollutants.",
+    "input_quality": "Use eligible_quality_strict only, including extra flatline/PM checks. Not assumed identical to CPCB production filtering.",
+    "interpolation": "Continuous upper-anchor interpolation verified against the government-hosted calculator, including last-segment severe continuation.",
+    "rounding": "Preserve unrounded means and indices; half-up rounding only for display; display capped at 500.",
+    "high_ozone": "8h O3 above 208 withheld for 1h-method review; questionable high-ozone spreadsheet branches are not copied.",
+    "aggregation_order": "Average concentrations first, then convert once to subindex; overall is worst valid subindex.",
+    "overall_requirements": "At least 3 valid component indices, including PM2.5 or PM10. Valid zero counts; missing never counts.",
+    "label": "Calculated CPCB-style AQI; not official CPCB AQI; not forecast validation.",
+    "reference_workbook_sha256": "57af7da1cde181197c4657194c05a845dc07bd5fcd4d1aa017c2abce45d51146",
+    "sources": [
+      "https://erc.mp.gov.in/Documents/doc/ESC_others/AQI%20-Calculator.xlsx",
+      "https://www.airquality.cpcb.gov.in/ccr_docs/How_AQI_Calculated.pdf",
+      "https://ies.gov.in/arthapedia/concept/national-air-quality-index",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2114403&lang=2&reg=48"
+    ],
+    "code_sha256": {
+      "scripts\\calculate_aqi.py": "5be4df63ba49613a85e193a15afd1cdf8e44269b2e3351a9cfa0b8fa730682e2",
+      "app\\aqi.py": "c751c86488dbea7278aae35c28f10dff5517b0cef22c028de416a58c0b77d8f0",
+      "tests\\test_aqi.py": "0232f109a9b9712c50cd978df31d6b61edcb514ca8312eb951b69ed47c127442",
+      "sql\\004_aqi_calculations.sql": "8a30690c89b0c7bc45b5d9d8bac7d0a448d9144fd2126c1a58269caf21754492"
+    },
+    "input_sha256": "d4bb7b9fd29c1c91fefa8898b40514ca3c00de55ef9946a9f9516eee46ecf212"
+  },
+  "reference_comparison": {
+    "meaning": "Same formula and shared strict-QC mask applied separately to reconstructed and CPCB-export concentrations. Not comparison to official CPCB AQI.",
+    "mean_concentration_errors": {
+      "pm25": {
+        "unit": "ug/m3",
+        "pairs": 177,
+        "mae": 0.0009256598871334379,
+        "maximum_absolute_error": 0.0018749999999982947
+      },
+      "pm10": {
+        "unit": "ug/m3",
+        "pairs": 175,
+        "mae": 0.000900049175622917,
+        "maximum_absolute_error": 0.0022619047619016897
+      },
+      "no2": {
+        "unit": "ug/m3",
+        "pairs": 175,
+        "mae": 0.0015914879966966668,
+        "maximum_absolute_error": 0.002500000000000391
+      },
+      "so2": {
+        "unit": "ug/m3",
+        "pairs": 174,
+        "mae": 0.0016106799575596586,
+        "maximum_absolute_error": 0.002647058823530557
+      },
+      "co": {
+        "unit": "mg/m3",
+        "pairs": 4,
+        "mae": 0.0,
+        "maximum_absolute_error": 0.0
+      },
+      "o3": {
+        "unit": "ug/m3",
+        "pairs": 60,
+        "mae": 0.001338541666666752,
+        "maximum_absolute_error": 0.003750000000000142
+      }
+    },
+    "rounded_subindex_errors": {
+      "pm25": {
+        "pairs": 177,
+        "mae": 0.005649717514124294,
+        "maximum_absolute_error": 1
+      },
+      "pm10": {
+        "pairs": 175,
+        "mae": 0,
+        "maximum_absolute_error": 0
+      },
+      "no2": {
+        "pairs": 175,
+        "mae": 0,
+        "maximum_absolute_error": 0
+      },
+      "so2": {
+        "pairs": 174,
+        "mae": 0,
+        "maximum_absolute_error": 0
+      },
+      "co": {
+        "pairs": 4,
+        "mae": 0,
+        "maximum_absolute_error": 0
+      },
+      "o3": {
+        "pairs": 60,
+        "mae": 0,
+        "maximum_absolute_error": 0
+      }
+    },
+    "rounded_station_aqi_errors": {
+      "pairs": 175,
+      "mae": 0,
+      "maximum_absolute_error": 0
+    },
+    "station_category_pairs": 175,
+    "station_category_matches": 175
+  },
+  "limitations": [
+    "Eight-hour 8/8 completeness is a conservative project policy, not a verified CPCB missing-hour rule.",
+    "Unit labels remain inferred from protocol and numeric reconciliation within this selected scope.",
+    "Official AQI validation is a separate step; see the scoped official AQI comparison report.",
+    "High ozone above 208 ug/m3 in an eight-hour mean is withheld for method review.",
+    "NO and NOx are excluded from AQI. NH3 and Pb are unavailable in the reconstructed layer.",
+    "Additional project quality screens can reduce AQI availability relative to CPCB.",
+    "This is retrospective concentration/AQI validation, not forecast validation.",
+    "Official AQI validation is available for this scoped slice; inspect residual and availability differences in the comparison report."
+  ],
+  "built_at_utc": "2026-11-28T06:07:06.792272+00:00",
+  "official_aqi_comparison": {
+    "report": "backend\\reports\\kurla_official_aqi_comparison.json",
+    "official_sha256": "3c856733075f65997b32c2333d2a2c26f893419a71b179761535d1fc931f6e0e",
+    "calculation_run_id": 2,
+    "headline": {
+      "pairs": 144,
+      "exact_matches": 67,
+      "within_one_point": 124,
+      "mean_signed_error": 0.1875,
+      "mae": 0.6736111111111112,
+      "rmse": 0.9753916592266354,
+      "maximum_absolute_error": 2,
+      "category_matches": 143
+    },
+    "availability": {
+      "both_available": 144
+    },
+    "after_24h_history_boundary": {
+      "pairs": 144,
+      "exact_matches": 67,
+      "within_one_point": 124,
+      "mean_signed_error": 0.1875,
+      "mae": 0.6736111111111112,
+      "rmse": 0.9753916592266354,
+      "maximum_absolute_error": 2,
+      "category_matches": 143
+    },
+    "scope": "kurla; exact timestamps within the predeclared evaluation period."
+  },
+  "final_independent_checks": {
+    "raw_observations": 455029,
+    "normalized_hourly": 599256,
+    "quarter_hour_observations": 14840,
+    "aqi_formula_unchanged_from_baseline": true,
+    "aqi_pollutant_windows_verified_hashes": 1152,
+    "calculated_station_aqi_verified_hashes": 192,
+    "baseline_station_results_preserved": 384,
+    "independent_sql_rolling_window_checks": 1152,
+    "partial_hour_diagnostics": {
+      "posthoc": true,
+      "used_for_headline": false,
+      "results": {
+        "include_partial_hour_means": {
+          "pairs": 144,
+          "exact_matches": 104,
+          "within_one_point": 144,
+          "mean_signed_error": 0.18055555555555555,
+          "mae": 0.2777777777777778,
+          "rmse": 0.5270462766947299,
+          "maximum_absolute_error": 1,
+          "category_matches": 144
+        },
+        "include_partial_quarter_weighted": {
+          "pairs": 144,
+          "exact_matches": 100,
+          "within_one_point": 140,
+          "mean_signed_error": 0.2222222222222222,
+          "mae": 0.3333333333333333,
+          "rmse": 0.6236095644623235,
+          "maximum_absolute_error": 2,
+          "category_matches": 144
+        }
+      },
+      "interpretation": "Partial-hour treatment can explain some differences. These candidates are not validated on an untouched period and are not deployed."
+    },
+    "category_disagreements": [
+      {
+        "issue_time_utc": "2026-09-10T10:30:00Z",
+        "issue_time_ist": "2026-09-10T16:00:00+05:30",
+        "calculated_aqi": 51,
+        "official_aqi": 50,
+        "difference": 1,
+        "in_evaluation_period": true,
+        "has_preceding_24h_in_dataset": true,
+        "dominant_pollutants": [
+          "pm10"
+        ],
+        "dominant_valid_hours": {
+          "pm10": 22
+        }
+      }
+    ],
+    "tests_passed": 44,
+    "offline_rerun_new_hourly_rows": 0,
+    "offline_rerun_new_aqi_rows": 0
+  }
+}

@@ -1,0 +1,3950 @@
+{
+  "validation_scope": "kurla",
+  "station": "Kurla, Mumbai - MPCB",
+  "openaq_location_id": 6945,
+  "cpcb_site_id": 5104,
+  "identity_basis": "User-supplied export and exact filename; the workbook grid has no embedded station metadata.",
+  "official_file": "data/download/cpcb/kurla_mpcb/AQI_Data_Station_Level_Site_5104_Kurla_Mumbai_MPCB_September_2026_Hourly.xlsx",
+  "official_sha256": "3c856733075f65997b32c2333d2a2c26f893419a71b179761535d1fc931f6e0e",
+  "comparison_code_sha256": "3883d9945c1df229db2b06ad768fb10ad4e07f5fb08fa97d99b7f4f9d21d6852",
+  "official_month_slots": 720,
+  "official_month_values": 519,
+  "calculation_run_id": 2,
+  "calculation_run_sha256": "e8f3577318b92d51b4eee2ee49443aff1392e4128eb97b0afe0a963616f80e34",
+  "timestamp_policy": "Date plus hour interpreted as as-of time in IST, converted to UTC. No shifts applied.",
+  "input_scope": {
+    "start_utc": "2026-09-08 18:30:00",
+    "location_id": 6945,
+    "end_exclusive_utc": "2026-09-16 18:30:00"
+  },
+  "calculated_issue_scope_utc": {
+    "first": "2026-09-08T19:30:00Z",
+    "last": "2026-09-16T18:30:00Z"
+  },
+  "evaluation_start_ist": "2026-09-10",
+  "evaluation_stop_exclusive_ist": "2026-09-16",
+  "availability_all_source_issues": {
+    "both_unavailable": 8,
+    "official_only": 9,
+    "both_available": 175
+  },
+  "outside_evaluation": {
+    "pairs": 31,
+    "exact_matches": 23,
+    "within_one_point": 29,
+    "mean_signed_error": 0.3225806451612903,
+    "mae": 0.3225806451612903,
+    "rmse": 0.672021505032247,
+    "maximum_absolute_error": 2,
+    "category_matches": 31
+  },
+  "availability": {
+    "both_available": 144
+  },
+  "headline": {
+    "pairs": 144,
+    "exact_matches": 67,
+    "within_one_point": 124,
+    "mean_signed_error": 0.1875,
+    "mae": 0.6736111111111112,
+    "rmse": 0.9753916592266354,
+    "maximum_absolute_error": 2,
+    "category_matches": 143
+  },
+  "initial_left_history_boundary": {
+    "pairs": 0,
+    "exact_matches": 0,
+    "within_one_point": 0,
+    "mean_signed_error": null,
+    "mae": null,
+    "rmse": null,
+    "maximum_absolute_error": null,
+    "category_matches": 0
+  },
+  "after_24h_history_boundary": {
+    "pairs": 144,
+    "exact_matches": 67,
+    "within_one_point": 124,
+    "mean_signed_error": 0.1875,
+    "mae": 0.6736111111111112,
+    "rmse": 0.9753916592266354,
+    "maximum_absolute_error": 2,
+    "category_matches": 143
+  },
+  "pm10_dominant_all_24h_valid": {
+    "pairs": 0,
+    "exact_matches": 0,
+    "within_one_point": 0,
+    "mean_signed_error": null,
+    "mae": null,
+    "rmse": null,
+    "maximum_absolute_error": null,
+    "category_matches": 0
+  },
+  "diagnostic_official_timestamp_offsets_hours": {
+    "-1": {
+      "pairs": 144,
+      "exact_matches": 70,
+      "within_one_point": 107,
+      "mean_signed_error": -0.006944444444444444,
+      "mae": 0.9097222222222222,
+      "rmse": 1.455354099714415,
+      "maximum_absolute_error": 5,
+      "category_matches": 144
+    },
+    "1": {
+      "pairs": 144,
+      "exact_matches": 74,
+      "within_one_point": 107,
+      "mean_signed_error": 0.3819444444444444,
+      "mae": 0.8958333333333334,
+      "rmse": 1.4648663192705789,
+      "maximum_absolute_error": 4,
+      "category_matches": 142
+    }
+  },
+  "unexplained_residuals": [
+    {
+      "issue_time_utc": "2026-09-09T18:30:00Z",
+      "issue_time_ist": "2026-09-10T00:00:00+05:30",
+      "calculated_aqi": 55,
+      "official_aqi": 57,
+      "difference": -2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-09T19:30:00Z",
+      "issue_time_ist": "2026-09-10T01:00:00+05:30",
+      "calculated_aqi": 55,
+      "official_aqi": 57,
+      "difference": -2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-09T20:30:00Z",
+      "issue_time_ist": "2026-09-10T02:00:00+05:30",
+      "calculated_aqi": 54,
+      "official_aqi": 56,
+      "difference": -2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-09T21:30:00Z",
+      "issue_time_ist": "2026-09-10T03:00:00+05:30",
+      "calculated_aqi": 54,
+      "official_aqi": 56,
+      "difference": -2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-09T22:30:00Z",
+      "issue_time_ist": "2026-09-10T04:00:00+05:30",
+      "calculated_aqi": 54,
+      "official_aqi": 56,
+      "difference": -2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T07:30:00Z",
+      "issue_time_ist": "2026-09-10T13:00:00+05:30",
+      "calculated_aqi": 54,
+      "official_aqi": 52,
+      "difference": 2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T08:30:00Z",
+      "issue_time_ist": "2026-09-10T14:00:00+05:30",
+      "calculated_aqi": 54,
+      "official_aqi": 52,
+      "difference": 2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T09:30:00Z",
+      "issue_time_ist": "2026-09-10T15:00:00+05:30",
+      "calculated_aqi": 54,
+      "official_aqi": 52,
+      "difference": 2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T11:30:00Z",
+      "issue_time_ist": "2026-09-10T17:00:00+05:30",
+      "calculated_aqi": 49,
+      "official_aqi": 47,
+      "difference": 2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T13:30:00Z",
+      "issue_time_ist": "2026-09-10T19:00:00+05:30",
+      "calculated_aqi": 44,
+      "official_aqi": 42,
+      "difference": 2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T18:30:00Z",
+      "issue_time_ist": "2026-09-11T00:00:00+05:30",
+      "calculated_aqi": 43,
+      "official_aqi": 41,
+      "difference": 2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T19:30:00Z",
+      "issue_time_ist": "2026-09-11T01:00:00+05:30",
+      "calculated_aqi": 45,
+      "official_aqi": 43,
+      "difference": 2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T08:30:00Z",
+      "issue_time_ist": "2026-09-11T14:00:00+05:30",
+      "calculated_aqi": 34,
+      "official_aqi": 36,
+      "difference": -2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T08:30:00Z",
+      "issue_time_ist": "2026-09-12T14:00:00+05:30",
+      "calculated_aqi": 44,
+      "official_aqi": 42,
+      "difference": 2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 23
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T10:30:00Z",
+      "issue_time_ist": "2026-09-12T16:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 40,
+      "difference": 2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 23
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T11:30:00Z",
+      "issue_time_ist": "2026-09-12T17:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 40,
+      "difference": 2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 23
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T12:30:00Z",
+      "issue_time_ist": "2026-09-12T18:00:00+05:30",
+      "calculated_aqi": 43,
+      "official_aqi": 41,
+      "difference": 2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 23
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T13:30:00Z",
+      "issue_time_ist": "2026-09-12T19:00:00+05:30",
+      "calculated_aqi": 43,
+      "official_aqi": 41,
+      "difference": 2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 23
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T11:30:00Z",
+      "issue_time_ist": "2026-09-13T17:00:00+05:30",
+      "calculated_aqi": 30,
+      "official_aqi": 32,
+      "difference": -2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 19
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T07:30:00Z",
+      "issue_time_ist": "2026-09-15T13:00:00+05:30",
+      "calculated_aqi": 33,
+      "official_aqi": 31,
+      "difference": 2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T00:30:00Z",
+      "issue_time_ist": "2026-09-10T06:00:00+05:30",
+      "calculated_aqi": 56,
+      "official_aqi": 55,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T01:30:00Z",
+      "issue_time_ist": "2026-09-10T07:00:00+05:30",
+      "calculated_aqi": 56,
+      "official_aqi": 55,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T02:30:00Z",
+      "issue_time_ist": "2026-09-10T08:00:00+05:30",
+      "calculated_aqi": 55,
+      "official_aqi": 54,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T03:30:00Z",
+      "issue_time_ist": "2026-09-10T09:00:00+05:30",
+      "calculated_aqi": 53,
+      "official_aqi": 52,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T05:30:00Z",
+      "issue_time_ist": "2026-09-10T11:00:00+05:30",
+      "calculated_aqi": 54,
+      "official_aqi": 53,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T10:30:00Z",
+      "issue_time_ist": "2026-09-10T16:00:00+05:30",
+      "calculated_aqi": 51,
+      "official_aqi": 50,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T12:30:00Z",
+      "issue_time_ist": "2026-09-10T18:00:00+05:30",
+      "calculated_aqi": 46,
+      "official_aqi": 45,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T14:30:00Z",
+      "issue_time_ist": "2026-09-10T20:00:00+05:30",
+      "calculated_aqi": 43,
+      "official_aqi": 42,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T15:30:00Z",
+      "issue_time_ist": "2026-09-10T21:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 41,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T16:30:00Z",
+      "issue_time_ist": "2026-09-10T22:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 41,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T17:30:00Z",
+      "issue_time_ist": "2026-09-10T23:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 41,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T20:30:00Z",
+      "issue_time_ist": "2026-09-11T02:00:00+05:30",
+      "calculated_aqi": 44,
+      "official_aqi": 43,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T21:30:00Z",
+      "issue_time_ist": "2026-09-11T03:00:00+05:30",
+      "calculated_aqi": 43,
+      "official_aqi": 42,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T22:30:00Z",
+      "issue_time_ist": "2026-09-11T04:00:00+05:30",
+      "calculated_aqi": 43,
+      "official_aqi": 42,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T01:30:00Z",
+      "issue_time_ist": "2026-09-11T07:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 43,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T04:30:00Z",
+      "issue_time_ist": "2026-09-11T10:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 43,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T05:30:00Z",
+      "issue_time_ist": "2026-09-11T11:00:00+05:30",
+      "calculated_aqi": 39,
+      "official_aqi": 40,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T06:30:00Z",
+      "issue_time_ist": "2026-09-11T12:00:00+05:30",
+      "calculated_aqi": 36,
+      "official_aqi": 37,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T07:30:00Z",
+      "issue_time_ist": "2026-09-11T13:00:00+05:30",
+      "calculated_aqi": 35,
+      "official_aqi": 36,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T09:30:00Z",
+      "issue_time_ist": "2026-09-11T15:00:00+05:30",
+      "calculated_aqi": 36,
+      "official_aqi": 37,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T10:30:00Z",
+      "issue_time_ist": "2026-09-11T16:00:00+05:30",
+      "calculated_aqi": 39,
+      "official_aqi": 40,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T11:30:00Z",
+      "issue_time_ist": "2026-09-11T17:00:00+05:30",
+      "calculated_aqi": 40,
+      "official_aqi": 41,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T12:30:00Z",
+      "issue_time_ist": "2026-09-11T18:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 43,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T15:30:00Z",
+      "issue_time_ist": "2026-09-11T21:00:00+05:30",
+      "calculated_aqi": 45,
+      "official_aqi": 44,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T18:30:00Z",
+      "issue_time_ist": "2026-09-12T00:00:00+05:30",
+      "calculated_aqi": 43,
+      "official_aqi": 44,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T22:30:00Z",
+      "issue_time_ist": "2026-09-12T04:00:00+05:30",
+      "calculated_aqi": 41,
+      "official_aqi": 42,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T23:30:00Z",
+      "issue_time_ist": "2026-09-12T05:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 41,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T00:30:00Z",
+      "issue_time_ist": "2026-09-12T06:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 41,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T01:30:00Z",
+      "issue_time_ist": "2026-09-12T07:00:00+05:30",
+      "calculated_aqi": 41,
+      "official_aqi": 40,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T02:30:00Z",
+      "issue_time_ist": "2026-09-12T08:00:00+05:30",
+      "calculated_aqi": 40,
+      "official_aqi": 39,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T03:30:00Z",
+      "issue_time_ist": "2026-09-12T09:00:00+05:30",
+      "calculated_aqi": 41,
+      "official_aqi": 40,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T04:30:00Z",
+      "issue_time_ist": "2026-09-12T10:00:00+05:30",
+      "calculated_aqi": 41,
+      "official_aqi": 40,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T05:30:00Z",
+      "issue_time_ist": "2026-09-12T11:00:00+05:30",
+      "calculated_aqi": 40,
+      "official_aqi": 39,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T06:30:00Z",
+      "issue_time_ist": "2026-09-12T12:00:00+05:30",
+      "calculated_aqi": 40,
+      "official_aqi": 39,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T07:30:00Z",
+      "issue_time_ist": "2026-09-12T13:00:00+05:30",
+      "calculated_aqi": 40,
+      "official_aqi": 39,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T09:30:00Z",
+      "issue_time_ist": "2026-09-12T15:00:00+05:30",
+      "calculated_aqi": 44,
+      "official_aqi": 43,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 23
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T16:30:00Z",
+      "issue_time_ist": "2026-09-12T22:00:00+05:30",
+      "calculated_aqi": 43,
+      "official_aqi": 42,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T17:30:00Z",
+      "issue_time_ist": "2026-09-12T23:00:00+05:30",
+      "calculated_aqi": 44,
+      "official_aqi": 43,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T18:30:00Z",
+      "issue_time_ist": "2026-09-13T00:00:00+05:30",
+      "calculated_aqi": 45,
+      "official_aqi": 44,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T19:30:00Z",
+      "issue_time_ist": "2026-09-13T01:00:00+05:30",
+      "calculated_aqi": 45,
+      "official_aqi": 44,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T20:30:00Z",
+      "issue_time_ist": "2026-09-13T02:00:00+05:30",
+      "calculated_aqi": 46,
+      "official_aqi": 45,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T21:30:00Z",
+      "issue_time_ist": "2026-09-13T03:00:00+05:30",
+      "calculated_aqi": 46,
+      "official_aqi": 45,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T22:30:00Z",
+      "issue_time_ist": "2026-09-13T04:00:00+05:30",
+      "calculated_aqi": 46,
+      "official_aqi": 45,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T23:30:00Z",
+      "issue_time_ist": "2026-09-13T05:00:00+05:30",
+      "calculated_aqi": 44,
+      "official_aqi": 45,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T00:30:00Z",
+      "issue_time_ist": "2026-09-13T06:00:00+05:30",
+      "calculated_aqi": 44,
+      "official_aqi": 45,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T01:30:00Z",
+      "issue_time_ist": "2026-09-13T07:00:00+05:30",
+      "calculated_aqi": 43,
+      "official_aqi": 44,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T02:30:00Z",
+      "issue_time_ist": "2026-09-13T08:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 43,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T03:30:00Z",
+      "issue_time_ist": "2026-09-13T09:00:00+05:30",
+      "calculated_aqi": 41,
+      "official_aqi": 42,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T04:30:00Z",
+      "issue_time_ist": "2026-09-13T10:00:00+05:30",
+      "calculated_aqi": 40,
+      "official_aqi": 41,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T05:30:00Z",
+      "issue_time_ist": "2026-09-13T11:00:00+05:30",
+      "calculated_aqi": 40,
+      "official_aqi": 41,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T08:30:00Z",
+      "issue_time_ist": "2026-09-13T14:00:00+05:30",
+      "calculated_aqi": 36,
+      "official_aqi": 37,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T09:30:00Z",
+      "issue_time_ist": "2026-09-13T15:00:00+05:30",
+      "calculated_aqi": 33,
+      "official_aqi": 34,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 19
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T10:30:00Z",
+      "issue_time_ist": "2026-09-13T16:00:00+05:30",
+      "calculated_aqi": 32,
+      "official_aqi": 33,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 19
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T05:30:00Z",
+      "issue_time_ist": "2026-09-15T11:00:00+05:30",
+      "calculated_aqi": 33,
+      "official_aqi": 32,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T06:30:00Z",
+      "issue_time_ist": "2026-09-15T12:00:00+05:30",
+      "calculated_aqi": 34,
+      "official_aqi": 33,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T08:30:00Z",
+      "issue_time_ist": "2026-09-15T14:00:00+05:30",
+      "calculated_aqi": 30,
+      "official_aqi": 29,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T09:30:00Z",
+      "issue_time_ist": "2026-09-15T15:00:00+05:30",
+      "calculated_aqi": 30,
+      "official_aqi": 29,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "issue_time_utc": "2026-09-09T12:30:00Z",
+      "issue_time_ist": "2026-09-09T18:00:00+05:30",
+      "calculated_aqi": 55,
+      "official_aqi": 55,
+      "difference": 0,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": false,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 16
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-09T13:30:00Z",
+      "issue_time_ist": "2026-09-09T19:00:00+05:30",
+      "calculated_aqi": 57,
+      "official_aqi": 55,
+      "difference": 2,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": false,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 17
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-09T14:30:00Z",
+      "issue_time_ist": "2026-09-09T20:00:00+05:30",
+      "calculated_aqi": 58,
+      "official_aqi": 56,
+      "difference": 2,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": false,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 18
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-09T15:30:00Z",
+      "issue_time_ist": "2026-09-09T21:00:00+05:30",
+      "calculated_aqi": 59,
+      "official_aqi": 58,
+      "difference": 1,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": false,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 19
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-09T16:30:00Z",
+      "issue_time_ist": "2026-09-09T22:00:00+05:30",
+      "calculated_aqi": 58,
+      "official_aqi": 58,
+      "difference": 0,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": false,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-09T17:30:00Z",
+      "issue_time_ist": "2026-09-09T23:00:00+05:30",
+      "calculated_aqi": 57,
+      "official_aqi": 57,
+      "difference": 0,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": false,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-09T18:30:00Z",
+      "issue_time_ist": "2026-09-10T00:00:00+05:30",
+      "calculated_aqi": 55,
+      "official_aqi": 57,
+      "difference": -2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-09T19:30:00Z",
+      "issue_time_ist": "2026-09-10T01:00:00+05:30",
+      "calculated_aqi": 55,
+      "official_aqi": 57,
+      "difference": -2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-09T20:30:00Z",
+      "issue_time_ist": "2026-09-10T02:00:00+05:30",
+      "calculated_aqi": 54,
+      "official_aqi": 56,
+      "difference": -2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-09T21:30:00Z",
+      "issue_time_ist": "2026-09-10T03:00:00+05:30",
+      "calculated_aqi": 54,
+      "official_aqi": 56,
+      "difference": -2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-09T22:30:00Z",
+      "issue_time_ist": "2026-09-10T04:00:00+05:30",
+      "calculated_aqi": 54,
+      "official_aqi": 56,
+      "difference": -2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-09T23:30:00Z",
+      "issue_time_ist": "2026-09-10T05:00:00+05:30",
+      "calculated_aqi": 55,
+      "official_aqi": 55,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T00:30:00Z",
+      "issue_time_ist": "2026-09-10T06:00:00+05:30",
+      "calculated_aqi": 56,
+      "official_aqi": 55,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T01:30:00Z",
+      "issue_time_ist": "2026-09-10T07:00:00+05:30",
+      "calculated_aqi": 56,
+      "official_aqi": 55,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T02:30:00Z",
+      "issue_time_ist": "2026-09-10T08:00:00+05:30",
+      "calculated_aqi": 55,
+      "official_aqi": 54,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T03:30:00Z",
+      "issue_time_ist": "2026-09-10T09:00:00+05:30",
+      "calculated_aqi": 53,
+      "official_aqi": 52,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T04:30:00Z",
+      "issue_time_ist": "2026-09-10T10:00:00+05:30",
+      "calculated_aqi": 52,
+      "official_aqi": 52,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T05:30:00Z",
+      "issue_time_ist": "2026-09-10T11:00:00+05:30",
+      "calculated_aqi": 54,
+      "official_aqi": 53,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T06:30:00Z",
+      "issue_time_ist": "2026-09-10T12:00:00+05:30",
+      "calculated_aqi": 54,
+      "official_aqi": 54,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T07:30:00Z",
+      "issue_time_ist": "2026-09-10T13:00:00+05:30",
+      "calculated_aqi": 54,
+      "official_aqi": 52,
+      "difference": 2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T08:30:00Z",
+      "issue_time_ist": "2026-09-10T14:00:00+05:30",
+      "calculated_aqi": 54,
+      "official_aqi": 52,
+      "difference": 2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T09:30:00Z",
+      "issue_time_ist": "2026-09-10T15:00:00+05:30",
+      "calculated_aqi": 54,
+      "official_aqi": 52,
+      "difference": 2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T10:30:00Z",
+      "issue_time_ist": "2026-09-10T16:00:00+05:30",
+      "calculated_aqi": 51,
+      "official_aqi": 50,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T11:30:00Z",
+      "issue_time_ist": "2026-09-10T17:00:00+05:30",
+      "calculated_aqi": 49,
+      "official_aqi": 47,
+      "difference": 2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T12:30:00Z",
+      "issue_time_ist": "2026-09-10T18:00:00+05:30",
+      "calculated_aqi": 46,
+      "official_aqi": 45,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T13:30:00Z",
+      "issue_time_ist": "2026-09-10T19:00:00+05:30",
+      "calculated_aqi": 44,
+      "official_aqi": 42,
+      "difference": 2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T14:30:00Z",
+      "issue_time_ist": "2026-09-10T20:00:00+05:30",
+      "calculated_aqi": 43,
+      "official_aqi": 42,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T15:30:00Z",
+      "issue_time_ist": "2026-09-10T21:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 41,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T16:30:00Z",
+      "issue_time_ist": "2026-09-10T22:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 41,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T17:30:00Z",
+      "issue_time_ist": "2026-09-10T23:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 41,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T18:30:00Z",
+      "issue_time_ist": "2026-09-11T00:00:00+05:30",
+      "calculated_aqi": 43,
+      "official_aqi": 41,
+      "difference": 2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T19:30:00Z",
+      "issue_time_ist": "2026-09-11T01:00:00+05:30",
+      "calculated_aqi": 45,
+      "official_aqi": 43,
+      "difference": 2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T20:30:00Z",
+      "issue_time_ist": "2026-09-11T02:00:00+05:30",
+      "calculated_aqi": 44,
+      "official_aqi": 43,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T21:30:00Z",
+      "issue_time_ist": "2026-09-11T03:00:00+05:30",
+      "calculated_aqi": 43,
+      "official_aqi": 42,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T22:30:00Z",
+      "issue_time_ist": "2026-09-11T04:00:00+05:30",
+      "calculated_aqi": 43,
+      "official_aqi": 42,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-10T23:30:00Z",
+      "issue_time_ist": "2026-09-11T05:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 42,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T00:30:00Z",
+      "issue_time_ist": "2026-09-11T06:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 42,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T01:30:00Z",
+      "issue_time_ist": "2026-09-11T07:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 43,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T02:30:00Z",
+      "issue_time_ist": "2026-09-11T08:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 42,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T03:30:00Z",
+      "issue_time_ist": "2026-09-11T09:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 42,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T04:30:00Z",
+      "issue_time_ist": "2026-09-11T10:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 43,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T05:30:00Z",
+      "issue_time_ist": "2026-09-11T11:00:00+05:30",
+      "calculated_aqi": 39,
+      "official_aqi": 40,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T06:30:00Z",
+      "issue_time_ist": "2026-09-11T12:00:00+05:30",
+      "calculated_aqi": 36,
+      "official_aqi": 37,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T07:30:00Z",
+      "issue_time_ist": "2026-09-11T13:00:00+05:30",
+      "calculated_aqi": 35,
+      "official_aqi": 36,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T08:30:00Z",
+      "issue_time_ist": "2026-09-11T14:00:00+05:30",
+      "calculated_aqi": 34,
+      "official_aqi": 36,
+      "difference": -2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T09:30:00Z",
+      "issue_time_ist": "2026-09-11T15:00:00+05:30",
+      "calculated_aqi": 36,
+      "official_aqi": 37,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T10:30:00Z",
+      "issue_time_ist": "2026-09-11T16:00:00+05:30",
+      "calculated_aqi": 39,
+      "official_aqi": 40,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T11:30:00Z",
+      "issue_time_ist": "2026-09-11T17:00:00+05:30",
+      "calculated_aqi": 40,
+      "official_aqi": 41,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T12:30:00Z",
+      "issue_time_ist": "2026-09-11T18:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 43,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T13:30:00Z",
+      "issue_time_ist": "2026-09-11T19:00:00+05:30",
+      "calculated_aqi": 46,
+      "official_aqi": 46,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T14:30:00Z",
+      "issue_time_ist": "2026-09-11T20:00:00+05:30",
+      "calculated_aqi": 46,
+      "official_aqi": 46,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T15:30:00Z",
+      "issue_time_ist": "2026-09-11T21:00:00+05:30",
+      "calculated_aqi": 45,
+      "official_aqi": 44,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T16:30:00Z",
+      "issue_time_ist": "2026-09-11T22:00:00+05:30",
+      "calculated_aqi": 44,
+      "official_aqi": 44,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T17:30:00Z",
+      "issue_time_ist": "2026-09-11T23:00:00+05:30",
+      "calculated_aqi": 44,
+      "official_aqi": 44,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T18:30:00Z",
+      "issue_time_ist": "2026-09-12T00:00:00+05:30",
+      "calculated_aqi": 43,
+      "official_aqi": 44,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T19:30:00Z",
+      "issue_time_ist": "2026-09-12T01:00:00+05:30",
+      "calculated_aqi": 41,
+      "official_aqi": 41,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T20:30:00Z",
+      "issue_time_ist": "2026-09-12T02:00:00+05:30",
+      "calculated_aqi": 41,
+      "official_aqi": 41,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T21:30:00Z",
+      "issue_time_ist": "2026-09-12T03:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 42,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T22:30:00Z",
+      "issue_time_ist": "2026-09-12T04:00:00+05:30",
+      "calculated_aqi": 41,
+      "official_aqi": 42,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-11T23:30:00Z",
+      "issue_time_ist": "2026-09-12T05:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 41,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T00:30:00Z",
+      "issue_time_ist": "2026-09-12T06:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 41,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T01:30:00Z",
+      "issue_time_ist": "2026-09-12T07:00:00+05:30",
+      "calculated_aqi": 41,
+      "official_aqi": 40,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T02:30:00Z",
+      "issue_time_ist": "2026-09-12T08:00:00+05:30",
+      "calculated_aqi": 40,
+      "official_aqi": 39,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T03:30:00Z",
+      "issue_time_ist": "2026-09-12T09:00:00+05:30",
+      "calculated_aqi": 41,
+      "official_aqi": 40,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T04:30:00Z",
+      "issue_time_ist": "2026-09-12T10:00:00+05:30",
+      "calculated_aqi": 41,
+      "official_aqi": 40,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T05:30:00Z",
+      "issue_time_ist": "2026-09-12T11:00:00+05:30",
+      "calculated_aqi": 40,
+      "official_aqi": 39,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T06:30:00Z",
+      "issue_time_ist": "2026-09-12T12:00:00+05:30",
+      "calculated_aqi": 40,
+      "official_aqi": 39,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T07:30:00Z",
+      "issue_time_ist": "2026-09-12T13:00:00+05:30",
+      "calculated_aqi": 40,
+      "official_aqi": 39,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T08:30:00Z",
+      "issue_time_ist": "2026-09-12T14:00:00+05:30",
+      "calculated_aqi": 44,
+      "official_aqi": 42,
+      "difference": 2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 23
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T09:30:00Z",
+      "issue_time_ist": "2026-09-12T15:00:00+05:30",
+      "calculated_aqi": 44,
+      "official_aqi": 43,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 23
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T10:30:00Z",
+      "issue_time_ist": "2026-09-12T16:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 40,
+      "difference": 2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 23
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T11:30:00Z",
+      "issue_time_ist": "2026-09-12T17:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 40,
+      "difference": 2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 23
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T12:30:00Z",
+      "issue_time_ist": "2026-09-12T18:00:00+05:30",
+      "calculated_aqi": 43,
+      "official_aqi": 41,
+      "difference": 2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 23
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T13:30:00Z",
+      "issue_time_ist": "2026-09-12T19:00:00+05:30",
+      "calculated_aqi": 43,
+      "official_aqi": 41,
+      "difference": 2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 23
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T14:30:00Z",
+      "issue_time_ist": "2026-09-12T20:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 42,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T15:30:00Z",
+      "issue_time_ist": "2026-09-12T21:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 42,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T16:30:00Z",
+      "issue_time_ist": "2026-09-12T22:00:00+05:30",
+      "calculated_aqi": 43,
+      "official_aqi": 42,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T17:30:00Z",
+      "issue_time_ist": "2026-09-12T23:00:00+05:30",
+      "calculated_aqi": 44,
+      "official_aqi": 43,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T18:30:00Z",
+      "issue_time_ist": "2026-09-13T00:00:00+05:30",
+      "calculated_aqi": 45,
+      "official_aqi": 44,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T19:30:00Z",
+      "issue_time_ist": "2026-09-13T01:00:00+05:30",
+      "calculated_aqi": 45,
+      "official_aqi": 44,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T20:30:00Z",
+      "issue_time_ist": "2026-09-13T02:00:00+05:30",
+      "calculated_aqi": 46,
+      "official_aqi": 45,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T21:30:00Z",
+      "issue_time_ist": "2026-09-13T03:00:00+05:30",
+      "calculated_aqi": 46,
+      "official_aqi": 45,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T22:30:00Z",
+      "issue_time_ist": "2026-09-13T04:00:00+05:30",
+      "calculated_aqi": 46,
+      "official_aqi": 45,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-12T23:30:00Z",
+      "issue_time_ist": "2026-09-13T05:00:00+05:30",
+      "calculated_aqi": 44,
+      "official_aqi": 45,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T00:30:00Z",
+      "issue_time_ist": "2026-09-13T06:00:00+05:30",
+      "calculated_aqi": 44,
+      "official_aqi": 45,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T01:30:00Z",
+      "issue_time_ist": "2026-09-13T07:00:00+05:30",
+      "calculated_aqi": 43,
+      "official_aqi": 44,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T02:30:00Z",
+      "issue_time_ist": "2026-09-13T08:00:00+05:30",
+      "calculated_aqi": 42,
+      "official_aqi": 43,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T03:30:00Z",
+      "issue_time_ist": "2026-09-13T09:00:00+05:30",
+      "calculated_aqi": 41,
+      "official_aqi": 42,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T04:30:00Z",
+      "issue_time_ist": "2026-09-13T10:00:00+05:30",
+      "calculated_aqi": 40,
+      "official_aqi": 41,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T05:30:00Z",
+      "issue_time_ist": "2026-09-13T11:00:00+05:30",
+      "calculated_aqi": 40,
+      "official_aqi": 41,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T06:30:00Z",
+      "issue_time_ist": "2026-09-13T12:00:00+05:30",
+      "calculated_aqi": 41,
+      "official_aqi": 41,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T07:30:00Z",
+      "issue_time_ist": "2026-09-13T13:00:00+05:30",
+      "calculated_aqi": 41,
+      "official_aqi": 41,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T08:30:00Z",
+      "issue_time_ist": "2026-09-13T14:00:00+05:30",
+      "calculated_aqi": 36,
+      "official_aqi": 37,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T09:30:00Z",
+      "issue_time_ist": "2026-09-13T15:00:00+05:30",
+      "calculated_aqi": 33,
+      "official_aqi": 34,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 19
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T10:30:00Z",
+      "issue_time_ist": "2026-09-13T16:00:00+05:30",
+      "calculated_aqi": 32,
+      "official_aqi": 33,
+      "difference": -1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 19
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T11:30:00Z",
+      "issue_time_ist": "2026-09-13T17:00:00+05:30",
+      "calculated_aqi": 30,
+      "official_aqi": 32,
+      "difference": -2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 19
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T12:30:00Z",
+      "issue_time_ist": "2026-09-13T18:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 19
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T13:30:00Z",
+      "issue_time_ist": "2026-09-13T19:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 19
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T14:30:00Z",
+      "issue_time_ist": "2026-09-13T20:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T15:30:00Z",
+      "issue_time_ist": "2026-09-13T21:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T16:30:00Z",
+      "issue_time_ist": "2026-09-13T22:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 19
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T17:30:00Z",
+      "issue_time_ist": "2026-09-13T23:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 18
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T18:30:00Z",
+      "issue_time_ist": "2026-09-14T00:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 18
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T19:30:00Z",
+      "issue_time_ist": "2026-09-14T01:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 18
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T20:30:00Z",
+      "issue_time_ist": "2026-09-14T02:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 18
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T21:30:00Z",
+      "issue_time_ist": "2026-09-14T03:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 18
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T22:30:00Z",
+      "issue_time_ist": "2026-09-14T04:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 18
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-13T23:30:00Z",
+      "issue_time_ist": "2026-09-14T05:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 17
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-14T00:30:00Z",
+      "issue_time_ist": "2026-09-14T06:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 16
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-14T01:30:00Z",
+      "issue_time_ist": "2026-09-14T07:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 16
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-14T02:30:00Z",
+      "issue_time_ist": "2026-09-14T08:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 16
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-14T03:30:00Z",
+      "issue_time_ist": "2026-09-14T09:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 16
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-14T04:30:00Z",
+      "issue_time_ist": "2026-09-14T10:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 16
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-14T05:30:00Z",
+      "issue_time_ist": "2026-09-14T11:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 16
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-14T06:30:00Z",
+      "issue_time_ist": "2026-09-14T12:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 17
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-14T07:30:00Z",
+      "issue_time_ist": "2026-09-14T13:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 18
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-14T08:30:00Z",
+      "issue_time_ist": "2026-09-14T14:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 18
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-14T09:30:00Z",
+      "issue_time_ist": "2026-09-14T15:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 19
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-14T10:30:00Z",
+      "issue_time_ist": "2026-09-14T16:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 19
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-14T11:30:00Z",
+      "issue_time_ist": "2026-09-14T17:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 19
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-14T12:30:00Z",
+      "issue_time_ist": "2026-09-14T18:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 19
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-14T13:30:00Z",
+      "issue_time_ist": "2026-09-14T19:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 19
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-14T14:30:00Z",
+      "issue_time_ist": "2026-09-14T20:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 18
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-14T15:30:00Z",
+      "issue_time_ist": "2026-09-14T21:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 18
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-14T16:30:00Z",
+      "issue_time_ist": "2026-09-14T22:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 19
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-14T17:30:00Z",
+      "issue_time_ist": "2026-09-14T23:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-14T18:30:00Z",
+      "issue_time_ist": "2026-09-15T00:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-14T19:30:00Z",
+      "issue_time_ist": "2026-09-15T01:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-14T20:30:00Z",
+      "issue_time_ist": "2026-09-15T02:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-14T21:30:00Z",
+      "issue_time_ist": "2026-09-15T03:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-14T22:30:00Z",
+      "issue_time_ist": "2026-09-15T04:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-14T23:30:00Z",
+      "issue_time_ist": "2026-09-15T05:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T00:30:00Z",
+      "issue_time_ist": "2026-09-15T06:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T01:30:00Z",
+      "issue_time_ist": "2026-09-15T07:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10",
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22,
+        "so2": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T02:30:00Z",
+      "issue_time_ist": "2026-09-15T08:00:00+05:30",
+      "calculated_aqi": 30,
+      "official_aqi": 30,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T03:30:00Z",
+      "issue_time_ist": "2026-09-15T09:00:00+05:30",
+      "calculated_aqi": 32,
+      "official_aqi": 32,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T04:30:00Z",
+      "issue_time_ist": "2026-09-15T10:00:00+05:30",
+      "calculated_aqi": 32,
+      "official_aqi": 32,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T05:30:00Z",
+      "issue_time_ist": "2026-09-15T11:00:00+05:30",
+      "calculated_aqi": 33,
+      "official_aqi": 32,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T06:30:00Z",
+      "issue_time_ist": "2026-09-15T12:00:00+05:30",
+      "calculated_aqi": 34,
+      "official_aqi": 33,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T07:30:00Z",
+      "issue_time_ist": "2026-09-15T13:00:00+05:30",
+      "calculated_aqi": 33,
+      "official_aqi": 31,
+      "difference": 2,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T08:30:00Z",
+      "issue_time_ist": "2026-09-15T14:00:00+05:30",
+      "calculated_aqi": 30,
+      "official_aqi": 29,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T09:30:00Z",
+      "issue_time_ist": "2026-09-15T15:00:00+05:30",
+      "calculated_aqi": 30,
+      "official_aqi": 29,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T10:30:00Z",
+      "issue_time_ist": "2026-09-15T16:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T11:30:00Z",
+      "issue_time_ist": "2026-09-15T17:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T12:30:00Z",
+      "issue_time_ist": "2026-09-15T18:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T13:30:00Z",
+      "issue_time_ist": "2026-09-15T19:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T14:30:00Z",
+      "issue_time_ist": "2026-09-15T20:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T15:30:00Z",
+      "issue_time_ist": "2026-09-15T21:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T16:30:00Z",
+      "issue_time_ist": "2026-09-15T22:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T17:30:00Z",
+      "issue_time_ist": "2026-09-15T23:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T18:30:00Z",
+      "issue_time_ist": "2026-09-16T00:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T19:30:00Z",
+      "issue_time_ist": "2026-09-16T01:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 22
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T20:30:00Z",
+      "issue_time_ist": "2026-09-16T02:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T21:30:00Z",
+      "issue_time_ist": "2026-09-16T03:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T22:30:00Z",
+      "issue_time_ist": "2026-09-16T04:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 19
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-15T23:30:00Z",
+      "issue_time_ist": "2026-09-16T05:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 19
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-16T00:30:00Z",
+      "issue_time_ist": "2026-09-16T06:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 19
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-16T01:30:00Z",
+      "issue_time_ist": "2026-09-16T07:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 19
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-16T02:30:00Z",
+      "issue_time_ist": "2026-09-16T08:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 19
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-16T03:30:00Z",
+      "issue_time_ist": "2026-09-16T09:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 19
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-16T04:30:00Z",
+      "issue_time_ist": "2026-09-16T10:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 19
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-16T05:30:00Z",
+      "issue_time_ist": "2026-09-16T11:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-16T06:30:00Z",
+      "issue_time_ist": "2026-09-16T12:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-16T07:30:00Z",
+      "issue_time_ist": "2026-09-16T13:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-16T08:30:00Z",
+      "issue_time_ist": "2026-09-16T14:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-16T09:30:00Z",
+      "issue_time_ist": "2026-09-16T15:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-16T10:30:00Z",
+      "issue_time_ist": "2026-09-16T16:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "so2": 21
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-16T11:30:00Z",
+      "issue_time_ist": "2026-09-16T17:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10",
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 20,
+        "so2": 20
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-16T12:30:00Z",
+      "issue_time_ist": "2026-09-16T18:00:00+05:30",
+      "calculated_aqi": 29,
+      "official_aqi": 29,
+      "difference": 0,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10",
+        "so2"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 19,
+        "so2": 19
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-16T13:30:00Z",
+      "issue_time_ist": "2026-09-16T19:00:00+05:30",
+      "calculated_aqi": 32,
+      "official_aqi": 32,
+      "difference": 0,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 19
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-16T14:30:00Z",
+      "issue_time_ist": "2026-09-16T20:00:00+05:30",
+      "calculated_aqi": 33,
+      "official_aqi": 32,
+      "difference": 1,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 19
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-16T15:30:00Z",
+      "issue_time_ist": "2026-09-16T21:00:00+05:30",
+      "calculated_aqi": 32,
+      "official_aqi": 31,
+      "difference": 1,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 19
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-16T16:30:00Z",
+      "issue_time_ist": "2026-09-16T22:00:00+05:30",
+      "calculated_aqi": 34,
+      "official_aqi": 33,
+      "difference": 1,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 19
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-16T17:30:00Z",
+      "issue_time_ist": "2026-09-16T23:00:00+05:30",
+      "calculated_aqi": 35,
+      "official_aqi": 34,
+      "difference": 1,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 18
+      }
+    },
+    {
+      "issue_time_utc": "2026-09-16T18:30:00Z",
+      "issue_time_ist": "2026-09-17T00:00:00+05:30",
+      "calculated_aqi": 36,
+      "official_aqi": 35,
+      "difference": 1,
+      "in_evaluation_period": false,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 17
+      }
+    }
+  ],
+  "database_modified": false,
+  "calculation_method_changed": false,
+  "limitations": [
+    "This is source/index validation, not forecasting accuracy.",
+    "The first source day lacks previous-day concentration history. Boundary differences are not proven to be caused solely by this.",
+    "Remaining differences can involve rounding and production QC/aggregation conventions; exact causes are not established.",
+    "Source-boundary issue times are retained in the report, but only the predeclared evaluation period enters the headline metrics.",
+    "One station and one short, mostly Good period do not validate all stations or severe episodes."
+  ],
+  "generated_at_utc": "2026-11-28T06:07:13.873664+00:00",
+  "category_disagreements": [
+    {
+      "issue_time_utc": "2026-09-10T10:30:00Z",
+      "issue_time_ist": "2026-09-10T16:00:00+05:30",
+      "calculated_aqi": 51,
+      "official_aqi": 50,
+      "difference": 1,
+      "in_evaluation_period": true,
+      "has_preceding_24h_in_dataset": true,
+      "dominant_pollutants": [
+        "pm10"
+      ],
+      "dominant_valid_hours": {
+        "pm10": 22
+      }
+    }
+  ],
+  "partial_hour_diagnostics": {
+    "posthoc": true,
+    "used_for_headline": false,
+    "results": {
+      "include_partial_hour_means": {
+        "pairs": 144,
+        "exact_matches": 104,
+        "within_one_point": 144,
+        "mean_signed_error": 0.18055555555555555,
+        "mae": 0.2777777777777778,
+        "rmse": 0.5270462766947299,
+        "maximum_absolute_error": 1,
+        "category_matches": 144
+      },
+      "include_partial_quarter_weighted": {
+        "pairs": 144,
+        "exact_matches": 100,
+        "within_one_point": 140,
+        "mean_signed_error": 0.2222222222222222,
+        "mae": 0.3333333333333333,
+        "rmse": 0.6236095644623235,
+        "maximum_absolute_error": 2,
+        "category_matches": 144
+      }
+    },
+    "interpretation": "Partial-hour treatment can explain some differences. These candidates are not validated on an untouched period and are not deployed."
+  }
+}

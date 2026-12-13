@@ -1,0 +1,76 @@
+Shwas local prototype (Windows)
+
+Run commands in PowerShell from this folder:
+
+1. Install or repair dependencies:
+   .\Setup-Shwas.ps1
+   A missing frontend\.env.local is copied from frontend\.env.example.
+   Both VITE_API_BASE_URL and VITE_OPERATIONS_API should point to port 8001
+   when running this combined backend. The operations URL includes
+   /api/v2/operations. Restart Vite after changing these settings.
+
+2. Configure local MySQL 8 on 127.0.0.1:3306 using backend\.env.
+   The application uses only database shwas_v2. Keep credentials private.
+   Restore a new database with the existing import logic and saved reviews:
+   .\backend\.venv\Scripts\python.exe -B backend\scripts\restore_local_data.py
+   This can take several minutes. It retains the original model station IDs.
+   Original reports are preserved under .local\reference-reports.
+   Stop Shwas before restoring data; imports and live sync share one DB lease.
+   Downloaded CSV/XLSX files alone are not a database backup.
+
+3. Check setup without writing to the database:
+   .\backend\.venv\Scripts\python.exe -B backend\scripts\check_runtime.py
+
+4. Start:
+   .\Start-Shwas.ps1
+   Use -NoBrowser to leave the browser closed.
+   Dashboard: http://127.0.0.1:5174
+   API: http://127.0.0.1:8001
+   Readiness: http://127.0.0.1:8001/api/v2/ready
+
+5. Stop:
+   .\Stop-Shwas.ps1
+
+Survey and waste-check overlays reuse saved source geometry and observations:
+   /api/v2/stations/latest-records (stored bulletin, independent of inference)
+   /api/v2/sensor-survey-candidates
+   /api/v2/waste-burning-checks
+Refresh their public map evidence with:
+   .\backend\.venv\Scripts\python.exe -B backend\scripts\collect_spatial_evidence.py geography --layers coastline,restricted,receptors,public_sites,roads,waste_sites
+Ward road choices use the dedicated roads snapshot, with emissions as a fallback.
+Latest-record indexes are installed at backend startup. Station bulletins and
+map overlays use separate display workers so forecast jobs do not block them.
+The frontend retains the three source-backed display snapshots in public/data.
+If a display request takes over five seconds, these dated records remain usable;
+observation ages are recalculated, and old readings never become current inputs.
+Satellite heat detections and mapped landfills are inspection context, not
+confirmed waste-burning incidents. Bandra's empty station record can show a
+separate named Kherwadi/Bandra East area reference, retaining its original time.
+
+The launcher checks setup and occupied ports before starting hidden background
+services. Logs and process receipts are in .local. Stop-Shwas stops only the
+recorded processes whose start times still match their receipts.
+
+Collection uses the existing hourly pipeline while the backend is running.
+The launcher's first sync requests the last 72 hours using the existing recent
+refresh option; later cycles use the normal incremental collection behavior.
+Inspect /api/v2/sources for collector status and upstream observation lag.
+Readiness checks local setup, not fresh observations or forecast accuracy.
+
+Station bulletins prefer qualified current AQI, then the latest real historical
+record with its original date, age and source. Historical records never become
+current measurements or forecast inputs. When a forecast cannot be issued,
+recorded trends are shown instead. Locations without a model estimate may show
+a separately labelled nearby station reference. A station with no supplied
+record shows explanatory city context, never an invented station measurement.
+
+Reading trust: each displayed concentration includes its own source, observation
+time, native unit and freshness. Sampling coverage is reported only when stored
+for that exact source record; otherwise it is explicitly unknown. AQI rolling
+window coverage is separate from within-hour sampling coverage. The AQI driver
+uses matching backend rolling sub-indices, including ties and all seven supported
+pollutants. City figures disclose the existing aggregation method and coverage;
+they are Shwas summaries, not official Mumbai city AQI measurements.
+
+No AQI formula, unit conversion, quality gate, station exclusion, model routing,
+forecast algorithm or trained model is changed by these startup utilities.
