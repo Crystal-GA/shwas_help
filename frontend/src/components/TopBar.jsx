@@ -3,8 +3,7 @@ import './TopBar.css';
 import { useLang, useT } from '../i18n/LangContext';
 import { LANGUAGES } from '../i18n/translations';
 
-export default function TopBar({ lastUpdated, dataSource, view = 'map', onNavigate }) {
-  const [now, setNow] = useState(new Date());
+export default function TopBar({ lastUpdated, dataSource, streamState, view = 'map', onNavigate }) {  const [now, setNow] = useState(new Date());
   const { lang, setLang } = useLang();
   const t = useT();
 
@@ -59,6 +58,12 @@ export default function TopBar({ lastUpdated, dataSource, view = 'map', onNaviga
               onClick={() => onNavigate('report')}>
               Report of localities
             </button>
+              <button type="button"
+              className={`topbar__tab${view === 'community' ? ' topbar__tab--active' : ''}`}
+              aria-current={view === 'community' ? 'page' : undefined}
+              onClick={() => onNavigate('community')}>
+              Community
+            </button>
           </nav>
         )}
       </div>
@@ -71,7 +76,8 @@ export default function TopBar({ lastUpdated, dataSource, view = 'map', onNaviga
             <span className="topbar__updated">
               Data as of {updStr}
               {dataSource && (
-                <span className={`topbar__badge topbar__badge--${dataSource.kind}`}>
+                <span className={`topbar__badge topbar__badge--${dataSource.kind}`}
+                  title={dataSource.kind === 'live' ? `Fetched from the Shwas API. Source stations report about once an hour. Instant updates: ${streamState === 'connected' ? 'connected' : 'reconnecting'}.` : 'The API did not answer, so a saved copy is shown.'}>
                   {dataSource.kind === 'live' ? 'Live' : 'Offline copy'}
                 </span>
               )}

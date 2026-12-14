@@ -50,13 +50,13 @@ async def lifespan(app):
 app = FastAPI(title="Shwas air quality backend", version="0.1.0", lifespan=lifespan)
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
+    allow_origins=[*filter(None, os.environ.get("SHWAS_CORS_ORIGINS", "").split(",")),
         "http://localhost:5173",
         "http://127.0.0.1:5173",
         "http://localhost:5174",
         "http://127.0.0.1:5174",
     ],
-    allow_methods=["GET", "POST", "PUT"],
+    allow_methods=["GET", "POST", "PUT", "PATCH"],
     allow_headers=["*"],
 )
 service = SelectedService(BACKEND)
@@ -64,6 +64,10 @@ from app.services.situation import SituationMonitor
 situation = SituationMonitor(service)
 from app.operations_api import router as operations_router
 app.include_router(operations_router)
+from app import community
+app.include_router(community.router)
+from app.stream import build_router as build_live_router
+app.include_router(build_live_router(BACKEND, collector))
 from app.services.map_data import MapData
 map_data = MapData(service)
 

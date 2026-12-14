@@ -47,3 +47,18 @@
 @keyframes wpb-shimmer{to{background-position:-200% 0}}
 @media(max-width:800px){.wpb{padding:14px}.wpb-summary{grid-template-columns:repeat(2,minmax(0,1fr))}.wpb-detail__grid{grid-template-columns:1fr}.wpb-head{flex-direction:column}}
 @media(prefers-reduced-motion:reduce){.wpb-skeleton{animation:none}}
+.wpb-viz{display:grid;grid-template-columns:minmax(260px,1fr) 1.6fr;gap:12px;margin-bottom:16px}
+.wpb-viz__card{background:#fff;border:1px solid #d6e3db;border-radius:14px;padding:14px 16px}
+.wpb-viz__card h2{margin:0 0 10px;font-size:15px}
+.wpb-viz__donut{display:flex;gap:16px;align-items:center}
+.wpb-viz__donut ul{list-style:none;margin:0;padding:0;font-size:13px;display:flex;flex-direction:column;gap:6px}
+.wpb-viz__donut li{display:flex;align-items:center;gap:8px}
+.wpb-viz__donut li b{margin-left:auto;padding-left:14px}
+.wpb-viz__donut i{width:10px;height:10px;border-radius:3px}
+.wpb-top{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+.wpb-top li{display:grid;grid-template-columns:64px 1fr 64px;gap:10px;align-items:center;font-size:13px}
+.wpb-top__name{font-weight:700}
+.wpb-top__bar{height:12px;background:#e9f0ec;border-radius:7px;overflow:hidden}
+.wpb-top__bar i{display:block;height:100%;border-radius:7px;transition:width .8s ease}
+.wpb-top__aqi{text-align:right;color:#5b7367;font-variant-numeric:tabular-nums}
+@media(max-width:800px){.wpb-viz{grid-template-columns:1fr}}

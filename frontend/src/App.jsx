@@ -19,7 +19,7 @@ import RightPanel from './components/RightPanel';
 const WardPriorityBoard = React.lazy(() => import('./components/WardPriorityBoard'));
 const ShwasMap = React.lazy(() => import('./components/ShwasMap'));
 const LocalityReport = React.lazy(() => import('./components/LocalityReport'));
-
+const CommunityReports = React.lazy(() => import('./components/CommunityReports'));
 import { getCategory } from './utils/aqi';
 import {citySummary} from './utils/readingTrust';
 import { ptInFeature } from './utils/geo';
@@ -85,6 +85,7 @@ export default function App() {
     forecastDetails,
     lastUpdated,
     dataSource,
+    streamState,
     backendDown,
     loading,
     retry,
@@ -212,11 +213,12 @@ export default function App() {
     ? forecastLoadingId === selectedStation.id && !stationForecast
     : pointForecastLoading;
 
-  if (view === 'operations') return <div className="app"><TopBar lastUpdated={lastUpdated} dataSource={dataSource} view={view} onNavigate={setView}/><React.Suspense fallback={<main className="wpb"><div className="wpb-skeleton"/></main>}><WardPriorityBoard wards={exposure?.wards ?? []} stations={stations} lastUpdated={lastUpdated} loading={loading}/></React.Suspense></div>;
+  if (view === 'operations') return <div className="app"><TopBar lastUpdated={lastUpdated} dataSource={dataSource} streamState={streamState} view={view} onNavigate={setView}/><React.Suspense fallback={<main className="wpb"><div className="wpb-skeleton"/></main>}><WardPriorityBoard wards={exposure?.wards ?? []} stations={stations} lastUpdated={lastUpdated} loading={loading}/></React.Suspense></div>;
 
+  if (view === 'community') return <div className="app"><TopBar lastUpdated={lastUpdated} dataSource={dataSource} streamState={streamState} view={view} onNavigate={setView}/><React.Suspense fallback={<main className="cr"><div className="cr-skel"/></main>}><CommunityReports wards={exposure?.wards ?? []}/></React.Suspense></div>;
   if (view === 'report') return (
     <div className="app">
-      <TopBar lastUpdated={lastUpdated} dataSource={dataSource} view={view} onNavigate={setView} />
+      <TopBar lastUpdated={lastUpdated} dataSource={dataSource} streamState={streamState} view={view} onNavigate={setView} />
       <React.Suspense fallback={<main className="loc-report"><div className="loc-report__skeleton" /></main>}>
         <LocalityReport
           wards={exposure?.wards ?? []}
@@ -231,7 +233,7 @@ export default function App() {
 
   return (
     <div className="app">
-      <TopBar lastUpdated={lastUpdated} dataSource={dataSource} view={view} onNavigate={setView} />
+      <TopBar lastUpdated={lastUpdated} dataSource={dataSource} streamState={streamState} view={view} onNavigate={setView} />
 
       {/* Backend-unreachable banner */}
       {backendDown && (

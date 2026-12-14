@@ -1,3 +1,4 @@
+import { subscribeLive } from '../utils/liveStream';
 import { useState, useEffect, useCallback, useRef } from 'react';
 import {trackReadingChanges} from '../utils/livePriorities';
 import {coreApi} from '../utils/coreApi';
@@ -27,6 +28,7 @@ export function useLiveData() {
   const [lastUpdated, setLastUpdated] = useState(null);
   const [backendDown, setBackendDown] = useState(false);
   const [dataSource, setDataSource] = useState(null);
+  const [streamState, setStreamState] = useState('connecting');
   const [featureStatus,setFeatureStatus]=useState({sensors:{available:true},wasteBurn:{available:true}});
   const [loading, setLoading] = useState(true);
 
@@ -110,7 +112,9 @@ export function useLiveData() {
     const interval = setInterval(() => { if (!document.hidden) fetchLiveData(false); }, REFRESH_MS);
     const onVisible = () => { if (!document.hidden) fetchLiveData(false); };
     document.addEventListener('visibilitychange', onVisible);
-    return () => { clearInterval(interval); document.removeEventListener('visibilitychange', onVisible); };
+    // The backend pushes an event the moment a new batch lands; polling stays as a safety net.
+    const unsubscribe = subscribeLive(() => fetchLiveData(false), setStreamState);
+    return () => { clearInterval(interval); document.removeEventListener('visibilitychange', onVisible); unsubscribe(); };
   }, [fetchLiveData]);
 
   const retry = useCallback(() => {
@@ -201,5 +205,6 @@ export function useLiveData() {
     fetchAttributionFor,
     fetchForecastFor,
     dataSource,
+    streamState,
   };
 }

@@ -1,6 +1,8 @@
 import React, {useMemo, useState} from 'react';
 import './WardPriorityBoard.css';
 import {getAQIColorSmooth} from '../utils/aqi';
+import Donut from './charts/Donut';
+import CountUp from './charts/CountUp';
 import {buildBoard, summarize, filterAndSort, toCsv, TIERS} from '../utils/wardPriority';
 
 const TIER_FILTERS = [['all', 'All wards'], ['act', 'Act now'], ['watch', 'Watch'], ['routine', 'Routine']];
@@ -21,18 +23,47 @@ function Summary({summary, lastUpdated}) {
   const cards = [
     ['Act now', summary.act, 'wards above AQI 200 or high exposure', 'act'],
     ['Watch', summary.watch, 'wards in the AQI 101–200 range', 'watch'],
-    ['People above AQI 200', compact(summary.exposedAbove200), 'living in the wards marked Act now', 'info'],
-    ['Measured wards', `${summary.measured}/${summary.total}`, 'the rest are modelled estimates', 'info'],
+    ['People above AQI 200', summary.exposedAbove200, 'living in the wards marked Act now', 'info'],    ['Measured wards', `${summary.measured}/${summary.total}`, 'the rest are modelled estimates', 'info'],
   ];
   return (
     <div className="wpb-summary" role="list">
       {cards.map(([label, value, note, kind]) => (
         <div key={label} role="listitem" className={`wpb-card wpb-card--${kind}`}>
-          <small>{label}</small><strong>{value}</strong><span>{note}</span>
-        </div>
+          <small>{label}</small><strong>{typeof value === 'number' ? <CountUp value={value} /> : value}</strong><span>{note}</span>        </div>
       ))}
       {lastUpdated && <p className="wpb-asof">Data as of {new Date(lastUpdated).toLocaleString('en-IN', {timeZone: 'Asia/Kolkata', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit'})} IST</p>}
     </div>
+  );
+}
+
+const TIER_COLORS = {act: '#c4483f', watch: '#e0b341', routine: '#3e9c78', nodata: '#b9c7bf'};
+
+function Visuals({summary, board}) {
+  const slices = [['act', 'Act now'], ['watch', 'Watch'], ['routine', 'Routine'], ['nodata', 'No data']].map(([k, label]) => ({label, value: summary[k], color: TIER_COLORS[k]}));
+  const top = [...board].filter(r => r.score != null).sort((a, b) => b.score - a.score).slice(0, 6);
+  if (!board.length) return null;
+  return (
+    <section className="wpb-viz" aria-label="Ward overview charts">
+      <div className="wpb-viz__card">
+        <h2>Ward status</h2>
+        <div className="wpb-viz__donut">
+          <Donut slices={slices} centre={summary.total} sub="wards" />
+          <ul>{slices.map(s => <li key={s.label}><i style={{background: s.color}} />{s.label}<b>{s.value}</b></li>)}</ul>
+        </div>
+      </div>
+      <div className="wpb-viz__card">
+        <h2>Highest exposure</h2>
+        <ol className="wpb-top">
+          {top.map(r => (
+            <li key={r.id}>
+              <span className="wpb-top__name">{r.name}</span>
+              <div className="wpb-top__bar"><i style={{width: `${r.score}%`, background: getAQIColorSmooth(r.aqi)}} /></div>
+              <span className="wpb-top__aqi">AQI {r.aqi}</span>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
   );
 }
 
@@ -103,6 +134,7 @@ export default function WardPriorityBoard({wards = [], stations = [], lastUpdate
       {loading && !board.length ? <div className="wpb-skeleton" aria-busy="true" /> : (
         <>
           <Summary summary={summary} lastUpdated={lastUpdated} />
+          <Visuals summary={summary} board={board} />
           <div className="wpb-controls">
             <div role="group" aria-label="Filter by priority" className="wpb-chips">
               {TIER_FILTERS.map(([key, label]) => (

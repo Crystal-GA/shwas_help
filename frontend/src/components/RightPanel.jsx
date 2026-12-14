@@ -18,9 +18,9 @@ import ExplainCard from './ExplainCard';
 import PollutantBars from './PollutantsBars';
 import ProviderReadings from './ProviderReadings';
 import {StationBulletin, StationReadings, RecordedHistory} from './StationBulletin';
-import {aqiDisplay, forecastNotice, retainedHistory} from '../utils/availability';
+import {aqiDisplay, forecastNotice, retainedHistory, recordedSeries} from '../utils/availability';
 import {pointReadings} from '../utils/readingTrust';
-
+import PlaceSnapshot from './PlaceSnapshot';
 // ── Compass helper ───────────────────────────────────────────────────
 const COMPASS_LABELS = [
   'north', 'north-east', 'east', 'south-east',
@@ -81,6 +81,7 @@ export default function RightPanel({
   const isOpen = !!(selectedContext || loading || error);
   const [width,setWidth]=useState(380);
   const [collapsed,setCollapsed]=useState(false);
+  const [techOpen,setTechOpen]=useState(false);
   const [now,setNow]=useState(Date.now);
   useEffect(()=>{const timer=setInterval(()=>setNow(Date.now()),60000);return()=>clearInterval(timer);},[]);
   const dragRef=useRef(null);
@@ -112,7 +113,11 @@ export default function RightPanel({
   }:null;
   const futureAqi=(forecast??[]).filter(r=>Number.isFinite(r.aqi)&&Date.parse(r.timestamp)>now).length;
   const futurePollutants=(analysis?.chart??analysis?.forecast??[]).some(r=>Date.parse(r.target_time_utc??r.timestamp)>now&&Object.values(r.pollutants??{}).some(p=>Number.isFinite(p.value)));
-
+  // Visual summary inputs. History falls back to retained station records when the API has none.
+  const snapshotHistory = recordedSeries(analysis?.history ?? (selectedStation ? retainedHistory(selectedStation) : null), 'aqi');
+  const rawPollutants = selectedStation?.display_pollutants ?? selectedStation?.current_pollutants ?? pointReadings(analysis);
+  const snapshotPollutants = Object.fromEntries(Object.entries(rawPollutants ?? {}).map(([k, v]) => [k, typeof v === 'number' ? v : v?.value]));
+  for (const k of ['pm25', 'pm10', 'no2', 'so2', 'o3']) if (!Number.isFinite(snapshotPollutants[k]) && Number.isFinite(selectedStation?.[k])) snapshotPollutants[k] = selectedStation[k];
   const fmtTime = iso => {
     try {
       return new Date(iso ?? now).toLocaleTimeString('en-IN', {
@@ -150,6 +155,22 @@ export default function RightPanel({
       </div>
 
       <div className="rp-body">
+        {selectedContext && (
+          <PlaceSnapshot
+            name={name}
+            aqi={aqi}
+            asOf={record?.as_of_utc ?? analysis?.current_aqi?.issue_time_utc}
+            estimated={!selectedStation && !reference}
+            forecast={forecast}
+            history={snapshotHistory}
+            pollutants={snapshotPollutants}
+            wind={attribution?.wind}
+            fires={attribution?.fires}
+            loadingForecast={forecastLoading}
+          />
+        )}
+        <details className="rp-tech" open={techOpen || !!error} onToggle={e => setTechOpen(e.currentTarget.open)}>
+          <summary>Technical details and data sources</summary>
         {selectedStation && <StationBulletin station={selectedStation} referenceAqi={referenceAqi}/>}
         {!selectedStation&&record&&<StationBulletin station={{name,display_aqi:record}}/>}
         {!selectedStation&&reference&&analysis?.history&&<RecordedHistory history={analysis.history} notice={`Recorded observations at ${reference.reference_station.name}; not measurements at the clicked location.`}/>}
@@ -319,7 +340,9 @@ export default function RightPanel({
             )}
           </>
         )}
+        </details>
       </div>
     </aside>
   );
 }
+    

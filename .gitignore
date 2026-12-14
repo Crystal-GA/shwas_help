@@ -61,3 +61,6 @@ backend/models/experiments/
 
 # Runtime temp files written by the backend before atomic replace
 *.tmp
+# Community reports (user uploads, never commit)
+backend/data/community.db
+backend/data/community_photos/
