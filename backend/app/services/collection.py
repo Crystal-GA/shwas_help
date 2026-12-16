@@ -5,6 +5,7 @@ import os
 import subprocess
 import sys
 import threading
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -20,7 +21,9 @@ class LiveCollector:
         self.process = None
         self.last_exit_code = None
         self.on_success = None
-
+        self.wake_event = threading.Event()   # set by sync_now() to skip the wait
+        self.last_finished_utc = None
+        self.last_requested_utc = None
     def start(self):
         if self.thread and self.thread.is_alive():
             return
@@ -29,6 +32,34 @@ class LiveCollector:
             target=self._run, name="shwas-live-collector", daemon=True
         )
         self.thread.start()
+
+    def _sleep(self, seconds):
+        """Wait for the next cycle. Returns True if the collector must stop.
+        A call to sync_now() ends the wait early so a person can force a refresh."""
+        end = time.monotonic() + max(0, seconds)
+        while True:
+            left = end - time.monotonic()
+            if left <= 0:
+                return False
+            if self.stop_event.wait(min(left, 1)):
+                return True
+            if self.wake_event.is_set():
+                self.wake_event.clear()
+                return False
+
+    def sync_now(self, cooldown_seconds=300):
+        """Ask for an immediate sync. Returns (accepted, reason)."""
+        if self.process is not None and self.process.poll() is None:
+            return False, "A sync is already running."
+        now = time.monotonic()
+        if self.last_requested_utc and now - self.last_requested_utc < cooldown_seconds:
+            wait = int(cooldown_seconds - (now - self.last_requested_utc))
+            return False, f"A refresh was just requested. Try again in {wait} s."
+        self.last_requested_utc = now
+        if not (self.thread and self.thread.is_alive()):
+            self.start()
+        self.wake_event.set()
+        return True, "Refresh started."
 
     def _run(self):
         reports = self.backend / "reports"
@@ -55,7 +86,7 @@ class LiveCollector:
                     datetime.now(timezone.utc)
                     - datetime.fromisoformat(completed.replace("Z", "+00:00"))
                 ).total_seconds()
-                if self.stop_event.wait(max(0, self.interval_seconds - elapsed)):
+                if self._sleep(self.interval_seconds - elapsed):
                     return
         except (OSError, ValueError, TypeError):
             pass
@@ -85,6 +116,7 @@ class LiveCollector:
                             self.process.terminate()
                             break
                     self.last_exit_code = self.process.wait()
+                    self.last_exit_code = self.process.wait()                    
                     if self.last_exit_code == 0:
                         initial_recent = None
                 except OSError as exc:
@@ -109,9 +141,7 @@ class LiveCollector:
                 except Exception:
                     import logging
                     logging.exception('Model maintenance failed; incumbent models retained')
-            if self.stop_event.wait(
-                self.interval_seconds if self.last_exit_code == 0 else 5 * 60
-            ):
+            if self._sleep(self.interval_seconds if self.last_exit_code == 0 else 5 * 60):
                 break
 
     def refresh_thermal_if_due(self):
@@ -148,6 +178,7 @@ class LiveCollector:
             "collecting": self.process is not None and self.process.poll() is None,
             "interval_hours": self.interval_seconds / 3600,
             "last_exit_code": self.last_exit_code,
+            "last_finished_utc": self.last_finished_utc,
             "runs_only_while_backend_running": True,
         }
 

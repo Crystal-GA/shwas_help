@@ -7,8 +7,9 @@ browser tab to refetch immediately, so the UI never waits for its poll timer.
 import asyncio, json
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from fastapi import APIRouter, Request
+from fastapi import APIRouter, HTTPException, Request
 from fastapi.responses import StreamingResponse
+from app.live_health import diagnose
 
 WATCHED = ("reports/source_sync.json", "reports/live_history.json")
 
@@ -42,6 +43,20 @@ def build_router(backend: Path, collector):
             "collector": status,
             "update_cadence": "Source stations report about once an hour; the app is told the moment a new batch lands.",
         }
+
+    @router.get("/live-health")
+    def live_health(deep: bool = False):
+        """Checklist of why data may be stale. deep=true also tests MySQL and the OpenAQ connection."""
+        return diagnose(backend, collector, deep=deep)
+
+    @router.post("/sync-now")
+    def sync_now():
+        if collector is None:
+            raise HTTPException(503, "Collector is not available.")
+        accepted, message = collector.sync_now()
+        if not accepted:
+            raise HTTPException(429, message)
+        return {"started": True, "message": message}
 
     @router.get("/stream")
     async def stream(request: Request):

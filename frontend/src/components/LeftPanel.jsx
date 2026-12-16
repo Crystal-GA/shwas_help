@@ -1,9 +1,12 @@
 import React, { useState, useRef, useEffect } from 'react';
 import './LeftPanel.css';
-import { getCategory, CATS } from '../utils/aqi';
+import { getCategory, CATS, AQI_RAMP } from '../utils/aqi';
 import { EstimateCard } from './StationDetail';
 import './StationDetail.css';
 import LivePriorities from './LivePriorities';
+import LiveHealthCard from './LiveHealthCard';
+import NeighbourhoodReports from './NeighbourhoodReports';
+import './LeftPanelPolish.css';
 import {aqiDisplay} from '../utils/availability';
 import {ist} from '../utils/coreApi';
 import {SENSOR_MARKER_LIMIT} from '../utils/api';
@@ -99,6 +102,12 @@ function CityAQICard({ aqi, loading, overview }) {
           <p className="city-card__desc">{aqi==null?'No verified records are available for this summary.':'Conditions differ by location. See observation dates in the summary details.'}</p>
         </div>
       </div>
+      {aqi != null && (
+        <div className="city-card__scale" role="img" aria-label={`AQI ${aqi} on a scale of 0 to 500`}>
+          <div className="city-card__ramp" style={{ background: `linear-gradient(90deg, ${AQI_RAMP.map(([v, c]) => `${c} ${(v / 5)}%`).join(', ')})` }} />
+          <i style={{ left: `${Math.min(100, Math.max(0, (aqi / 500) * 100))}%`, background: cat.color }} />
+        </div>
+      )}
       <details className="city-summary-details"><summary>How this summary is calculated</summary><p>{overview?.coverage}</p><p>{overview?.method}</p>{overview?.earliest&&<p>Record / calculation origins: {ist(overview.earliest)} – {ist(overview.latest)} IST.</p>}<p>{overview?.note}</p></details>
     </div>
   );
@@ -465,6 +474,7 @@ export default function LeftPanel({
   // Click-to-estimate card
   clickEstimate,
   onCloseEstimate,
+  onRefetch,
 }) {
   return (
     <aside className="panel" aria-label="Station controls">
@@ -474,13 +484,15 @@ export default function LeftPanel({
       {/* 2 City AQI card */}
       <CityAQICard aqi={cityAqi} loading={loading} historical={overviewHistorical} overview={overview}/>
       {!loading&&<LivePriorities situation={situation} stations={stations} observations={readingChanges} onSelect={onSelectStation} offline={backendDown}/>}
-
+      {!loading&&<LiveHealthCard currentCount={(stations??[]).filter(s=>s.is_current_aqi).length} total={(stations??[]).length} offline={backendDown} onRefreshed={onRefetch}/>}
       {/* 3 Ward cards */}
       <WardCards cleanest={cleanest} worst={worst} loading={loading} />
 
       {/* 3b Population exposure bar */}
       <PopulationExposure wardExposure={wardExposure} loading={loading} />
 
+      {/* 3c Reports from local people */}
+      <NeighbourhoodReports wards={wardExposure?.wards ?? []} selectedWard={selectedStation?.ward ? String(selectedStation.ward) : null} />
       <div className="panel__divider" />
 
       {/* 4 Layer toggles */}

@@ -131,3 +131,8 @@
   stroke: var(--forest);
   stroke-width: 3;
 }
+/* Colour key under the pollutant forecast chart */
+.pa-bands{list-style:none;display:flex;flex-wrap:wrap;gap:6px 12px;margin:6px 0 2px;padding:0;font-size:11px;color:var(--muted)}
+.pa-bands li{display:flex;align-items:center;gap:5px}
+.pa-bands i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.pa-chart-title{font-weight:700}

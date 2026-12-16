@@ -8,7 +8,9 @@ import {
   XAxis,
   YAxis,
   Tooltip,
+  ReferenceArea,
 } from "recharts";
+import {hasBands, bandsFor, bandColor, niceMax} from '../utils/pollutantBands';
 import {
   LABELS,
   unitLabel,
@@ -50,6 +52,13 @@ export default function PredictionAnalysis({ analysis, station }) {
       .filter(finite),
   );
   const unit = relative ? "%" : unitLabel(pollutant);
+    // Colour: bands behind the line only for a concentration in ug/m3 with known CPCB limits.
+  const coloured = !relative && hasBands(pollutant) && /µg|ug/i.test(String(unit));
+  const dataMax = Math.max(0, ...series.flatMap(r => [r.value, Array.isArray(r.range) ? r.range[1] : null]).filter(Number.isFinite));
+  const yMax = coloured ? niceMax(Math.max(dataMax * 1.25, bandsFor(pollutant, Infinity)[1]?.y1 ?? 0)) : undefined;
+  const bands = coloured ? bandsFor(pollutant, yMax) : [];
+  const peak = series.reduce((a, r) => (Number.isFinite(r.value) && (!a || r.value > a.value) ? r : a), null);
+  const lineColor = coloured && peak ? bandColor(pollutant, peak.value) : 'var(--forest)';
   return (
     <section
       className="prediction-analysis"
@@ -110,8 +119,14 @@ export default function PredictionAnalysis({ analysis, station }) {
               data={series}
               margin={{ top: 10, right: 8, left: -18, bottom: 0 }}
             >
-              <CartesianGrid strokeDasharray="3 4" vertical={false} />
-              <XAxis
+              <defs>
+                <linearGradient id="paArea" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stopColor={lineColor} stopOpacity={0.55} />
+                  <stop offset="100%" stopColor={lineColor} stopOpacity={0.04} />
+                </linearGradient>
+              </defs>
+              {bands.map(b => <ReferenceArea key={b.label} y1={b.y1} y2={b.y2} fill={b.color} fillOpacity={0.16} stroke="none" ifOverflow="hidden" />)}
+              <CartesianGrid strokeDasharray="3 4" vertical={false} />              <XAxis
                 dataKey="hour"
                 type="number"
                 domain={[0,24]}
@@ -121,7 +136,7 @@ export default function PredictionAnalysis({ analysis, station }) {
               />
               <YAxis
                 tick={{ fontSize: 10 }}
-                domain={relative ? ["auto", "auto"] : [0, "auto"]}
+                domain={relative ? ["auto", "auto"] : [0, coloured ? yMax : "auto"]}
               />
               <Tooltip
                 labelFormatter={(v, payload) =>
@@ -142,16 +157,24 @@ export default function PredictionAnalysis({ analysis, station }) {
                 stroke="none"
                 connectNulls={false}
               />
+              <Area dataKey="value" type="monotone" fill="url(#paArea)" stroke="none" connectNulls={false} isAnimationActive={false} />
               <Line
                 dataKey="value"
-                type="linear"
-                stroke="var(--forest)"
-                strokeWidth={2}
-                dot={false}
+                type="monotone"
+                stroke={lineColor}
+                strokeWidth={3}
+                dot={coloured ? ({cx, cy, payload, index}) => (Number.isFinite(cx) && Number.isFinite(cy) && index % 3 === 0
+                  ? <circle key={index} cx={cx} cy={cy} r={4} fill={bandColor(pollutant, payload.value)} stroke="#fff" strokeWidth={1.5} /> : <g key={index} />) : false}
+                activeDot={{ r: 6, stroke: "#fff", strokeWidth: 2 }}
                 connectNulls={false}
               />
             </ComposedChart>
           </ResponsiveContainer>
+          {coloured && (
+            <ul className="pa-bands" aria-label="Colour key">
+              {bands.map(b => <li key={b.label}><i style={{ background: b.color }} />{b.label}</li>)}
+            </ul>
+          )}
         </>
       ) : station && analysis?.history ? (
         <RecordedHistory key={`${station.id}:${pollutant}`} history={analysis.history} initialParameter={pollutant} notice="No qualified prediction is available for this pollutant. Showing its recorded observations instead."/>

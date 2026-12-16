@@ -52,18 +52,6 @@ export default function TopBar({ lastUpdated, dataSource, streamState, view = 'm
               onClick={() => onNavigate('operations')}>
               Ward Priority
             </button>
-            <button type="button"
-              className={`topbar__tab${view === 'report' ? ' topbar__tab--active' : ''}`}
-              aria-current={view === 'report' ? 'page' : undefined}
-              onClick={() => onNavigate('report')}>
-              Report of localities
-            </button>
-              <button type="button"
-              className={`topbar__tab${view === 'community' ? ' topbar__tab--active' : ''}`}
-              aria-current={view === 'community' ? 'page' : undefined}
-              onClick={() => onNavigate('community')}>
-              Community
-            </button>
           </nav>
         )}
       </div>

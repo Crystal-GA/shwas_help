@@ -81,7 +81,6 @@ export default function RightPanel({
   const isOpen = !!(selectedContext || loading || error);
   const [width,setWidth]=useState(380);
   const [collapsed,setCollapsed]=useState(false);
-  const [techOpen,setTechOpen]=useState(false);
   const [now,setNow]=useState(Date.now);
   useEffect(()=>{const timer=setInterval(()=>setNow(Date.now()),60000);return()=>clearInterval(timer);},[]);
   const dragRef=useRef(null);
@@ -169,8 +168,8 @@ export default function RightPanel({
             loadingForecast={forecastLoading}
           />
         )}
-        <details className="rp-tech" open={techOpen || !!error} onToggle={e => setTechOpen(e.currentTarget.open)}>
-          <summary>Technical details and data sources</summary>
+        <section className="rp-tech" aria-labelledby="rp-tech-title">
+          <h2 id="rp-tech-title" className="rp-tech__title"><span aria-hidden="true">🔬</span> Technical details and data sources</h2>
         {selectedStation && <StationBulletin station={selectedStation} referenceAqi={referenceAqi}/>}
         {!selectedStation&&record&&<StationBulletin station={{name,display_aqi:record}}/>}
         {!selectedStation&&reference&&analysis?.history&&<RecordedHistory history={analysis.history} notice={`Recorded observations at ${reference.reference_station.name}; not measurements at the clicked location.`}/>}
@@ -340,7 +339,7 @@ export default function RightPanel({
             )}
           </>
         )}
-        </details>
+        </section>
       </div>
     </aside>
   );

@@ -18,8 +18,6 @@ import LeftPanel, { Legend } from './components/LeftPanel';
 import RightPanel from './components/RightPanel';
 const WardPriorityBoard = React.lazy(() => import('./components/WardPriorityBoard'));
 const ShwasMap = React.lazy(() => import('./components/ShwasMap'));
-const LocalityReport = React.lazy(() => import('./components/LocalityReport'));
-const CommunityReports = React.lazy(() => import('./components/CommunityReports'));
 import { getCategory } from './utils/aqi';
 import {citySummary} from './utils/readingTrust';
 import { ptInFeature } from './utils/geo';
@@ -215,22 +213,6 @@ export default function App() {
 
   if (view === 'operations') return <div className="app"><TopBar lastUpdated={lastUpdated} dataSource={dataSource} streamState={streamState} view={view} onNavigate={setView}/><React.Suspense fallback={<main className="wpb"><div className="wpb-skeleton"/></main>}><WardPriorityBoard wards={exposure?.wards ?? []} stations={stations} lastUpdated={lastUpdated} loading={loading}/></React.Suspense></div>;
 
-  if (view === 'community') return <div className="app"><TopBar lastUpdated={lastUpdated} dataSource={dataSource} streamState={streamState} view={view} onNavigate={setView}/><React.Suspense fallback={<main className="cr"><div className="cr-skel"/></main>}><CommunityReports wards={exposure?.wards ?? []}/></React.Suspense></div>;
-  if (view === 'report') return (
-    <div className="app">
-      <TopBar lastUpdated={lastUpdated} dataSource={dataSource} streamState={streamState} view={view} onNavigate={setView} />
-      <React.Suspense fallback={<main className="loc-report"><div className="loc-report__skeleton" /></main>}>
-        <LocalityReport
-          wards={exposure?.wards ?? []}
-          populationByCategory={exposure?.population_by_category ?? {}}
-          totalPopulation={exposure?.total_population ?? 0}
-          lastUpdated={lastUpdated}
-          loading={loading}
-        />
-      </React.Suspense>
-    </div>
-  );
-
   return (
     <div className="app">
       <TopBar lastUpdated={lastUpdated} dataSource={dataSource} streamState={streamState} view={view} onNavigate={setView} />
@@ -267,6 +249,7 @@ export default function App() {
           clickEstimate={clickEstimate}
           onCloseEstimate={handleCloseEstimate}
           forecastOffset={forecastOffset}
+          onRefetch={retry}
         />
 
         {/* Map + overlays */}
