@@ -1,0 +1,27 @@
+.fg{background:#fff;border:1px solid #dbe6df;border-radius:16px;padding:14px 14px 12px;box-shadow:0 2px 12px #1f4d3a12}
+.fg-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}
+.fg-head h3{margin:0;font-size:16px;font-family:var(--font-head,Georgia,serif);color:#183e33}
+.fg-trend{font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:#eef3f0}
+.fg-trend--rising{color:#a23b2a;background:#fbe3e0}
+.fg-trend--falling{color:#13693f;background:#e1f4e8}
+.fg-pills{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:6px;scrollbar-width:none}
+.fg-pills::-webkit-scrollbar{display:none}
+.fg-pills button{flex:0 0 auto;border:1.5px solid #c3d6ca;background:#fff;color:#1f4d3a;border-radius:999px;padding:5px 13px;font:inherit;font-size:12.5px;font-weight:700;cursor:pointer;transition:background .12s,transform .12s}
+.fg-pills button:hover{background:#f0f7f3;transform:translateY(-1px)}
+.fg-pills button[aria-pressed=true]{background:#1f4d3a;border-color:#1f4d3a;color:#fff}
+.fg-pills button:focus-visible{outline:3px solid #2b8c6b;outline-offset:2px}
+.fg-chart{margin:0 -4px}
+.fg-tip{background:#fff;border:1px solid #d6e3db;border-radius:10px;padding:7px 11px;box-shadow:0 6px 18px #0002;font-size:13px;display:flex;flex-direction:column;gap:2px}
+.fg-tip span{font-size:11px;color:#5b7367}
+.fg-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-top:8px}
+.fg-key{list-style:none;display:flex;flex-wrap:wrap;gap:4px 10px;margin:0;padding:0;font-size:11px;color:#5b7367}
+.fg-key li{display:flex;align-items:center;gap:5px}
+.fg-key i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.fg-chips{display:flex;gap:6px}
+.fg-chips span{font-size:11px;font-weight:700;color:#1f4d3a;background:#eaf3ee;border-radius:999px;padding:3px 10px}
+.fg-empty{display:flex;flex-direction:column;align-items:center;gap:6px;padding:22px 8px;text-align:center;color:#5b7367;font-size:13px}
+.fg-empty>span{font-size:30px}
+.fg-empty p{margin:0}
+.fg-spin{width:26px;height:26px;border:3px solid #cfe0d6;border-top-color:#17634b;border-radius:50%;animation:fg-rot .8s linear infinite}
+@keyframes fg-rot{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.fg-spin{animation:none}.fg-pills button{transition:none}}

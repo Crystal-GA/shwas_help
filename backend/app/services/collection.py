@@ -111,11 +111,23 @@ class LiveCollector:
                             subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0
                         ),
                     )
+                    # A hung network call used to block the collector forever, so data went stale
+                    # with no error. A sync now gets a time limit (default 120 min) and is retried.
+                    limit = float(os.environ.get("SHWAS_SYNC_TIMEOUT_MINUTES", "120")) * 60
+                    deadline = time.monotonic() + limit
+                    timed_out = False
                     while self.process.poll() is None:
                         if self.stop_event.wait(1):
                             self.process.terminate()
                             break
+                        if time.monotonic() > deadline:
+                            timed_out = True
+                            self.process.kill()
+                            log.write("Sync ran longer than the time limit and was stopped. It will retry in 5 minutes.\n")
+                            break
                     self.last_exit_code = self.process.wait()
+                    if timed_out and self.last_exit_code == 0:
+                        self.last_exit_code = -9
                     self.last_exit_code = self.process.wait()                    
                     if self.last_exit_code == 0:
                         initial_recent = None

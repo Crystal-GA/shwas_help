@@ -1,14 +1,12 @@
-import React, {useEffect, useMemo, useState} from 'react';
+import React, {useEffect, useState} from 'react';
 import Gauge from './charts/Gauge';
-import TrendChart from './charts/TrendChart';
+import ForecastGraph from './ForecastGraph';
 import {freshness} from '../utils/liveStatus';
-import {chooseSeries, direction} from '../utils/trend';
 import {advice, STANDARDS} from '../utils/advice';
 import {getAQIColorSmooth} from '../utils/aqi';
 import './PlaceSnapshot.css';
 
 const compass = deg => ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'][Math.round((((deg % 360) + 360) % 360) / 45) % 8];
-const clock = t => new Date(t).toLocaleTimeString('en-IN', {hour: 'numeric', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata'});
 
 function PollutantBars({values}) {
   const rows = Object.entries(STANDARDS).map(([key, s]) => ({key, ...s, value: values?.[key]})).filter(r => Number.isFinite(r.value));
@@ -35,18 +33,14 @@ function PollutantBars({values}) {
 }
 
 /**
- * Visual-first summary for the right panel: gauge, live/history chart,
+ * Visual-first summary for the right panel: gauge, one graph for the next 24 hours,
  * pollutant bars, wind and what-to-do chips. Detailed provenance stays in the
- * "Technical details" drawer below it.
+ * "Technical details" section below it.
  */
-export default function PlaceSnapshot({name, aqi, asOf, estimated = false, forecast, history, pollutants, wind, fires, loadingForecast}) {
+export default function PlaceSnapshot({name, aqi, asOf, estimated = false, forecast, history, analysis, pollutants, wind, fires, loadingForecast}) {
   const [now, setNow] = useState(() => Date.now());
   useEffect(() => { const id = setInterval(() => setNow(Date.now()), 30000); return () => clearInterval(id); }, []);
   const fresh = freshness(asOf, now);
-  const series = useMemo(() => chooseSeries({forecast, history, now}), [forecast, history, now]);
-  const shown = [...series.past, ...series.future];
-  const trend = direction(series.mode === 'forecast' ? [series.past.at(-1) ?? series.future[0], ...series.future] : shown);
-  const peak = series.future.length ? series.future.reduce((a, b) => (b.v > a.v ? b : a)) : null;
   const tips = advice(aqi);
 
   return (
@@ -60,19 +54,7 @@ export default function PlaceSnapshot({name, aqi, asOf, estimated = false, forec
 
       <Gauge value={aqi} caption={name} />
 
-      <section className="ps-card" aria-label="Air quality trend">
-        <h3>{series.mode === 'forecast' ? 'Next 24 hours' : 'Recent history'}
-          {shown.length > 1 && <span className={`ps-trend ps-trend--${trend}`}>{trend === 'rising' ? '▲ rising' : trend === 'falling' ? '▼ falling' : '● steady'}</span>}
-        </h3>
-        {series.mode === 'forecast' || series.mode === 'history' ? <TrendChart past={series.past} future={series.future} now={now} /> : (
-          <div className="ps-empty">
-            {loadingForecast ? <span className="ps-spin" aria-label="Loading" /> : <span aria-hidden="true">📈</span>}
-            <p>{series.mode === 'single' ? `Only one recorded value so far (${clock(series.past[0].t)}). A chart appears once more readings arrive.` : loadingForecast ? 'Loading the trend…' : 'No readings to chart for this place yet.'}</p>
-          </div>
-        )}
-        {series.mode === 'forecast' && peak && <p className="ps-caption">Expected peak <b style={{color: getAQIColorSmooth(peak.v)}}>{Math.round(peak.v)}</b> around {clock(peak.t)}.</p>}
-        {series.mode === 'history' && <p className="ps-caption">No forecast for this place yet. This is what was actually recorded over the last {Math.max(1, Math.round((series.past.at(-1).t - series.past[0].t) / 3600000))} h.</p>}
-      </section>
+      <ForecastGraph forecast={forecast} history={history} analysis={analysis} loading={loadingForecast} />
 
       <PollutantBars values={pollutants} />
 

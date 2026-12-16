@@ -11,16 +11,14 @@ import { getCategory } from '../utils/aqi';
 import { describeAirMass } from '../utils/airMass';
 import './RightPanel.css';
 import './StationDetail.css';
-import ForecastChart24 from './ForecastChart24';
-import ForecastBars from './ForecastBars';
-import PredictionAnalysis from './PredictionAnalysis';
-import ExplainCard from './ExplainCard';
+
 import PollutantBars from './PollutantsBars';
 import ProviderReadings from './ProviderReadings';
 import {StationBulletin, StationReadings, RecordedHistory} from './StationBulletin';
 import {aqiDisplay, forecastNotice, retainedHistory, recordedSeries} from '../utils/availability';
 import {pointReadings} from '../utils/readingTrust';
 import PlaceSnapshot from './PlaceSnapshot';
+import ExplainCard from './ExplainCard';
 // ── Compass helper ───────────────────────────────────────────────────
 const COMPASS_LABELS = [
   'north', 'north-east', 'east', 'south-east',
@@ -111,7 +109,6 @@ export default function RightPanel({
     description:`The location estimate is unavailable. Showing the recorded AQI from ${reference.reference_station.name}, ${reference.reference_station.distance_km} km away, as context only. It is not a measurement or model estimate at this location.`
   }:null;
   const futureAqi=(forecast??[]).filter(r=>Number.isFinite(r.aqi)&&Date.parse(r.timestamp)>now).length;
-  const futurePollutants=(analysis?.chart??analysis?.forecast??[]).some(r=>Date.parse(r.target_time_utc??r.timestamp)>now&&Object.values(r.pollutants??{}).some(p=>Number.isFinite(p.value)));
   // Visual summary inputs. History falls back to retained station records when the API has none.
   const snapshotHistory = recordedSeries(analysis?.history ?? (selectedStation ? retainedHistory(selectedStation) : null), 'aqi');
   const rawPollutants = selectedStation?.display_pollutants ?? selectedStation?.current_pollutants ?? pointReadings(analysis);
@@ -162,6 +159,7 @@ export default function RightPanel({
             estimated={!selectedStation && !reference}
             forecast={forecast}
             history={snapshotHistory}
+            analysis={analysis}
             pollutants={snapshotPollutants}
             wind={attribution?.wind}
             fires={attribution?.fires}
@@ -174,50 +172,11 @@ export default function RightPanel({
         {!selectedStation&&record&&<StationBulletin station={{name,display_aqi:record}}/>}
         {!selectedStation&&reference&&analysis?.history&&<RecordedHistory history={analysis.history} notice={`Recorded observations at ${reference.reference_station.name}; not measurements at the clicked location.`}/>}
 
-        {/* 24-hour forecast: always shown for any station or clicked point.
-            When the model has no usable hours the chart says so itself. */}
-        {selectedContext && (
-          <ForecastChart24
-            forecast={forecast}
-            loading={forecastLoading}
-            nowAqi={analysis?.current_aqi?.aqi ?? (selectedStation?.is_current_aqi ? aqi : null)}
-            nowAsOf={analysis?.current_aqi?.issue_time_utc??selectedStation?.aqi_record?.issue_time_utc}
-            issuedAt={analysis?.issued_at_utc}
-            estimated={!selectedStation}
-          />
-        )}
-
-        {/* Second view of the same live forecast: hourly bars */}
-        {selectedContext && (
-          <ForecastBars forecast={forecast} loading={forecastLoading}
-            nowAqi={analysis?.current_aqi?.aqi ?? (selectedStation?.is_current_aqi ? aqi : null)} />
-        )}
-
         {selectedStation && <RecordedHistory key={selectedStation.id} history={analysis?.history??retainedHistory(selectedStation)} notice={record?.kind==='reference'?`Area reference observations: ${record.source_label}.`:futureAqi<6?forecastNotice(analysis):'Station observations for comparison with the forecast.'}/>}
 
-        {selectedContext && ((!selectedStation&&!reference) || futurePollutants) && (
-          <PredictionAnalysis analysis={analysis} station={selectedStation}
-          />
-        )}
         {selectedStation && <StationReadings station={selectedStation}/>}
         {selectedStation && Object.keys(selectedStation.provider_readings || {}).length > 0 && <details className="prediction-analysis"><summary>Provider details and additional parameters</summary><ProviderReadings station={selectedStation} /></details>}
 
-        {/* Station pollutant grid (only when the station has readings) */}
-        {selectedStation && Number.isFinite(selectedStation.aqi) && (
-          <>
-            <PollutantBars aqi={selectedStation.aqi_record}/>
-            <div className="rp-divider" />
-          </>
-        )}
-
-        {/* Clicked point (no station): pollutants estimated from nearby stations */}
-        {!selectedStation && selectedContext && !reference && (
-          <>
-            <StationReadings station={{estimated:true,display_pollutants:pointReadings(analysis)}}/>
-            <PollutantBars aqi={analysis?.current_aqi} estimated/>
-            <div className="rp-divider" />
-          </>
-        )}
 
         {/* Attribution: loading */}
         {loading && <Skeleton />}

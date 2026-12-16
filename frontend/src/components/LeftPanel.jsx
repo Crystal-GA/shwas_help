@@ -4,7 +4,6 @@ import { getCategory, CATS, AQI_RAMP } from '../utils/aqi';
 import { EstimateCard } from './StationDetail';
 import './StationDetail.css';
 import LivePriorities from './LivePriorities';
-import LiveHealthCard from './LiveHealthCard';
 import NeighbourhoodReports from './NeighbourhoodReports';
 import './LeftPanelPolish.css';
 import {aqiDisplay} from '../utils/availability';
@@ -484,7 +483,6 @@ export default function LeftPanel({
       {/* 2 City AQI card */}
       <CityAQICard aqi={cityAqi} loading={loading} historical={overviewHistorical} overview={overview}/>
       {!loading&&<LivePriorities situation={situation} stations={stations} observations={readingChanges} onSelect={onSelectStation} offline={backendDown}/>}
-      {!loading&&<LiveHealthCard currentCount={(stations??[]).filter(s=>s.is_current_aqi).length} total={(stations??[]).length} offline={backendDown} onRefreshed={onRefetch}/>}
       {/* 3 Ward cards */}
       <WardCards cleanest={cleanest} worst={worst} loading={loading} />
 
