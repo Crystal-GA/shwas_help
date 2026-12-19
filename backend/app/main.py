@@ -24,6 +24,8 @@ async def lifespan(app):
     from app.services.provider_latest import initialize as init_latest
     init_latest()
     situation.start()
+    if os.environ.get("SHWAS_ALERTS_WORKER", "1") == "1":
+        alert_worker.start()
     def learning_cycle():
         run_cycle(service)
         from app.services.controlled_learning import shadow_cycle
@@ -43,6 +45,7 @@ async def lifespan(app):
     try:
         yield
     finally:
+        alert_worker.stop()
         situation.stop()
         collector.stop()
 
@@ -70,6 +73,25 @@ from app.stream import build_router as build_live_router
 app.include_router(build_live_router(BACKEND, collector))
 from app.services.map_data import MapData
 map_data = MapData(service)
+
+
+# Additive features: alerts, best time, trends, data catalogue, ward directory.
+from app import alerts, best_time, trends, data_catalog
+from app.wards import WardDirectory, build_router as build_ward_router
+ward_directory = WardDirectory(BACKEND)
+
+
+def stored_stations():
+    return map_data.recorded_stations()['stations']
+
+
+alerts.configure(ward_directory.display_name)
+alert_worker = alerts.AlertWorker(lambda: map_data.wards())
+app.include_router(alerts.router)
+app.include_router(build_ward_router(ward_directory, stored_stations))
+app.include_router(best_time.build_router(service, ward_directory.point))
+app.include_router(trends.build_router(ward_directory, stored_stations))
+app.include_router(data_catalog.build_router(ward_directory, stored_stations))
 
 
 def invoke(fn, *args):

@@ -1,0 +1,10 @@
+{
+  "_about": "Maintained by hand. 'agencies' sets the default for every station whose name ends in that agency code. 'stations' overrides one station by id. tier is one of: official, low_cost, unconfirmed. Keep anything unconfirmed as 'unconfirmed' so the page never claims more than we know.",
+  "agencies": {
+    "MPCB": { "name": "Maharashtra Pollution Control Board", "tier": "official", "basis": "Regulatory monitoring network run by the state pollution control board." },
+    "CPCB": { "name": "Central Pollution Control Board", "tier": "official", "basis": "National regulatory monitoring network." },
+    "IITM": { "name": "Indian Institute of Tropical Meteorology (SAFAR)", "tier": "official", "basis": "Government research monitoring programme (SAFAR) run by IITM." },
+    "BMC": { "name": "Brihanmumbai Municipal Corporation", "tier": "unconfirmed", "basis": "Municipal network. Whether each BMC monitor is reference-grade or a low-cost sensor has not been confirmed in this project's records. Edit this file once it is known." }
+  },
+  "stations": {}
+}

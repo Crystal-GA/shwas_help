@@ -14,7 +14,7 @@ import './StationDetail.css';
 
 import PollutantBars from './PollutantsBars';
 import ProviderReadings from './ProviderReadings';
-import {StationBulletin, StationReadings, RecordedHistory} from './StationBulletin';
+import {StationBulletin, RecordedHistory} from './StationBulletin';
 import {aqiDisplay, forecastNotice, retainedHistory, recordedSeries} from '../utils/availability';
 import {pointReadings} from '../utils/readingTrust';
 import PlaceSnapshot from './PlaceSnapshot';
@@ -174,7 +174,6 @@ export default function RightPanel({
 
         {selectedStation && <RecordedHistory key={selectedStation.id} history={analysis?.history??retainedHistory(selectedStation)} notice={record?.kind==='reference'?`Area reference observations: ${record.source_label}.`:futureAqi<6?forecastNotice(analysis):'Station observations for comparison with the forecast.'}/>}
 
-        {selectedStation && <StationReadings station={selectedStation}/>}
         {selectedStation && Object.keys(selectedStation.provider_readings || {}).length > 0 && <details className="prediction-analysis"><summary>Provider details and additional parameters</summary><ProviderReadings station={selectedStation} /></details>}
 
 

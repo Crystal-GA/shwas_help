@@ -24,6 +24,13 @@ import { ptInFeature } from './utils/geo';
 import { loadWardData } from './data/wardData';
 import { useLiveData } from './hooks/useLiveData';
 import { forecastCoordinate } from './utils/api';
+import './styles/ethereal.css';
+import AlertSheet from './components/AlertSheet';
+import { getDirectory } from './utils/features';
+const BestTime = React.lazy(() => import('./pages/BestTime'));
+const Compare = React.lazy(() => import('./pages/Compare'));
+const DataStations = React.lazy(() => import('./pages/DataStations'));
+const ReportsDesk = React.lazy(() => import('./pages/ReportsDesk'));
 
 const DEFAULT_LAYERS = {
   stations: true,
@@ -49,6 +56,10 @@ async function placeNameAt(lat, lon, wardExposure) {
     return null;
   }
 }
+
+const VIEWS = ['map', 'best-time', 'compare', 'operations', 'data', 'desk'];
+const viewFromHash = () => { const h = window.location.hash.replace(/^#\/?/, ''); return VIEWS.includes(h) ? h : 'map'; };
+
 // Align exposure with the ward AQI shown on the map: wards holding live
 // stations use the measured value, the rest keep the backend estimate.
 function reconcileExposure(wardExposure, wardAqi) {
@@ -68,8 +79,17 @@ function reconcileExposure(wardExposure, wardAqi) {
 
 // Average AQI weighted by ward population (same basis as the exposure bar)
 export default function App() {
-  const [view, setView] = useState('map');
-  const {
+  const [view, setViewState] = useState(viewFromHash);
+  const setView = useCallback(v => {
+    setViewState(v);
+    const next = v === 'map' ? window.location.pathname + window.location.search : `#/${v}`;
+    if (window.location.hash !== (v === 'map' ? '' : `#/${v}`)) window.history.pushState(null, '', next);
+  }, []);
+  useEffect(() => {
+    const sync = () => setViewState(viewFromHash());
+    window.addEventListener('popstate', sync); window.addEventListener('hashchange', sync);
+    return () => { window.removeEventListener('popstate', sync); window.removeEventListener('hashchange', sync); };
+  }, []);  const {
     readingChanges,
     situation,
     stations,
@@ -97,7 +117,11 @@ export default function App() {
 
   // ── Layer toggles
   const [layers, setLayers] = useState(DEFAULT_LAYERS);
-
+  const [directory, setDirectory] = useState([]);
+  const [alertsOpen, setAlertsOpen] = useState(false);
+  const [alertWard, setAlertWard] = useState(null);
+  useEffect(() => { const c = new AbortController(); getDirectory(c.signal).then(setDirectory).catch(() => {}); return () => c.abort(); }, []);
+  const openAlerts = useCallback(o => { setAlertWard(o?.ward ?? null); setAlertsOpen(true); }, []);
   // ── Station selection
   const [selectedStation, setSelectedStation] = useState(null);
 
@@ -211,12 +235,23 @@ export default function App() {
     ? forecastLoadingId === selectedStation.id && !stationForecast
     : pointForecastLoading;
 
-  if (view === 'operations') return <div className="app"><TopBar lastUpdated={lastUpdated} dataSource={dataSource} streamState={streamState} view={view} onNavigate={setView}/><React.Suspense fallback={<main className="wpb"><div className="wpb-skeleton"/></main>}><WardPriorityBoard wards={exposure?.wards ?? []} stations={stations} lastUpdated={lastUpdated} loading={loading}/></React.Suspense></div>;
-
+  const topbar = <TopBar lastUpdated={lastUpdated} dataSource={dataSource} streamState={streamState} view={view} onNavigate={setView} onOpenAlerts={openAlerts} />;
+  const currentAqi = Object.fromEntries((exposure?.wards ?? []).map(w => [w.ward_id, Math.round(w.aqi)]).filter(([, a]) => Number.isFinite(a)));
+  const alertSheet = <AlertSheet open={alertsOpen} onClose={() => setAlertsOpen(false)} directory={directory} currentAqi={currentAqi} initialWard={alertWard ?? undefined} />;
+  const showOnMap = id => { const st = stations.find(x => x.id === id); setView('map'); if (st) handleSelectStation(st); };
+  if (view !== 'map') {
+    const pages = {
+      'operations': <WardPriorityBoard wards={exposure?.wards ?? []} stations={stations} lastUpdated={lastUpdated} loading={loading}/>,
+      'best-time': <BestTime directory={directory} onOpenAlerts={openAlerts}/>,
+      'compare': <Compare directory={directory}/>,
+      'data': <DataStations onShowOnMap={showOnMap}/>,
+      'desk': <ReportsDesk/>,
+    };
+    return <div className="app">{topbar}<React.Suspense fallback={<main className="eth-page"><div className="eth-wrap"><div className="eth-skel"><span/><span/><span/></div></div></main>}>{pages[view]}</React.Suspense>{alertSheet}</div>;
+  }
   return (
     <div className="app">
-      <TopBar lastUpdated={lastUpdated} dataSource={dataSource} streamState={streamState} view={view} onNavigate={setView} />
-
+      {topbar}
       {/* Backend-unreachable banner */}
       {backendDown && (
         <div className="backend-banner" role="alert" style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', gap: '10px' }}>
@@ -312,6 +347,7 @@ export default function App() {
           forecastOffset={forecastOffset}
         />
       </div>
+      {alertSheet}
     </div>
   );
 }

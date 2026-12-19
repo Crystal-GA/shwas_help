@@ -64,3 +64,6 @@ backend/models/experiments/
 # Community reports (user uploads, never commit)
 backend/data/community.db
 backend/data/community_photos/
+
+# Alert subscriptions hold phone numbers: never commit
+backend/data/

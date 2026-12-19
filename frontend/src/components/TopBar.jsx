@@ -2,8 +2,19 @@ import React, { useState, useEffect } from 'react';
 import './TopBar.css';
 import { useLang, useT } from '../i18n/LangContext';
 import { LANGUAGES } from '../i18n/translations';
+import { Icon } from './ui/ui';
 
-export default function TopBar({ lastUpdated, dataSource, streamState, view = 'map', onNavigate }) {  const [now, setNow] = useState(new Date());
+const TABS = [
+  ['map', t => t('navMap')],
+  ['best-time', t => t('navBest')],
+  ['compare', t => t('navCompare')],
+  ['operations', () => 'Ward Priority'],
+  ['data', t => t('navData')],
+  ['desk', t => t('navDesk')],
+];
+
+export default function TopBar({ lastUpdated, dataSource, streamState, view = 'map', onNavigate, onOpenAlerts }) {
+  const [now, setNow] = useState(new Date());
   const { lang, setLang } = useLang();
   const t = useT();
 
@@ -29,34 +40,27 @@ export default function TopBar({ lastUpdated, dataSource, streamState, view = 'm
 
   return (
     <header className="topbar" role="banner">
-      {/* ── Brand ── */}
       <div className="topbar__brand">
         <span className="topbar__name">{t('appName')}</span>
         <span className="topbar__name-hi">{t('appNameDevanagari')}</span>
       </div>
 
-      {/* ── City pill + nav ── */}
       <div className="topbar__centre">
         <span className="topbar__city">{t('city')}</span>
         {onNavigate && (
           <nav className="topbar__nav" aria-label="Pages">
-            <button type="button"
-              className={`topbar__tab${view === 'map' ? ' topbar__tab--active' : ''}`}
-              aria-current={view === 'map' ? 'page' : undefined}
-              onClick={() => onNavigate('map')}>
-              {t('navMap')}
-            </button>
-            <button type="button"
-              className={`topbar__tab${view === 'operations' ? ' topbar__tab--active' : ''}`}
-              aria-current={view === 'operations' ? 'page' : undefined}
-              onClick={() => onNavigate('operations')}>
-              Ward Priority
-            </button>
+            {TABS.map(([key, label]) => (
+              <button key={key} type="button"
+                className={`topbar__tab${view === key ? ' topbar__tab--active' : ''}`}
+                aria-current={view === key ? 'page' : undefined}
+                onClick={() => onNavigate(key)}>
+                {label(t)}
+              </button>
+            ))}
           </nav>
         )}
       </div>
 
-      {/* ── Right: date/time + lang toggle side by side ── */}
       <div className="topbar__right">
         <div className="topbar__timebox">
           <span className="topbar__datetime">{dateStr}, {timeStr}</span>
@@ -75,9 +79,14 @@ export default function TopBar({ lastUpdated, dataSource, streamState, view = 'm
           )}
         </div>
 
+        {onOpenAlerts && (
+          <button type="button" className="topbar__bell" onClick={() => onOpenAlerts()} aria-label={t('navAlerts')}>
+            <Icon name="bell" size={16} /><span>{t('navAlerts')}</span>
+          </button>
+        )}
+
         <div className="topbar__divider" aria-hidden="true" />
 
-        {/* Language toggle */}
         <div className="topbar__lang" role="group" aria-label="Language">
           {LANGUAGES.map(({ code, label, full }) => (
             <button

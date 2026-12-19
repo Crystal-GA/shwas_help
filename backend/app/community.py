@@ -1,4 +1,4 @@
-"""Community air-quality reports: complaints with optional photos.
+"""Community air-quality reports: complaints with optional photos, plus a moderation desk.
 
 Stored in a small SQLite file (no MySQL schema needed). Photos are re-encoded
 to JPEG, which also strips EXIF data such as the phone's GPS position.
@@ -64,9 +64,31 @@ def _db():
           report_id INTEGER NOT NULL, voter_hash TEXT NOT NULL, kind TEXT NOT NULL,
           PRIMARY KEY(report_id, voter_hash, kind));
         CREATE INDEX IF NOT EXISTS reports_created ON reports(created_utc);
+        CREATE TABLE IF NOT EXISTS status_events(
+          id INTEGER PRIMARY KEY AUTOINCREMENT, report_id INTEGER NOT NULL,
+          status TEXT NOT NULL, at_utc TEXT NOT NULL, note TEXT);
+        CREATE INDEX IF NOT EXISTS status_events_report ON status_events(report_id);
         """
     )
+    _migrate(db)
     return db
+
+
+# Columns added after the first release. Older community.db files are upgraded in place;
+# existing rows and every existing column are untouched.
+_ADDED_COLUMNS = (
+    ("acknowledged_utc", "TEXT"),
+    ("resolved_utc", "TEXT"),
+    ("fixed_photo", "TEXT"),
+    ("resolution_note", "TEXT"),
+)
+
+
+def _migrate(db):
+    have = {row["name"] for row in db.execute("PRAGMA table_info(reports)")}
+    for name, kind in _ADDED_COLUMNS:
+        if name not in have:
+            db.execute(f"ALTER TABLE reports ADD COLUMN {name} {kind}")
 
 
 def _client_hash(request: Request):
@@ -76,7 +98,18 @@ def _client_hash(request: Request):
     return hashlib.sha256(f"{salt}:{ip}".encode()).hexdigest()[:32]
 
 
+def _parse(value):
+    return datetime.strptime(value, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc) if value else None
+
+
+def _hours(start, end):
+    return max(0.0, round((end - start).total_seconds() / 3600, 2))
+
+
 def _public(row):
+    created = _parse(row["created_utc"])
+    resolved = _parse(row["resolved_utc"])
+    acknowledged = _parse(row["acknowledged_utc"])
     return {
         "id": row["id"], "created_utc": row["created_utc"],
         "category": row["category"], "category_label": CATEGORIES.get(row["category"], "Other"),
@@ -84,6 +117,12 @@ def _public(row):
         "lat": row["lat"], "lon": row["lon"],
         "photos": [f"/api/v2/community/photos/{n}" for n in row["photos"].split(",") if n],
         "status": row["status"], "support": row["support"],
+        "acknowledged_utc": row["acknowledged_utc"], "resolved_utc": row["resolved_utc"],
+        "fixed_photo": f"/api/v2/community/photos/{row['fixed_photo']}" if row["fixed_photo"] else None,
+        "resolution_note": row["resolution_note"],
+        "age_hours": _hours(created, resolved or _now()),
+        "hours_to_acknowledge": _hours(created, acknowledged) if acknowledged else None,
+        "hours_to_resolve": _hours(created, resolved) if resolved else None,
     }
 
 
@@ -208,17 +247,140 @@ def flag(report_id: int, request: Request):
     return _vote(report_id, request, "flag")
 
 
+# ───────────── Moderation desk ─────────────
+def _require_admin(token_header: Optional[str]):
+    token = os.environ.get("SHWAS_ADMIN_TOKEN")
+    if not token or not token_header or not secrets.compare_digest(token.encode(), token_header.encode()):
+        raise HTTPException(403, "Not allowed.")
+
+
+def _transition(db, report_id: int, status: str, note: Optional[str] = None, fixed_photo: Optional[str] = None):
+    """Move a report to a new status, stamping the time once and keeping an audit trail."""
+    row = db.execute("SELECT * FROM reports WHERE id=?", (report_id,)).fetchone()
+    if not row:
+        raise HTTPException(404, "Report not found.")
+    now = _iso(_now())
+    note = (note or "").strip()[:500] or None
+    fields = {"status": status}
+    if status == "open":
+        fields.update(acknowledged_utc=None, resolved_utc=None)
+    elif status == "acknowledged":
+        fields.update(acknowledged_utc=row["acknowledged_utc"] or now, resolved_utc=None)
+    elif status == "resolved":
+        fields.update(acknowledged_utc=row["acknowledged_utc"] or now, resolved_utc=now,
+                      resolution_note=note, fixed_photo=fixed_photo or row["fixed_photo"])
+    db.execute(f"UPDATE reports SET {','.join(k + '=?' for k in fields)} WHERE id=?", (*fields.values(), report_id))
+    db.execute("INSERT INTO status_events(report_id,status,at_utc,note) VALUES(?,?,?,?)", (report_id, status, now, note))
+    return _public(db.execute("SELECT * FROM reports WHERE id=?", (report_id,)).fetchone())
+
+
 @router.patch("/reports/{report_id}/status")
 def set_status(report_id: int, status: str = Form(...), x_admin_token: Optional[str] = Header(None)):
-    token = os.environ.get("SHWAS_ADMIN_TOKEN")
-    if not token or not x_admin_token or not secrets.compare_digest(token, x_admin_token):
-        raise HTTPException(403, "Not allowed.")
+    _require_admin(x_admin_token)
     if status not in STATUSES:
         raise HTTPException(422, "Unknown status.")
     with _lock, _db() as db:
-        if not db.execute("UPDATE reports SET status=? WHERE id=?", (status, report_id)).rowcount:
+        return _transition(db, report_id, status)
+
+
+@router.get("/admin/check")
+def admin_check(x_admin_token: Optional[str] = Header(None)):
+    """Lets the desk confirm a token before showing the queue."""
+    _require_admin(x_admin_token)
+    return {"ok": True}
+
+
+@router.get("/admin/reports")
+def admin_reports(status: Optional[str] = None, limit: int = 100, x_admin_token: Optional[str] = Header(None)):
+    """Every report including hidden and rejected ones. Unresolved reports come first, oldest first."""
+    _require_admin(x_admin_token)
+    if status is not None and status not in STATUSES:
+        raise HTTPException(422, "Unknown status.")
+    limit = max(1, min(limit, 300))
+    sql, args = "SELECT * FROM reports", []
+    if status:
+        sql += " WHERE status=?"; args.append(status)
+    sql += (" ORDER BY CASE status WHEN 'open' THEN 0 WHEN 'acknowledged' THEN 1 WHEN 'resolved' THEN 2 ELSE 3 END,"
+            " CASE WHEN status IN ('open','acknowledged') THEN id END ASC, id DESC LIMIT ?")
+    args.append(limit)
+    with _db() as db:
+        rows = db.execute(sql, args).fetchall()
+    return {"reports": [{**_public(r), "flags": r["flags"], "hidden": r["flags"] >= HIDE_AFTER_FLAGS} for r in rows]}
+
+
+@router.get("/reports/{report_id}")
+def report_detail(report_id: int):
+    """One report with its public timeline. Hidden (heavily flagged) and rejected reports stay hidden."""
+    with _db() as db:
+        row = db.execute("SELECT * FROM reports WHERE id=? AND flags<? AND status!='rejected'", (report_id, HIDE_AFTER_FLAGS)).fetchone()
+        if not row:
             raise HTTPException(404, "Report not found.")
-        return _public(db.execute("SELECT * FROM reports WHERE id=?", (report_id,)).fetchone())
+        events = db.execute("SELECT status,at_utc,note FROM status_events WHERE report_id=? ORDER BY id", (report_id,)).fetchall()
+    timeline = [{"status": "open", "at_utc": row["created_utc"], "note": None}] + [dict(e) for e in events]
+    return {**_public(row), "timeline": timeline}
+
+
+@router.post("/reports/{report_id}/acknowledge")
+def acknowledge(report_id: int, note: Optional[str] = Form(None), x_admin_token: Optional[str] = Header(None)):
+    _require_admin(x_admin_token)
+    with _lock, _db() as db:
+        return _transition(db, report_id, "acknowledged", note)
+
+
+@router.post("/reports/{report_id}/reject")
+def reject(report_id: int, note: Optional[str] = Form(None), x_admin_token: Optional[str] = Header(None)):
+    _require_admin(x_admin_token)
+    with _lock, _db() as db:
+        return _transition(db, report_id, "rejected", note)
+
+
+@router.post("/reports/{report_id}/resolve")
+async def resolve(
+    report_id: int,
+    request: Request,
+    note: Optional[str] = Form(None),
+    fixed_photo: Optional[UploadFile] = File(None),
+    x_admin_token: Optional[str] = Header(None),
+):
+    """Mark a report fixed. A photo of the fixed site is optional but encouraged."""
+    _require_admin(x_admin_token)
+    if int(request.headers.get("content-length") or 0) > MAX_PHOTO_BYTES + 1024 * 1024:
+        raise HTTPException(413, "Upload is too large.")
+    cleaned = None
+    if fixed_photo is not None and fixed_photo.filename:
+        raw = await fixed_photo.read(MAX_PHOTO_BYTES + 1)
+        if len(raw) > MAX_PHOTO_BYTES:
+            raise HTTPException(413, "The photo must be under 8 MB.")
+        cleaned = _clean_photo(raw)
+    with _lock, _db() as db:
+        if not db.execute("SELECT 1 FROM reports WHERE id=?", (report_id,)).fetchone():
+            raise HTTPException(404, "Report not found.")
+        name = None
+        if cleaned:
+            name = secrets.token_hex(16) + ".jpg"
+            (PHOTO_DIR / name).write_bytes(cleaned)
+        return _transition(db, report_id, "resolved", note, name)
+
+
+@router.get("/response-stats")
+def response_stats():
+    """Public accountability numbers: how quickly reports get a response."""
+    with _db() as db:
+        rows = db.execute("SELECT status,created_utc,acknowledged_utc,resolved_utc FROM reports WHERE flags<? AND status!='rejected'", (HIDE_AFTER_FLAGS,)).fetchall()
+
+    def median(values):
+        values = sorted(values)
+        if not values:
+            return None
+        mid = len(values) // 2
+        return round(values[mid] if len(values) % 2 else (values[mid - 1] + values[mid]) / 2, 1)
+
+    created = [_parse(r["created_utc"]) for r in rows]
+    ack = [_hours(c, _parse(r["acknowledged_utc"])) for c, r in zip(created, rows) if r["acknowledged_utc"]]
+    done = [_hours(c, _parse(r["resolved_utc"])) for c, r in zip(created, rows) if r["resolved_utc"]]
+    counts = {s: sum(r["status"] == s for r in rows) for s in STATUSES if s != "rejected"}
+    return {"total": len(rows), "by_status": counts, "median_hours_to_acknowledge": median(ack),
+            "median_hours_to_resolve": median(done), "responded_share": round(len(ack) / len(rows), 3) if rows else None}
 
 
 @router.get("/photos/{name}")
