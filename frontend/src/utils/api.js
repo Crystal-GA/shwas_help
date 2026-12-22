@@ -27,22 +27,25 @@ function datedCatalog(data){
  return data;
 }
 const points=new Map();
-function pointData(lat,lon){
- const key=`${lat.toFixed(5)},${lon.toFixed(5)}`;const cached=points.get(key);
+function pointData(lat,lon,includeForecast=true){
+ const key=`${lat.toFixed(5)},${lon.toFixed(5)}:${includeForecast}`;const cached=points.get(key);
  if(cached && Date.now()-cached.time<60000)return cached.promise;
- const promise=coreApi(`/point?latitude=${lat}&longitude=${lon}&include_forecast=true`).then(async data=>{
-  if(data.display_reference?.reference_station?.id){
+ const promise=coreApi(`/point?latitude=${lat}&longitude=${lon}&include_forecast=${includeForecast}`).then(async data=>{
+  if(includeForecast && data.display_reference?.reference_station?.id){
    try{data.history=await stationHistory(data.display_reference.reference_station.id);}catch{ /* Dated reference remains available. */ }
   }
   return data;
  });
- points.set(key,{time:Date.now(),promise});promise.catch(()=>points.delete(key));return promise;
+ if(points.size>=24)points.delete(points.keys().next().value);
+ points.set(key,{time:Date.now(),promise});promise.catch(()=>{if(points.get(key)?.promise===promise)points.delete(key);});return promise;
 }
 function chart(rows){return (rows||[]).map(r=>({timestamp:r.target_time_utc,aqi:r.aqi?.aqi??null,aqi_lower:r.aqi_range?.lower??null,aqi_upper:r.aqi_range?.upper??null,range_kind:r.aqi_range?.kind??null,pollutants:r.pollutants}));}
 export async function checkHealth(signal){return {data:await coreApi('/health',signal),timestamp:catalog?.input_captured_at_utc};}
 export async function fetchLiveStations(signal){
  catalog=datedCatalog(await displayData('/stations/latest-records','station-bulletins.json',signal));let wards=[];try{wards=(await loadWardData()).geojson.features;}catch{}
- const mapped=catalog.stations.map(s=>{const display=s.display_aqi?.value==null&&s.display_reference?s.display_reference:aqiDisplay(s);return ({
+ const mapped=catalog.stations.map(s=>{let display=s.display_aqi?.value==null&&s.display_reference?s.display_reference:aqiDisplay(s);
+ if(catalog.__source==='snapshot'&&display.value!=null)display={...display,kind:'historical',current_available:false,label:'Saved station record',description:'Saved source record at its original observation time. The live API did not answer.'};
+ return ({
   ...s,id:s.id,lat:s.latitude,lon:s.longitude,full_name:s.name,
   name:s.name.replace(/\s*-\s*(MPCB|IITM|BMC|CPCB|SAFAR)\s*$/i,'').replace(/,\s*Mumbai\s*$/i,'').replace(/_/g,', '),
   agency:s.name.match(/-\s*(MPCB|IITM|BMC|CPCB|SAFAR)$/i)?.[1],
@@ -59,11 +62,11 @@ export function stationHistory(id){return coreApi(`/history/${id}`);}
 export async function forecastStation(id){const data=await coreApi(`/forecast/${id}`);return {...data,forecast:chart(data.chart)};}
 export async function forecastCoordinate(lat,lon){const data=await pointData(lat,lon);return {...data,forecast:chart(data.forecast)};}
 export async function interpolate(lat,lon){
- const d=await pointData(lat,lon);const e=d.evidence?.pm25;
+ const d=await pointData(lat,lon,false);const e=d.evidence?.pm25;
  return {...d,lat,lon,estimated_aqi:d.current_aqi?.aqi??d.display_reference?.aqi??null,model:d.display_reference?'Nearby station reference':[...new Set(Object.values(d.current_pollutants??{}).map(p=>p.model).filter(Boolean))].join(', ')||'Spatial model route not supplied',stations_used:d.display_reference?1:e?.station_ids?.length??0,nearest_station_distance_km:d.display_reference?.reference_station.distance_km??e?.nearest_km,pollutants:{...Object.fromEntries(Object.entries(d.current_pollutants||{}).map(([p,v])=>[p,v.value])),used:e?.station_ids?.length??0}};
 }
 export async function fetchWardExposure(signal){
- const d=await coreApi('/wards',signal);const {popByWard}=await loadWardData();
+ const d=await coreApi('/wards?include_geometry=false',signal);const {popByWard}=await loadWardData();
  const wards=d.features.map(f=>({ward_id:f.properties.name,ward_name:f.properties.name,aqi:f.properties.aqi,category:getCategory(f.properties.aqi).label,population:popByWard[f.properties.name]??0,is_estimated:Number.isFinite(f.properties.aqi)&&f.properties.basis!=='reporting_station_average',station_count:f.properties.station_ids?.length??0,basis:f.properties.basis,recorded_at_utc:f.properties.recorded_at_utc,reference_station:f.properties.reference_station}));
  const totals={};let population=0;
  for(const w of wards){population+=w.population;const category=w.aqi==null?'No data':w.category;totals[category]=(totals[category]||0)+w.population;}
@@ -82,10 +85,10 @@ export async function fetchSensorSites(){
   ward_name:s.screening?.ward??'Mumbai',rank:s.survey_order??i+1,
   source_time:d.source_time_utc,source:d.source,
   kind:'survey_candidate',ranking_validated:false}));
- sites.available=true;return sites;
+ sites.available=true;sites.source=d.__source;sites.sourceTime=d.source_time_utc;return sites;
 }
 export async function fetchHotspots(){
- const d=await coreApi('/hotspots');
+ const d=await coreApi('/hotspots?refresh=true');
  const estimated=(d.elevated_areas||[]).map(h=>({...h,lat:h.latitude,lon:h.longitude,
   estimated_aqi:h.aqi,method:'modelled_screening',source_time:d.feature_origin_utc,
   reason:h.reason,confirmed_hotspot:false}));

@@ -71,7 +71,7 @@ export default function Compare({directory = []}) {
     <EthPage>
       <Rise><span className="eth-eyebrow">History</span>
         <h1 className="eth-h1">How does the air <em><Brush>compare</Brush></em>?</h1>
-        <p className="eth-lead">Set a ward against last year, or against its neighbours. Only days with enough hourly readings are counted.</p></Rise>
+        <p className="eth-lead">Explore recent readings and compare neighbouring wards. Last-year comparisons appear when matching records are available.</p></Rise>
 
       <Rise i={1} className="cp-ctrl">
         {chosen.map((c, i) => <button key={c} className="eth-chip" aria-pressed="true" style={{background: COLORS[i % 4], borderColor: COLORS[i % 4]}} onClick={() => toggle(c)} title="Remove from comparison">{nameOf(c)} <Icon name="close" size={13}/></button>)}
@@ -87,15 +87,15 @@ export default function Compare({directory = []}) {
           <Rise i={2} className="eth-card">
             <div style={{display: 'flex', gap: 8, flexWrap: 'wrap', marginBottom: 6}}>
               {data.wards.map((w, i) => <button key={w.code} className="eth-chip" aria-pressed={focus === i} onClick={() => setFocus(i)}><span className="cp-dot" style={{'--c': COLORS[i % 4]}}/>{nameOf(w.code)}</button>)}</div>
-            <span className="eth-small">{dayLabel(data.period.start)} – {dayLabel(data.period.end)} compared with {dayLabel(data.last_year_period.start)} – {dayLabel(data.last_year_period.end)} last year</span>
+            <span className="eth-small">{dayLabel(data.period.start)} – {dayLabel(data.period.end)}{f?.summary.change_pct != null && <> compared with {dayLabel(data.last_year_period.start)} – {dayLabel(data.last_year_period.end)} last year</>}</span>
             {f?.has_stations ? <>
               <div className="cp-big" style={{color: f.summary.change_pct == null ? undefined : f.summary.change_pct < 0 ? '#2d7d5b' : '#b5532a'}}>
-                {sentence.big ? (f.summary.change_pct != null && Math.abs(f.summary.change_pct) >= 3 ? <><CountUp value={Math.round(Math.abs(f.summary.change_pct))}/>% {f.summary.change_pct < 0 ? 'cleaner' : 'higher'}</> : sentence.big) : 'Not enough data'}</div>
-              <p className="eth-lead" style={{fontSize: 15}}>{sentence.text}{f.summary.mean != null && <> This period averaged <b style={{color: getAQIColorSmooth(f.summary.mean)}}>AQI {f.summary.mean}</b>{f.summary.last_year_mean != null && <>, against {f.summary.last_year_mean} then</>}.</>}</p>
-              <TrendChart days={days} series={[{key: 'ly', label: 'Last year', color: '#87958F', dashed: true, points: f.last_year}, {key: 'ty', label: 'This year', color: COLORS[focus % 4], fill: true, points: f.this}]}/>
-              <div className="cp-legend"><span><i className="d" style={{'--c': '#87958F'}}/>Same days last year</span><span><i style={{'--c': COLORS[focus % 4]}}/>These days</span>
+                {f.summary.change_pct != null && Math.abs(f.summary.change_pct) >= 3 ? <><CountUp value={Math.round(Math.abs(f.summary.change_pct))}/>% {f.summary.change_pct < 0 ? 'cleaner' : 'higher'}</> : sentence.big}</div>
+              <p className="eth-lead" style={{fontSize: 15}}>{sentence.text}{f.summary.change_pct != null && f.summary.mean != null && <> This period averaged <b style={{color: getAQIColorSmooth(f.summary.mean)}}>AQI {f.summary.mean}</b>{f.summary.last_year_mean != null && <>, against {f.summary.last_year_mean} then</>}.</>}</p>
+              <TrendChart days={days} series={[...(f.summary.last_year_days_with_data ? [{key: 'ly', label: 'Last year', color: '#87958F', dashed: true, points: f.last_year}] : []), {key: 'ty', label: 'This period', color: COLORS[focus % 4], fill: true, points: f.this}]}/>
+              <div className="cp-legend">{f.summary.last_year_days_with_data > 0 && <span><i className="d" style={{'--c': '#87958F'}}/>Same days last year</span>}<span><i style={{'--c': COLORS[focus % 4]}}/>These days</span>
                 {f.summary.worst_day && <span>Worst day: AQI {f.summary.worst_day.aqi} on {dayLabel(f.summary.worst_day.day)}</span>}</div>
-              {f.summary.last_year_days_with_data === 0 && <p className="eth-small" style={{marginTop: 10}}>We do not have last year’s readings for this ward’s stations, so there is nothing to compare against yet.</p>}
+              {f.summary.change_pct == null && <p className="eth-small" style={{marginTop: 10}}>Showing available readings. A year-on-year percentage appears once three matching days are recorded in both periods.</p>}
             </> : <Notice tone="warm">{f?.note}</Notice>}
           </Rise>
 

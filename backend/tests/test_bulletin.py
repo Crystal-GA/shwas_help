@@ -13,7 +13,7 @@ class BulletinTests(unittest.TestCase):
         now=datetime(2026,12,8,12)
         station={'id':18,'name':'Deonar','coordinates_verified':True,'latitude':19.07,'longitude':72.88,'aqi':{'aqi':123,'status':'last_available','issue_time_utc':now}}
         response={'current_aqi':{'aqi':None,'status':'insufficient_data'},'forecast':[]}
-        with patch('app.main.service.point',return_value=response) as model,patch('app.main.map_data.stations',return_value={'stations':[station]}):
+        with patch('app.main.service.point',return_value=response) as model,patch('app.main.stored_stations',return_value=[station]),patch('app.main.point_cache',{}):
             result=point(19.07,72.88,False)
         self.assertIsNone(result['current_aqi']['aqi'])
         self.assertEqual(result['display_reference']['aqi'],123)

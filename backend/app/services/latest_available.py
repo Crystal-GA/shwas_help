@@ -10,6 +10,7 @@ from app.aqi import category
 def initialize_indexes():
     """Keep latest-record lookups bounded as the source archive grows."""
     indexes = [
+        ('reconciled_hourly','ix_reconciled_station_time','station_id,interval_start_utc,parameter_name,policy_id'),
         ('cpcb_export_values','ix_export_station_kind_time','station_id,value_kind,interval_start_utc,id,reported_value'),
         ('aqi_pollutant_windows','ix_aqi_window_lookup','station_id,run_id,issue_time_utc,parameter_name'),
         ('cpcb_export_values','ix_export_concentration_record','station_id,parameter_name,value_kind,semantics_verified,interpreted_unit,reported_value,interval_start_utc,id,interval_end_utc'),

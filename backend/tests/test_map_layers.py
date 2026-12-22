@@ -11,6 +11,20 @@ from app.services.map_data import MapData
 
 
 class MapLayerTests(unittest.TestCase):
+    def test_waste_locations_do_not_rebuild_unrelated_geography(self):
+        import json
+        boundary={'geometry':{'type':'Polygon','coordinates':[[[72.8,19],[73,19],[73,19.2],[72.8,19.2],[72.8,19]]]}}
+        db=MagicMock();cursor=db.__enter__.return_value.cursor.return_value.__enter__.return_value
+        cursor.fetchall.side_effect=[[{'id':7,'layer_name':'waste_sites','feature_count':1,'source_retrieved_at_utc':datetime(2026,12,8)}],[{'feature_key':'osm-1','geometry_json':json.dumps({'type':'Point','coordinates':[72.9,19.05]}),'properties_json':json.dumps({'landuse':'landfill','name':'Mapped site'})}]]
+        with patch('app.services.map_data.boundary_features',return_value=[boundary]),patch.object(map_layers,'connect',return_value=db),patch.object(map_layers.geography,'refresh') as refresh:
+            sites,boundaries=map_layers.waste_geometry()
+        self.assertEqual(len(sites),1)
+        self.assertEqual(sites[0]['lat'],19.05)
+        self.assertEqual(sites[0]['id'],'osm-1')
+        self.assertFalse(sites[0]['confirmed_incident'])
+        self.assertTrue(boundaries[0].covers(Point(72.9,19.05)))
+        refresh.assert_not_called()
+
     def test_saved_bulletins_do_not_wait_for_the_model_and_keep_original_dates(self):
         now=datetime(2026,12,8,12)
         db=MagicMock()
@@ -72,7 +86,7 @@ class MapLayerTests(unittest.TestCase):
         observation={'satellite':'VIIRS','acquired_at_utc':datetime(2026,12,8,8),
                      'latitude':19.05,'longitude':72.9,'frp_mw':0,'confidence':'n','source_document_id':1}
         cursor.fetchall.return_value=[observation,{**observation,'latitude':18.85}]
-        with patch.object(map_layers,'geography',geo),patch.object(map_layers,'connect',return_value=db):
+        with patch.object(map_layers,'waste_geometry',return_value=([],[box(72.8,19.0,73,19.2)])),patch.object(map_layers,'connect',return_value=db):
             result=map_layers.waste_checks()
         self.assertEqual(len(result['sites']),1)
         site=result['sites'][0]

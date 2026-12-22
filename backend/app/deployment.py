@@ -88,7 +88,9 @@ class SelectedService(ExpandedService):
             if initial is None:
                 return np.full(24, np.nan)
             net.initialize_known(initial["state"], initial["covariance"])
-            state = net.filter(pars, cov_type="none")
+            # Only final filter state is needed; retaining every covariance matrix
+            # for weeks of hourly data multiplies RAM use for each pollutant.
+            state = net.filter(pars, cov_type="none", low_memory=True)
             return np.maximum(0, np.asarray(state.forecast(24)))
         except (ValueError, RuntimeError, np.linalg.LinAlgError):
             return np.full(24, np.nan)
@@ -205,7 +207,7 @@ class SelectedService(ExpandedService):
         if p not in POLS or h not in HORIZONS:
             raise ValueError("Invalid pollutant or horizon")
         with self.lock:
-            data = self.refresh()
+            data = self.refresh(station_id=s)
             if s not in data.stations:
                 raise KeyError("Unknown Mumbai station")
             issued = utcnow()

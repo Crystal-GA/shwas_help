@@ -70,10 +70,10 @@ def _compute(service):
         clone.pred_cache={}
         method=clone.spatial_predictions
         clone.spatial_predictions=lambda *a,**k:method(*a,**k,explain=False)
-        data=clone.refresh()
+        data=clone.refresh(current_only=True)
         # Every cell in one scan uses the same input snapshot and checkpoint.
         # A concurrent collection or model promotion starts a later scan.
-        clone.refresh=lambda:data
+        clone.refresh=lambda *args, **kwargs:data
         clone.artifact=lambda:clone.bundle
         # A current complete rolling window can remain valid while its latest
         # individual concentration is several hours old. Screen those indices
@@ -126,7 +126,7 @@ def current(service):
             row=c.fetchone()
     report=json.loads(row['report']) if row else None
     origin=datetime.fromisoformat(report['feature_origin_utc'].replace('Z','')) if report else None
-    data=service.refresh()
+    data=service.refresh(current_only=True)
     inputs_changed=report is not None and (origin!=data.origin or report.get('input_sha256')!=data.sha or report.get('model_sha256')!=service.model_sha or report.get('algorithm_version')!=ALGORITHM_VERSION)
     fresh=origin is not None and 0<=(datetime.utcnow()-origin).total_seconds()<3*3600 and not inputs_changed and report.get('usable_grid_points',0)>=10
     due=not row or inputs_changed or (datetime.utcnow()-row['completed_at_utc']).total_seconds()>3600

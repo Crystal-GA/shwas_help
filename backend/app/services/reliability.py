@@ -7,6 +7,7 @@ engineering modifications do not inherit the original theorem automatically.
 """
 
 import math
+import os
 import threading
 import time
 from datetime import timedelta
@@ -19,10 +20,36 @@ MIN_DAYS = 3
 WINDOW_DAYS = 14
 _cache = (0, [])
 _lock = threading.Lock()
+_refreshing = False
 
 
-def feedback():
-    global _cache
+def feedback(wait=True):
+    global _cache, _refreshing
+    if not wait:
+        # Ordinary chart GETs use completed feedback only. A city-wide audit
+        # competes with live input queries even when it runs in another thread.
+        if os.environ.get('SHWAS_BACKGROUND_VALIDATION', '0') != '1':
+            return _cache[1]
+        if not _lock.acquire(blocking=False):
+            return _cache[1]
+        try:
+            if time.monotonic() - _cache[0] < 60 or _refreshing:
+                return _cache[1]
+            _refreshing = True
+            def refresh_in_background():
+                global _refreshing
+                try:
+                    feedback()
+                except Exception:
+                    import logging
+                    logging.exception('Rolling range feedback unavailable; frozen ranges retained')
+                finally:
+                    with _lock:
+                        _refreshing = False
+            threading.Thread(target=refresh_in_background, daemon=True, name='shwas-range-feedback').start()
+            return _cache[1]
+        finally:
+            _lock.release()
     with _lock:
         if time.monotonic() - _cache[0] < 60:
             return _cache[1]

@@ -6,7 +6,7 @@ Run: python -m uvicorn app.operations_api:app --host 127.0.0.1 --port 8002
 import json
 import logging
 import threading
-from fastapi import FastAPI, APIRouter, HTTPException, Query
+from fastapi import FastAPI, APIRouter, HTTPException, Query, Depends, Header
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import ValidationError
 from app.services import operations_store as store
@@ -30,7 +30,12 @@ from app.services.operations_planner import (
 from app.services.operations_routing import RoadNetwork
 from app.services.operations_evidence import collect
 
-router = APIRouter(prefix="/api/v2/operations", tags=["Ward operations"])
+def require_officer(x_admin_token: str | None = Header(default=None)):
+    from app.community import _require_admin
+    _require_admin(x_admin_token)
+
+
+router = APIRouter(prefix="/api/v2/operations", tags=["Ward operations"], dependencies=[Depends(require_officer)])
 _planning = threading.Lock()
 
 
@@ -227,6 +232,6 @@ app.add_middleware(
         "http://localhost:5173",
     ],
     allow_methods=["GET", "POST", "PUT"],
-    allow_headers=["Content-Type"],
+    allow_headers=["Content-Type", "X-Admin-Token"],
 )
 app.include_router(router)

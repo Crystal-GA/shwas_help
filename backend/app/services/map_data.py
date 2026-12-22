@@ -177,7 +177,10 @@ class MapData:
             for f in features:
                 p=f['properties']
                 stations=[s for s in snapshot['stations'] if s['coordinates_verified'] and s['aqi'].get('status')!='last_available' and s['aqi']['aqi'] is not None and any(v['value'] is not None and v['age_hours'] is not None and v['age_hours']<=3 for v in s['current_pollutants'].values()) and contains(f,s['longitude'],s['latitude'])]
-                p.update(ward_code=p['name'],aqi=round(sum(s['aqi']['aqi'] for s in stations)/len(stations)) if stations else None,basis='reporting_station_average' if stations else 'pending_estimate',station_ids=[s['id'] for s in stations],recorded_at_utc=snapshot['feature_origin_utc'])
+                # A city-wide latest timestamp must not make an older ward's
+                # observations look newer. Retain the local contributing span.
+                times=sorted(s['aqi']['issue_time_utc'] for s in stations if s['aqi'].get('issue_time_utc'))
+                p.update(ward_code=p['name'],aqi=round(sum(s['aqi']['aqi'] for s in stations)/len(stations)) if stations else None,basis='reporting_station_average' if stations else 'pending_estimate',station_ids=[s['id'] for s in stations],recorded_at_utc=times[0] if times else snapshot['feature_origin_utc'],observed_through_utc=times[-1] if times else None)
                 if not stations:
                     lat,lon=representative(f)
                     reference=station_reference(snapshot['stations'],lat,lon)
@@ -193,11 +196,17 @@ class MapData:
         with self.lock:
             if self.ward_key!=key:return
             references=copy.deepcopy((self.record_snapshot or self.snapshot)['stations'])
+        # Spatial background work uses the same models and calculation rules,
+        # with its own lock so it cannot queue interactive station forecasts.
+        estimator=copy.copy(self.service)
+        estimator.lock=threading.RLock()
+        estimator.pred_cache={}
+        estimator._data_cache={}
         for f in features:
             if f['properties']['basis']!='pending_estimate' and not f['properties'].get('estimate_pending'):continue
             lat,lon=representative(f)
             try:
-                result=self.service.point(lat,lon,include_forecast=False,persist=False)
+                result=estimator.point(lat,lon,include_forecast=False,persist=False)
                 aqi=result['current_aqi']['aqi']
                 props={'aqi':aqi,'basis':'representative_point_estimate' if aqi is not None else 'unavailable','query_latitude':lat,'query_longitude':lon,'recorded_at_utc':result.get('feature_origin_utc')}
             except Exception:

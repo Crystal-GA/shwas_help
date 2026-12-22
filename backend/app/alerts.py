@@ -1,6 +1,7 @@
 """WhatsApp / SMS alerts when a ward crosses a level the person chose.
 
-Opt-in with a one-time code. One message per crossing (re-arms after air clears by 10 points),
+Prototype sign-up skips OTP by default (SHWAS_ALERTS_PROTOTYPE=0 restores OTP).
+One message per crossing (re-arms after air clears by 10 points),
 6 h cooldown, quiet hours 22:00-06:00 IST. Phone numbers never returned by the API.
 Without Twilio credentials it runs in PREVIEW mode: saves subscriptions, sends nothing.
 
@@ -10,12 +11,15 @@ Environment (all optional):
   TWILIO_SMS_FROM, TWILIO_WHATSAPP_FROM, TWILIO_WHATSAPP_TEMPLATE_SID
   SHWAS_ALERTS_DEV_CODES=1   (local only: shows the OTP on screen)
 """
-import base64, hashlib, hmac, json, logging, os, re, secrets, sqlite3, threading
+import base64, hashlib, hmac, json, logging, math, os, re, secrets, sqlite3, threading
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Optional
+from urllib.parse import urlencode
 
 import httpx
+from contextlib import contextmanager
+from dotenv import dotenv_values
 from fastapi import APIRouter, HTTPException, Request
 from pydantic import BaseModel, Field
 
@@ -55,10 +59,20 @@ def _parse(value):
     return datetime.strptime(value, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc) if value else None
 
 
+@contextmanager
 def _db():
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     db = sqlite3.connect(DB_PATH, timeout=10)
-    db.row_factory = sqlite3.Row
+    try:
+        db.row_factory = sqlite3.Row
+        _initialize_db(db)
+        with db:
+            yield db
+    finally:
+        db.close()
+
+
+def _initialize_db(db):
     db.executescript(
         """
         CREATE TABLE IF NOT EXISTS subscriptions(
@@ -75,7 +89,6 @@ def _db():
         CREATE TABLE IF NOT EXISTS otp_sends(phone TEXT NOT NULL, at_utc TEXT NOT NULL);
         """
     )
-    return db
 
 
 def normalize_phone(raw: str) -> str:
@@ -191,6 +204,8 @@ class TwilioProvider:
         sender = self.wa_from if channel == "whatsapp" else self.sms_from
         if not sender:
             return False, None, f"No {channel} sender is configured."
+        if channel == 'whatsapp' and not sender.startswith('whatsapp:'):
+            sender = 'whatsapp:' + sender
         data = {"To": f"whatsapp:{to}" if channel == "whatsapp" else to, "From": sender}
         if channel == "whatsapp" and self.wa_template and template is not None:
             data["ContentSid"] = self.wa_template
@@ -211,7 +226,9 @@ class TwilioProvider:
         return True, response.json().get("sid"), None
 
 
-def make_provider(env=os.environ):
+def make_provider(env=None):
+    if env is None:
+        env = {**dotenv_values(BACKEND / '.env'), **os.environ}
     if env.get("SHWAS_ALERTS_PROVIDER") == "twilio":
         provider = TwilioProvider(env)
         if provider.configured():
@@ -221,6 +238,10 @@ def make_provider(env=os.environ):
 
 
 provider = make_provider()
+
+
+def prototype_mode():
+    return os.environ.get('SHWAS_ALERTS_PROTOTYPE', dotenv_values(BACKEND / '.env').get('SHWAS_ALERTS_PROTOTYPE', '1')) == '1'
 
 
 def delivery_ready() -> bool:
@@ -233,7 +254,7 @@ def ward_readings(feature_collection, now=None):
     for feature in (feature_collection or {}).get("features", []):
         p = feature.get("properties", {})
         code, aqi = p.get("ward_code") or p.get("name"), p.get("aqi")
-        if code is None or not isinstance(aqi, (int, float)) or isinstance(aqi, bool) or aqi != aqi or aqi < 0:
+        if code is None or not isinstance(aqi, (int, float)) or isinstance(aqi, bool) or not math.isfinite(aqi) or aqi < 0:
             continue
         stamp = p.get("recorded_at_utc")
         try:
@@ -244,9 +265,13 @@ def ward_readings(feature_collection, now=None):
             recorded = recorded if recorded.tzinfo else recorded.replace(tzinfo=timezone.utc)
             if now - recorded > timedelta(hours=MAX_DATA_AGE_HOURS):
                 continue
-        elif p.get("basis") not in ("reporting_station_average",):
+            if recorded > now + timedelta(minutes=5):
+                continue
+        else:
             continue
-        out[code] = {"aqi": round(aqi), "name": p.get("name") or code,
+        if p.get('basis') not in ('reporting_station_average', 'representative_point_estimate'):
+            continue
+        out[code] = {"aqi": round(aqi), "name": p.get("name") or code, "recorded_at_utc": _iso(recorded),
                      "basis": "measured" if p.get("basis") == "reporting_station_average" else "estimated"}
     return out
 
@@ -270,7 +295,7 @@ def decide(sub, reading, now):
 def run_once(readings, now=None, send=None):
     now = now or _now()
     send = send or (lambda channel, to, body, template: provider.send(channel, to, body, template))
-    report = {"checked": 0, "sent": 0, "failed": 0, "rearmed": 0}
+    report = {"checked": 0, "sent": 0, "failed": 0, "rearmed": 0, "preview": 0}
     with _lock, _db() as db:
         subs = db.execute("SELECT * FROM subscriptions WHERE verified=1 AND active=1").fetchall()
         for sub in subs:
@@ -286,10 +311,12 @@ def run_once(readings, now=None, send=None):
                 variables = {"1": name, "2": str(reading["aqi"]), "3": CATEGORY_NAMES[sub["language"]][category_for(reading["aqi"])], "4": str(sub["threshold"])}
                 ok, ref, error = send(sub["channel"], sub["phone"], body, variables)
                 db.execute("INSERT INTO alert_log(subscription_id,at_utc,kind,ward,aqi,channel,status,detail) VALUES(?,?,?,?,?,?,?,?)",
-                           (sub["id"], _iso(now), "alert", sub["ward"], reading["aqi"], sub["channel"], "sent" if ok else "failed", ref or error))
-                if ok:
+                           (sub["id"], _iso(now), "alert", sub["ward"], reading["aqi"], sub["channel"], "preview" if ok and not provider.live else "sent" if ok else "failed", ref or error))
+                if ok and provider.live:
                     db.execute("UPDATE subscriptions SET armed=0,last_sent_utc=? WHERE id=?", (_iso(now), sub["id"]))
                     report["sent"] += 1
+                elif ok:
+                    report['preview'] += 1
                 else:
                     report["failed"] += 1
     return report
@@ -326,11 +353,44 @@ class AlertWorker:
 
 router = APIRouter(prefix="/api/v2/alerts", tags=["alerts"])
 ward_lookup = lambda code: None
+ward_source = lambda: {'features': []}
 
 
-def configure(lookup):
-    global ward_lookup
+def configure(lookup, readings_source=None):
+    global ward_lookup, ward_source
     ward_lookup = lookup
+    if readings_source is not None:
+        ward_source = readings_source
+
+
+def area_update(sub):
+    """Personalise a pilot update with qualified area readings, never the slider value."""
+    name = sub['ward_name'] or sub['ward']
+    language = sub['language']
+    try:
+        reading = ward_readings(ward_source()).get(sub['ward'])
+    except Exception:
+        log.exception('Area update could not read the current ward snapshot')
+        reading = None
+    if not reading:
+        return {
+            'en': 'Shwas pilot: personalised updates for {ward}. Alert level: AQI {level}. Current area readings are being refreshed. Manage preferences in Shwas.',
+            'hi': 'श्वास पायलट: {ward} के लिए अपडेट। अलर्ट स्तर: AQI {level}। ताज़ा रीडिंग अपडेट हो रही है। श्वास में सेटिंग बदलें।',
+            'mr': 'श्वास पायलट: {ward} साठी अपडेट. सूचना पातळी: AQI {level}. ताज्या नोंदी अपडेट होत आहेत. श्वासमध्ये सेटिंग बदला.',
+        }[language].format(ward=name, level=sub['threshold'])
+    stamp = _parse(reading['recorded_at_utc']).astimezone(IST).strftime('%d %b, %I:%M %p')
+    category = CATEGORY_NAMES[language][category_for(reading['aqi'])]
+    lead = {
+        'en': 'Shwas pilot: {ward}. Latest AQI {aqi} ({category}), as of {stamp} IST. ',
+        'hi': 'श्वास पायलट: {ward}। ताज़ा AQI {aqi} ({category}), {stamp} IST। ',
+        'mr': 'श्वास पायलट: {ward}. ताजा AQI {aqi} ({category}), {stamp} IST. ',
+    }[language].format(ward=name, aqi=reading['aqi'], category=category, stamp=stamp)
+    advice = ADVICE[language]['high' if reading['aqi'] > 200 else 'mid'] if reading['aqi'] > 100 else ''
+    return lead + BASIS[language][reading['basis']] + advice + ' ' + {
+        'en': 'Your alert level is AQI {level}. Manage alerts in Shwas.',
+        'hi': 'आपका अलर्ट स्तर AQI {level} है। श्वास में अलर्ट बदलें।',
+        'mr': 'तुमची सूचना पातळी AQI {level} आहे. श्वासमध्ये सूचना बदला.',
+    }[language].format(level=sub['threshold'])
 
 
 class SubscribeBody(BaseModel):
@@ -411,6 +471,7 @@ def options():
     return {"channels": list(CHANNELS), "languages": list(LANGUAGES), "levels": LEVELS, "min_level": MIN_LEVEL, "max_level": MAX_LEVEL,
             "default_quiet_hours_ist": list(DEFAULT_QUIET), "cooldown_hours": COOLDOWN_HOURS, "rearm_margin": REARM_MARGIN,
             "delivery_ready": delivery_ready(), "provider": provider.name,
+            "prototype_mode": prototype_mode(), "verification_required": not prototype_mode(),
             "note": None if delivery_ready() else "Preview mode: alerts are saved, but messages are not being sent yet."}
 
 
@@ -418,7 +479,7 @@ def options():
 def preview(body: PreviewBody):
     _check_choices(language=body.language)
     aqi = max(body.threshold, min(MAX_LEVEL, body.aqi if body.aqi is not None else body.threshold + 12))
-    return {"text": alert_text(body.language, body.ward_name, aqi, body.threshold, "measured")}
+    return {"text": alert_text(body.language, body.ward_name, aqi, body.threshold, "measured"), "example": True}
 
 
 @router.post("/subscriptions", status_code=201)
@@ -444,14 +505,24 @@ def subscribe(body: SubscribeBody, request: Request):
             "INSERT INTO subscriptions(token,phone,channel,ward,ward_name,threshold,language,quiet_start,quiet_end,created_utc,client_hash) VALUES(?,?,?,?,?,?,?,?,?,?,?)",
             (token, phone, body.channel, body.ward, ward_name, body.threshold, body.language, body.quiet_start, body.quiet_end, _iso(_now()), client))
         sub = db.execute("SELECT * FROM subscriptions WHERE id=?", (cursor.lastrowid,)).fetchone()
+        code = None
+        if prototype_mode():
+            db.execute("UPDATE subscriptions SET verified=1 WHERE id=?", (sub['id'],))
+            sub = db.execute("SELECT * FROM subscriptions WHERE id=?", (sub['id'],)).fetchone()
+        else:
+            try:
+                code = _send_otp(db, sub)
+            except HTTPException:
+                db.execute("DELETE FROM subscriptions WHERE id=?", (sub["id"],))
+                db.commit()
+                raise
+    result = {**_public(sub), "token": token, "status": "active" if sub['verified'] else "pending_verification", "delivery_ready": delivery_ready()}
+    if sub['verified']:
         try:
-            code = _send_otp(db, sub)
-        except HTTPException:
-            db.execute("DELETE FROM subscriptions WHERE id=?", (sub["id"],))
-            db.commit()
-            raise
-    result = {**_public(sub), "token": token, "status": "pending_verification", "delivery_ready": delivery_ready()}
-    if not delivery_ready() and os.environ.get("SHWAS_ALERTS_DEV_CODES") == "1":
+            result['welcome'] = send_test(sub['id'], TokenBody(token=token))
+        except HTTPException as exc:
+            result['welcome'] = {'status': 'failed', 'detail': exc.detail}
+    if code and not delivery_ready() and os.environ.get("SHWAS_ALERTS_DEV_CODES") == "1":
         result["dev_code"] = code
     return result
 
@@ -522,11 +593,17 @@ def send_test(sub_id: int, body: TokenBody):
         if last and _now() - last < timedelta(hours=1):
             raise HTTPException(429, "A test message was sent a moment ago. Please wait before sending another.")
         name = sub["ward_name"] or sub["ward"]
-        text = TEST_TEMPLATES[sub["language"]].format(ward=name, level=sub["threshold"])
+        text = area_update(sub)
+        if prototype_mode() and sub['channel'] == 'whatsapp' and not provider.live:
+            # A local pilot can use the person's signed-in WhatsApp app. This
+            # prepares a message; only WhatsApp can confirm a manual send.
+            return {'status': 'manual', 'text': text,
+                    'whatsapp_url': 'https://wa.me/' + sub['phone'].lstrip('+') + '?' + urlencode({'text': text})}
         ok, _, error = provider.send(sub["channel"], sub["phone"], text, {"1": name, "2": "—", "3": "test", "4": str(sub["threshold"])})
         if not ok:
             raise HTTPException(502, "The test message could not be sent just now.")
-        db.execute("UPDATE subscriptions SET last_test_utc=? WHERE id=?", (_iso(_now()), sub_id))
+        if provider.live:
+            db.execute("UPDATE subscriptions SET last_test_utc=? WHERE id=?", (_iso(_now()), sub_id))
         db.execute("INSERT INTO alert_log(subscription_id,at_utc,kind,ward,channel,status) VALUES(?,?,?,?,?,?)",
                    (sub_id, _iso(_now()), "test", sub["ward"], sub["channel"], "sent" if provider.live else "preview"))
     return {"status": "sent" if provider.live else "preview", "text": text if not provider.live else None}
@@ -548,11 +625,12 @@ def twilio_signature(auth_token: str, url: str, params: dict) -> str:
 
 @router.post("/webhooks/twilio")
 async def inbound(request: Request):
-    auth = os.environ.get("TWILIO_AUTH_TOKEN")
+    settings = {**dotenv_values(BACKEND / '.env'), **os.environ}
+    auth = settings.get("TWILIO_AUTH_TOKEN")
     if not auth:
         raise HTTPException(404, "Not found.")
     form = dict((await request.form()).items())
-    url = os.environ.get("SHWAS_PUBLIC_URL", "").rstrip("/") + request.url.path
+    url = settings.get("SHWAS_PUBLIC_URL", "").rstrip("/") + request.url.path
     if not hmac.compare_digest(twilio_signature(auth, url, form), request.headers.get("x-twilio-signature", "")):
         raise HTTPException(403, "Not allowed.")
     body = str(form.get("Body", "")).strip().upper()

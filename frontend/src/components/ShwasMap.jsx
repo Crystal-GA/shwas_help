@@ -17,6 +17,7 @@
 
 import React, { useEffect, useRef, useState } from 'react';
 import * as maplibregl from 'maplibre-gl';
+import mapWorkerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import { loadWardData } from '../data/wardData';
 import { computeWardAqi } from '../utils/geo';
@@ -26,7 +27,12 @@ import { airMassBounds } from '../utils/airMass';
 import { addAirMassLayers, setAirMass } from '../utils/airMassLayer';
 import { interpolate as apiInterpolate, SENSOR_MARKER_LIMIT } from '../utils/api';
 import { wardStatus } from '../utils/presentation';
+import {evidenceGroups} from '../utils/mapEvidence';
 import './ShwasMap.css';
+
+// The ESM distribution resolves its worker relative to its own URL. After
+// bundling that URL is an app chunk, so Vite must emit the worker explicitly.
+maplibregl.setWorkerUrl(mapWorkerUrl);
 
 // ── Geographic constants ──────────────────────────────────────────
 const GEO = { W: 72.75, E: 73.02, S: 18.88, N: 19.30 };
@@ -193,7 +199,7 @@ function isLand(lng, lat, features) {
 function idwValue(lat, lng, stations) {
   let num = 0, den = 0;
   for (const s of stations) {
-    if (s.aqi == null) continue;
+    if (!Number.isFinite(s.aqi) || !Number.isFinite(s.lat) || !Number.isFinite(s.lon)) continue;
     const d = Math.hypot(lat - s.lat, lng - s.lon) + 1e-5;
     const w = 1 / (d * d);
     num += w * s.aqi;
@@ -261,6 +267,7 @@ export default function ShwasMap({
   const popupRef = useRef(null);
   const initRef = useRef(false);
   const apiCacheRef = useRef(new Map());
+  const clickRequestRef = useRef(0);
   useEffect(() => { apiCacheRef.current.clear(); }, [stationPoints]);
   const styleReadyRef = useRef(false);
   const [evidenceMapReady,setEvidenceMapReady] = useState(false);
@@ -391,8 +398,11 @@ export default function ShwasMap({
     const ctx = heatCtxRef.current;
     if (!canvas || !ctx) return;
 
-    const validStations = (stations ?? []).filter(s => s.aqi != null && s.aqi > 0);
-    if (!validStations.length) return;
+    const validStations = (stations ?? []).filter(s => Number.isFinite(s.aqi) && s.aqi >= 0
+      && s.is_current_aqi === true && s.coordinates_verified
+      && Number.isFinite(s.lat) && Number.isFinite(s.lon));
+    ctx.clearRect(0, 0, SMOOTH_COLS, SMOOTH_ROWS);
+    if (!validStations.length) { map.triggerRepaint(); return; }
     if (!wardGeoJSON?.features?.length) return;
 
     const [[w, s], [e, n]] = bounds;
@@ -742,10 +752,11 @@ export default function ShwasMap({
     map.on('click', async e => {
       const { lng, lat } = e.lngLat;
       // A click on a station circle selects that station (handled above)
-      if (map.queryRenderedFeatures(e.point, { layers: ['stations-circle'] }).length) return;
+      if (map.queryRenderedFeatures(e.point, { layers: ['stations-circle'] }).length) {clickRequestRef.current++;return;}
       // Only respond if click is on land (inside a ward polygon)
       const wardFeatures = wardGeoRef.current?.features ?? [];
       if (!isLand(lng, lat, wardFeatures)) return;
+      const request=++clickRequestRef.current;
       popupRef.current.remove();
 
       // Drop dashed pin
@@ -757,20 +768,11 @@ export default function ShwasMap({
         let data = apiCacheRef.current.get(cacheKey);
         if (!data) {
           data = await apiInterpolate(lat, lng);
+          if(apiCacheRef.current.size>=24)apiCacheRef.current.delete(apiCacheRef.current.keys().next().value);
           apiCacheRef.current.set(cacheKey, data);
         }
 
-        // If a real station is within 1.5 km, use its measured AQI so the
-        // right-panel value matches the station bubble the user sees on the map.
-        const pts = stationPointsRef.current ?? [];
-        const kx = Math.cos((lat * Math.PI) / 180);
-        let nearestDist = Infinity, nearestStation = null;
-        for (const s of pts) {
-          if (s.aqi == null || s.lat == null || s.lon == null) continue;
-          const distKm = Math.hypot((s.lon - lng) * kx, s.lat - lat) * 111;
-          if (distKm < nearestDist) { nearestDist = distKm; nearestStation = s; }
-        }
-        const snapped = nearestStation && nearestDist <= 1.5;
+        if(request!==clickRequestRef.current)return;
         onClickEstimateRef.current?.({
           ...data,
           lat,
@@ -778,9 +780,9 @@ export default function ShwasMap({
           estimated_aqi: data.estimated_aqi,
         });
       } catch {
-        // Fallback: IDW from current station data
+        if(request!==clickRequestRef.current)return;
+        // Keep the location while disclosing that no estimate is available.
         const pts = stationPointsRef.current ?? [];
-        const v = idwValue(lat, lng, pts);
         onClickEstimateRef.current?.({
           lat, lon: lng,
           estimated_aqi: null,
@@ -922,6 +924,7 @@ export default function ShwasMap({
 
   // ── Selected station highlight ───────────────────────────────
   useEffect(() => {
+    clickRequestRef.current++;
     const map = mapRef.current;
     if (!map || !styleReadyRef.current) return;
     try { map.setFilter('stations-ring', ['==', ['get', 'id'], selectedStation?.id || '']); } catch { }
@@ -930,7 +933,7 @@ export default function ShwasMap({
       pinMarkerRef.current?.remove();
       pinMarkerRef.current = null;
     }
-  }, [selectedStation]);
+  }, [selectedStation?.id, selectedStation?.lat, selectedStation?.lon]);
 
   // ── Time slider — recolour stations + heatmap ────────────────
   // All work is synchronous (client-side IDW); use RAF to coalesce
@@ -1110,25 +1113,30 @@ export default function ShwasMap({
     wasteMarkersRef.current.forEach(m=>m.remove());
     wasteMarkersRef.current=[];
     if(!map||!styleReadyRef.current||!layers.wasteBurn)return;
-    wasteBurning.forEach(site=>{
-      if(!Number.isFinite(site.lat)||!Number.isFinite(site.lon))return;
+    const render=()=>{
+    wasteMarkersRef.current.forEach(m=>m.remove());wasteMarkersRef.current=[];
+    evidenceGroups(wasteBurning,coord=>map.project(coord)).forEach(group=>{
+      const site=group.sites[0];
       const el=document.createElement('button');
       el.type='button';el.className=`waste-marker waste-marker--${site.kind}`;
-      el.textContent=site.kind==='thermal_observation'?'!':'W';
-      el.setAttribute('aria-label',`${site.name}: inspection location`);
+      el.textContent=group.sites.length>1?String(group.sites.length):site.kind==='thermal_observation'?'!':'W';
+      el.setAttribute('aria-label',`${group.sites.length} ${site.kind==='thermal_observation'?'unconfirmed heat observation':'mapped waste site'}${group.sites.length>1?'s':''}`);
       const content=document.createElement('div');
-      const heading=document.createElement('strong');heading.textContent=site.name;
+      const heading=document.createElement('strong');heading.textContent=group.sites.length>1?`${group.sites.length} ${site.kind==='thermal_observation'?'heat observations':'mapped waste sites'} in this area`:site.name;
       const detail=document.createElement('p');detail.textContent=site.description;
       const source=document.createElement('p');source.textContent=`Source: ${site.source}`;
       const date=document.createElement('p');date.textContent=`${site.kind==='thermal_observation'?'Detected':'Map retrieved'}: ${site.observed_at_utc?ist(site.observed_at_utc)+' IST':'date not supplied'}`;
       content.append(heading,detail,source,date);
+      if(group.sites.length>1){const note=document.createElement('p');note.textContent='Separate observations can refer to the same location. Zoom in to separate markers.';content.append(note);
+        group.sites.slice(1,6).forEach(s=>{const p=document.createElement('p');p.textContent=`${s.source} · ${s.observed_at_utc?ist(s.observed_at_utc)+' IST':'date unavailable'}`;content.append(p);});}
       if(Number.isFinite(site.frp_mw)){const power=document.createElement('p');power.textContent=`Radiative power: ${site.frp_mw} MW`;content.append(power);}
       const marker=new maplibregl.Marker({element:el}).setLngLat([site.lon,site.lat])
         .setPopup(new maplibregl.Popup({offset:20,maxWidth:'310px'}).setDOMContent(content)).addTo(map);
       el.addEventListener('click',e=>{e.stopPropagation();marker.togglePopup();});
       wasteMarkersRef.current.push(marker);
     });
-    return()=>{wasteMarkersRef.current.forEach(m=>m.remove());wasteMarkersRef.current=[];};
+    };render();map.on('moveend',render);
+    return()=>{map.off('moveend',render);wasteMarkersRef.current.forEach(m=>m.remove());wasteMarkersRef.current=[];};
   },[wasteBurning,layers.wasteBurn,evidenceMapReady]);
 
   // ── Fire markers ─────────────────────────────────────────────────
@@ -1181,13 +1189,14 @@ export default function ShwasMap({
   return (
     <div className="shwas-map-wrap" data-overlays-ready={evidenceMapReady}>
       <div ref={containerRef} className="shwas-map-canvas" />
+      {layers.wasteBurn&&<div className="inspection-legend"><b>Inspection evidence</b><span><i>!</i> Heat observation · unconfirmed</span><span><i>W</i> Mapped waste site</span><small>Last 5 days · numbers group observations, not fires</small></div>}
       {basemapMode !== 'primary' && (
         <div className="shwas-basemap-status" role="status">
           {basemapMode === 'loading' ? 'Loading Mumbai map…' : 'Backup map · Ward boundaries and station records remain available. Street detail depends on the map provider.'}
         </div>
       )}
 
-      {unmatched.length > 0 && (
+      {import.meta.env.DEV && unmatched.length > 0 && (
         <div className="shwas-dev-banner">
           Dev: {unmatched.length} ward(s) not joined: <strong>{unmatched.join(', ')}</strong>
         </div>

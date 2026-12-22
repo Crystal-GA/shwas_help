@@ -1,0 +1,1154 @@
+{
+  "completed_at_utc": "2026-12-20T10:29:54.798850+00:00",
+  "protocol": {
+    "pollutant": "pm25",
+    "unit": "ug/m3",
+    "horizon_hours": 6,
+    "stations": [
+      1,
+      2,
+      9,
+      12
+    ],
+    "train_target_end_utc": "2026-11-20 18:30:00",
+    "validation_target_end_utc": "2026-11-23 18:30:00",
+    "test_target_end_utc": "2026-11-27 18:30:00",
+    "epochs_max": 16,
+    "seed": 42,
+    "normalisation": "Training lag values only; missing values have a separate mask. Targets are never imputed.",
+    "selection": "Validation MAE only; test scores do not select the winner. No production model is changed.",
+    "donor_masking": "Target station excluded; donor values available at issue time, at most three hours old."
+  },
+  "code_sha256": "5fe137e9ec26b33ae9b168252069c436b9ebec967979d3cc9d70fd880a5c2562",
+  "input_sha256": "3ff25eff0bee766f6547e7d88068d9eb256735f9c3d2a6581a2b6790b23bf1ff",
+  "samples": {
+    "train": 151,
+    "validation": 33,
+    "test": 43,
+    "paired_test": 41
+  },
+  "scores": [
+    {
+      "model": "persistence",
+      "validation": {
+        "n": 33,
+        "mae": 18.265758514404297,
+        "rmse": 24.77376937866211,
+        "bias": -0.6033341288566589
+      },
+      "test": {
+        "n": 41,
+        "mae": 22.07658576965332,
+        "rmse": 33.00437545776367,
+        "bias": 3.8448784351348877
+      },
+      "seconds": null
+    },
+    {
+      "model": "daily_seasonal_persistence",
+      "validation": {
+        "n": 33,
+        "mae": 16.458181381225586,
+        "rmse": 21.99793815612793,
+        "bias": -7.792728424072266
+      },
+      "test": {
+        "n": 41,
+        "mae": 22.224388122558594,
+        "rmse": 42.85172653198242,
+        "bias": 0.0048790909349918365
+      },
+      "seconds": null
+    },
+    {
+      "model": "tree_lags",
+      "validation": {
+        "n": 33,
+        "mae": 14.255562797724956,
+        "rmse": 19.955137497734963,
+        "bias": -7.0516481478800355
+      },
+      "test": {
+        "n": 41,
+        "mae": 18.717085891536545,
+        "rmse": 35.41029277134245,
+        "bias": -3.0490819532557074
+      },
+      "seconds": 0.199
+    },
+    {
+      "model": "tree_lags_coordinates",
+      "validation": {
+        "n": 33,
+        "mae": 14.046881849350552,
+        "rmse": 19.910166409380597,
+        "bias": -7.164957139813067
+      },
+      "test": {
+        "n": 41,
+        "mae": 18.701135449503294,
+        "rmse": 35.234543410637414,
+        "bias": -3.0694528898725117
+      },
+      "seconds": 0.097
+    },
+    {
+      "model": "dnn_attention",
+      "validation": {
+        "n": 33,
+        "mae": 15.827591896057129,
+        "rmse": 21.589879989624023,
+        "bias": -7.208326816558838
+      },
+      "test": {
+        "n": 41,
+        "mae": 20.63273048400879,
+        "rmse": 35.39711380004883,
+        "bias": -0.339077353477478
+      },
+      "seconds": 0.608
+    },
+    {
+      "model": "gru",
+      "validation": {
+        "n": 33,
+        "mae": 15.215239524841309,
+        "rmse": 21.871997833251953,
+        "bias": -6.478579044342041
+      },
+      "test": {
+        "n": 41,
+        "mae": 19.755870819091797,
+        "rmse": 31.945722579956055,
+        "bias": -0.40354546904563904
+      },
+      "seconds": 1.915
+    },
+    {
+      "model": "bigru",
+      "validation": {
+        "n": 33,
+        "mae": 15.080944061279297,
+        "rmse": 21.917024612426758,
+        "bias": -7.483161926269531
+      },
+      "test": {
+        "n": 41,
+        "mae": 19.315786361694336,
+        "rmse": 31.17923355102539,
+        "bias": -0.8217247724533081
+      },
+      "seconds": 14.101
+    },
+    {
+      "model": "lstm",
+      "validation": {
+        "n": 33,
+        "mae": 15.451976776123047,
+        "rmse": 22.19268798828125,
+        "bias": -7.055830478668213
+      },
+      "test": {
+        "n": 41,
+        "mae": 19.789745330810547,
+        "rmse": 32.46803665161133,
+        "bias": -1.3549784421920776
+      },
+      "seconds": 38.147
+    },
+    {
+      "model": "transformer",
+      "validation": {
+        "n": 33,
+        "mae": 15.964357376098633,
+        "rmse": 20.900711059570312,
+        "bias": -6.375122547149658
+      },
+      "test": {
+        "n": 41,
+        "mae": 20.137231826782227,
+        "rmse": 36.004425048828125,
+        "bias": -2.308244228363037
+      },
+      "seconds": 6.775
+    },
+    {
+      "model": "masked_donor_gnn",
+      "validation": {
+        "n": 33,
+        "mae": 14.493727684020996,
+        "rmse": 20.273597717285156,
+        "bias": -5.397292613983154
+      },
+      "test": {
+        "n": 41,
+        "mae": 20.76593589782715,
+        "rmse": 34.4297981262207,
+        "bias": 1.7712986469268799
+      },
+      "seconds": 0.865
+    },
+    {
+      "model": "masked_donor_gnn_no_distance",
+      "validation": {
+        "n": 33,
+        "mae": 15.739056587219238,
+        "rmse": 22.108928680419922,
+        "bias": -6.533644199371338
+      },
+      "test": {
+        "n": 41,
+        "mae": 21.245071411132812,
+        "rmse": 32.605369567871094,
+        "bias": 1.598246455192566
+      },
+      "seconds": 0.631
+    },
+    {
+      "model": "arima_100",
+      "validation": {
+        "n": 33,
+        "mae": 17.76045362849159,
+        "rmse": 23.921012359247246,
+        "bias": 1.510997855931422
+      },
+      "test": {
+        "n": 41,
+        "mae": 22.60991073409197,
+        "rmse": 32.266228398122244,
+        "bias": 7.6594123895125845
+      },
+      "seconds": 3.014
+    },
+    {
+      "model": "sarima_daily",
+      "validation": {
+        "n": 33,
+        "mae": 14.11453673459889,
+        "rmse": 19.932636851791052,
+        "bias": 2.1310340649325705
+      },
+      "test": {
+        "n": 41,
+        "mae": 19.559553857981467,
+        "rmse": 31.037976158684796,
+        "bias": 6.256788839459338
+      },
+      "seconds": 12.098
+    }
+  ],
+  "selected_on_validation": "tree_lags_coordinates",
+  "production_changed": false,
+  "test_receipts": [
+    {
+      "station_id": 1,
+      "origin_utc": "2026-11-24T00:30:00Z",
+      "target_utc": "2026-11-24T06:30:00Z",
+      "actual": 44.71,
+      "predictions": {
+        "persistence": 47.75,
+        "daily_seasonal_persistence": 60.27000045776367,
+        "tree_lags": 53.433478652154385,
+        "tree_lags_coordinates": 54.31007744793013,
+        "dnn_attention": 59.18162155151367,
+        "gru": 57.173927307128906,
+        "bigru": 56.597007751464844,
+        "lstm": 56.403526306152344,
+        "transformer": 57.31370544433594,
+        "masked_donor_gnn": 56.97123336791992,
+        "masked_donor_gnn_no_distance": 60.65182113647461,
+        "arima_100": 54.0872506871856,
+        "sarima_daily": 49.63678223621283
+      }
+    },
+    {
+      "station_id": 2,
+      "origin_utc": "2026-11-24T00:30:00Z",
+      "target_utc": "2026-11-24T06:30:00Z",
+      "actual": 54.21,
+      "predictions": {
+        "persistence": 60.83000183105469,
+        "daily_seasonal_persistence": 73.01000213623047,
+        "tree_lags": 70.00153184763394,
+        "tree_lags_coordinates": 69.42191236443861,
+        "dnn_attention": 60.88458251953125,
+        "gru": 61.8765869140625,
+        "bigru": 61.07596206665039,
+        "lstm": 61.230777740478516,
+        "transformer": 60.04142379760742,
+        "masked_donor_gnn": 59.010955810546875,
+        "masked_donor_gnn_no_distance": 64.92048645019531,
+        "arima_100": 66.29878103648025,
+        "sarima_daily": 62.51270305193575
+      }
+    },
+    {
+      "station_id": 9,
+      "origin_utc": "2026-11-24T00:30:00Z",
+      "target_utc": "2026-11-24T06:30:00Z",
+      "actual": 34.14,
+      "predictions": {
+        "persistence": 33.7400016784668,
+        "daily_seasonal_persistence": 43.90999984741211,
+        "tree_lags": 37.70571045235148,
+        "tree_lags_coordinates": 36.845588933461215,
+        "dnn_attention": 56.90752410888672,
+        "gru": 51.45499038696289,
+        "bigru": 50.732818603515625,
+        "lstm": 51.588348388671875,
+        "transformer": 52.66442108154297,
+        "masked_donor_gnn": 51.90032196044922,
+        "masked_donor_gnn_no_distance": 56.03929138183594,
+        "arima_100": 36.92897061047716,
+        "sarima_daily": 33.213843213724964
+      }
+    },
+    {
+      "station_id": 12,
+      "origin_utc": "2026-11-24T00:30:00Z",
+      "target_utc": "2026-11-24T06:30:00Z",
+      "actual": 65.75,
+      "predictions": {
+        "persistence": 68.4000015258789,
+        "daily_seasonal_persistence": 66.4000015258789,
+        "tree_lags": 69.76152041372077,
+        "tree_lags_coordinates": 71.25225360769625,
+        "dnn_attention": 62.739227294921875,
+        "gru": 64.37623596191406,
+        "bigru": 63.47910690307617,
+        "lstm": 63.612831115722656,
+        "transformer": 63.45525360107422,
+        "masked_donor_gnn": 74.93402099609375,
+        "masked_donor_gnn_no_distance": 67.3673095703125,
+        "arima_100": 74.51232718564191,
+        "sarima_daily": 58.61146140894151
+      }
+    },
+    {
+      "station_id": 1,
+      "origin_utc": "2026-11-24T06:30:00Z",
+      "target_utc": "2026-11-24T12:30:00Z",
+      "actual": 37.47,
+      "predictions": {
+        "persistence": 44.709999084472656,
+        "daily_seasonal_persistence": 53.560001373291016,
+        "tree_lags": 51.12096803581622,
+        "tree_lags_coordinates": 49.97191141170885,
+        "dnn_attention": 56.93307876586914,
+        "gru": 56.313636779785156,
+        "bigru": 56.48912811279297,
+        "lstm": 55.17587661743164,
+        "transformer": 53.73004913330078,
+        "masked_donor_gnn": 56.21950912475586,
+        "masked_donor_gnn_no_distance": 60.406681060791016,
+        "arima_100": 52.59050243510977,
+        "sarima_daily": 50.2543422174311
+      }
+    },
+    {
+      "station_id": 2,
+      "origin_utc": "2026-11-24T06:30:00Z",
+      "target_utc": "2026-11-24T12:30:00Z",
+      "actual": 36.38,
+      "predictions": {
+        "persistence": 54.209999084472656,
+        "daily_seasonal_persistence": 52.65999984741211,
+        "tree_lags": 49.628393664813736,
+        "tree_lags_coordinates": 50.80647249935424,
+        "dnn_attention": 57.84023666381836,
+        "gru": 59.18360900878906,
+        "bigru": 59.41743469238281,
+        "lstm": 57.861167907714844,
+        "transformer": 55.14539337158203,
+        "masked_donor_gnn": 57.35190200805664,
+        "masked_donor_gnn_no_distance": 63.51870346069336,
+        "arima_100": 59.91285565228287,
+        "sarima_daily": 49.806499758439436
+      }
+    },
+    {
+      "station_id": 9,
+      "origin_utc": "2026-11-24T06:30:00Z",
+      "target_utc": "2026-11-24T12:30:00Z",
+      "actual": 128.47,
+      "predictions": {
+        "persistence": 34.13999938964844,
+        "daily_seasonal_persistence": null,
+        "tree_lags": 67.06156391925691,
+        "tree_lags_coordinates": 64.79068293749731,
+        "dnn_attention": 55.77507400512695,
+        "gru": 52.427730560302734,
+        "bigru": 53.73859786987305,
+        "lstm": 51.146358489990234,
+        "transformer": 50.7908935546875,
+        "masked_donor_gnn": 52.05992889404297,
+        "masked_donor_gnn_no_distance": 56.924278259277344,
+        "arima_100": 37.28964234077472,
+        "sarima_daily": 36.9324749700198
+      }
+    },
+    {
+      "station_id": 12,
+      "origin_utc": "2026-11-24T06:30:00Z",
+      "target_utc": "2026-11-24T12:30:00Z",
+      "actual": 46.9,
+      "predictions": {
+        "persistence": 65.75,
+        "daily_seasonal_persistence": 54.650001525878906,
+        "tree_lags": 63.33426891562832,
+        "tree_lags_coordinates": 63.07243807011136,
+        "dnn_attention": 62.840938568115234,
+        "gru": 63.65707778930664,
+        "bigru": 61.63601303100586,
+        "lstm": 63.68926239013672,
+        "transformer": 64.06602478027344,
+        "masked_donor_gnn": 74.26026916503906,
+        "masked_donor_gnn_no_distance": 67.26593017578125,
+        "arima_100": 71.9682576115843,
+        "sarima_daily": 67.24938701127849
+      }
+    },
+    {
+      "station_id": 1,
+      "origin_utc": "2026-11-24T12:30:00Z",
+      "target_utc": "2026-11-24T18:30:00Z",
+      "actual": 64.2,
+      "predictions": {
+        "persistence": 37.470001220703125,
+        "daily_seasonal_persistence": 62.560001373291016,
+        "tree_lags": 59.04953027457938,
+        "tree_lags_coordinates": 57.33853622641339,
+        "dnn_attention": 55.0989990234375,
+        "gru": 53.72516632080078,
+        "bigru": 55.52153778076172,
+        "lstm": 51.82498550415039,
+        "transformer": 50.91927719116211,
+        "masked_donor_gnn": 54.97950744628906,
+        "masked_donor_gnn_no_distance": 55.87868118286133,
+        "arima_100": 49.0258783084555,
+        "sarima_daily": 53.24518890932075
+      }
+    },
+    {
+      "station_id": 2,
+      "origin_utc": "2026-11-24T12:30:00Z",
+      "target_utc": "2026-11-24T18:30:00Z",
+      "actual": 49.64,
+      "predictions": {
+        "persistence": 36.380001068115234,
+        "daily_seasonal_persistence": 52.68000030517578,
+        "tree_lags": 49.627163893912616,
+        "tree_lags_coordinates": 49.28469622840388,
+        "dnn_attention": 56.082908630371094,
+        "gru": 52.966766357421875,
+        "bigru": 54.33251190185547,
+        "lstm": 51.58567810058594,
+        "transformer": 52.36887741088867,
+        "masked_donor_gnn": 53.583595275878906,
+        "masked_donor_gnn_no_distance": 55.51915740966797,
+        "arima_100": 42.71330133200505,
+        "sarima_daily": 43.52773576846536
+      }
+    },
+    {
+      "station_id": 9,
+      "origin_utc": "2026-11-24T12:30:00Z",
+      "target_utc": "2026-11-24T18:30:00Z",
+      "actual": 226.16,
+      "predictions": {
+        "persistence": 128.47000122070312,
+        "daily_seasonal_persistence": 50.61000061035156,
+        "tree_lags": 64.38831960656293,
+        "tree_lags_coordinates": 63.743047621756894,
+        "dnn_attention": 60.14764404296875,
+        "gru": 85.15513610839844,
+        "bigru": 87.3416748046875,
+        "lstm": 83.7784423828125,
+        "transformer": 55.78667449951172,
+        "masked_donor_gnn": 76.35332489013672,
+        "masked_donor_gnn_no_distance": 84.51760864257812,
+        "arima_100": 122.34505313819875,
+        "sarima_daily": 110.14218693961641
+      }
+    },
+    {
+      "station_id": 12,
+      "origin_utc": "2026-11-24T12:30:00Z",
+      "target_utc": "2026-11-24T18:30:00Z",
+      "actual": 78.48,
+      "predictions": {
+        "persistence": 46.900001525878906,
+        "daily_seasonal_persistence": 72.30000305175781,
+        "tree_lags": 72.95985075223928,
+        "tree_lags_coordinates": 70.21713989930402,
+        "dnn_attention": 61.321529388427734,
+        "gru": 56.805179595947266,
+        "bigru": 58.09538650512695,
+        "lstm": 54.71537780761719,
+        "transformer": 60.87332534790039,
+        "masked_donor_gnn": 69.2151870727539,
+        "masked_donor_gnn_no_distance": 58.98149490356445,
+        "arima_100": 53.87176271687274,
+        "sarima_daily": 60.67240422947591
+      }
+    },
+    {
+      "station_id": 1,
+      "origin_utc": "2026-11-24T18:30:00Z",
+      "target_utc": "2026-11-25T00:30:00Z",
+      "actual": 37.58,
+      "predictions": {
+        "persistence": 64.19999694824219,
+        "daily_seasonal_persistence": 47.75,
+        "tree_lags": 49.24933288359036,
+        "tree_lags_coordinates": 48.74230896178909,
+        "dnn_attention": 54.04742431640625,
+        "gru": 63.46833419799805,
+        "bigru": 64.66984558105469,
+        "lstm": 61.38602066040039,
+        "transformer": 49.49789047241211,
+        "masked_donor_gnn": 61.69682312011719,
+        "masked_donor_gnn_no_distance": 58.49650955200195,
+        "arima_100": 62.18643119595118,
+        "sarima_daily": 55.11219880500896
+      }
+    },
+    {
+      "station_id": 2,
+      "origin_utc": "2026-11-24T18:30:00Z",
+      "target_utc": "2026-11-25T00:30:00Z",
+      "actual": 52.09,
+      "predictions": {
+        "persistence": 49.63999938964844,
+        "daily_seasonal_persistence": 60.83000183105469,
+        "tree_lags": 50.86779727535654,
+        "tree_lags_coordinates": 50.5351903237607,
+        "dnn_attention": 55.129703521728516,
+        "gru": 57.88313674926758,
+        "bigru": 59.83614730834961,
+        "lstm": 55.448692321777344,
+        "transformer": 50.94322204589844,
+        "masked_donor_gnn": 57.63453674316406,
+        "masked_donor_gnn_no_distance": 53.75566864013672,
+        "arima_100": 55.504444926333925,
+        "sarima_daily": 60.17353722649111
+      }
+    },
+    {
+      "station_id": 9,
+      "origin_utc": "2026-11-24T18:30:00Z",
+      "target_utc": "2026-11-25T00:30:00Z",
+      "actual": 165.76,
+      "predictions": {
+        "persistence": 226.16000366210938,
+        "daily_seasonal_persistence": 33.7400016784668,
+        "tree_lags": 53.314186475299586,
+        "tree_lags_coordinates": 54.78225846434776,
+        "dnn_attention": 76.22261047363281,
+        "gru": 103.00233459472656,
+        "bigru": 110.4657211303711,
+        "lstm": 94.50920104980469,
+        "transformer": 70.66033935546875,
+        "masked_donor_gnn": 100.59069061279297,
+        "masked_donor_gnn_no_distance": 105.56513977050781,
+        "arima_100": 210.43010647012233,
+        "sarima_daily": 190.1874934270379
+      }
+    },
+    {
+      "station_id": 12,
+      "origin_utc": "2026-11-24T18:30:00Z",
+      "target_utc": "2026-11-25T00:30:00Z",
+      "actual": 48.0,
+      "predictions": {
+        "persistence": 78.4800033569336,
+        "daily_seasonal_persistence": 68.4000015258789,
+        "tree_lags": 65.87245360355674,
+        "tree_lags_coordinates": 65.25909593844791,
+        "dnn_attention": 60.732303619384766,
+        "gru": 68.30174255371094,
+        "bigru": 68.91241455078125,
+        "lstm": 66.96957397460938,
+        "transformer": 59.750457763671875,
+        "masked_donor_gnn": 76.08484649658203,
+        "masked_donor_gnn_no_distance": 63.076820373535156,
+        "arima_100": 84.18939182960438,
+        "sarima_daily": 82.52571978179684
+      }
+    },
+    {
+      "station_id": 1,
+      "origin_utc": "2026-11-25T00:30:00Z",
+      "target_utc": "2026-11-25T06:30:00Z",
+      "actual": 45.14,
+      "predictions": {
+        "persistence": 37.58000183105469,
+        "daily_seasonal_persistence": 44.709999084472656,
+        "tree_lags": 43.31568727110828,
+        "tree_lags_coordinates": 46.511588452491154,
+        "dnn_attention": 53.971134185791016,
+        "gru": 53.41612243652344,
+        "bigru": 52.903236389160156,
+        "lstm": 53.013607025146484,
+        "transformer": 49.38686752319336,
+        "masked_donor_gnn": 54.91322326660156,
+        "masked_donor_gnn_no_distance": 53.85894775390625,
+        "arima_100": 49.0800369623135,
+        "sarima_daily": 45.411907547429955
+      }
+    },
+    {
+      "station_id": 2,
+      "origin_utc": "2026-11-25T00:30:00Z",
+      "target_utc": "2026-11-25T06:30:00Z",
+      "actual": 46.69,
+      "predictions": {
+        "persistence": 52.09000015258789,
+        "daily_seasonal_persistence": 54.209999084472656,
+        "tree_lags": 44.744777313113524,
+        "tree_lags_coordinates": 45.24817709722694,
+        "dnn_attention": 54.93659210205078,
+        "gru": 58.79363250732422,
+        "bigru": 57.6317024230957,
+        "lstm": 58.44934844970703,
+        "transformer": 50.68242263793945,
+        "masked_donor_gnn": 58.083560943603516,
+        "masked_donor_gnn_no_distance": 58.625709533691406,
+        "arima_100": 57.86781610326497,
+        "sarima_daily": 54.77716322059857
+      }
+    },
+    {
+      "station_id": 9,
+      "origin_utc": "2026-11-25T00:30:00Z",
+      "target_utc": "2026-11-25T06:30:00Z",
+      "actual": 72.23,
+      "predictions": {
+        "persistence": 165.75999450683594,
+        "daily_seasonal_persistence": 34.13999938964844,
+        "tree_lags": 51.968814548321866,
+        "tree_lags_coordinates": 52.26325176010672,
+        "dnn_attention": 89.10340881347656,
+        "gru": 88.55020904541016,
+        "bigru": 86.28389739990234,
+        "lstm": 85.05503845214844,
+        "transformer": 84.70802307128906,
+        "masked_donor_gnn": 85.39952850341797,
+        "masked_donor_gnn_no_distance": 93.16852569580078,
+        "arima_100": 155.96867519518955,
+        "sarima_daily": 148.0497966068057
+      }
+    },
+    {
+      "station_id": 12,
+      "origin_utc": "2026-11-25T00:30:00Z",
+      "target_utc": "2026-11-25T06:30:00Z",
+      "actual": 39.85,
+      "predictions": {
+        "persistence": 48.0,
+        "daily_seasonal_persistence": 65.75,
+        "tree_lags": 61.4111534084261,
+        "tree_lags_coordinates": 61.49719458288324,
+        "dnn_attention": 60.460166931152344,
+        "gru": 57.13010787963867,
+        "bigru": 54.80825424194336,
+        "lstm": 57.250640869140625,
+        "transformer": 59.22416687011719,
+        "masked_donor_gnn": 69.07073211669922,
+        "masked_donor_gnn_no_distance": 57.286354064941406,
+        "arima_100": 54.927791596670225,
+        "sarima_daily": 54.024347719308096
+      }
+    },
+    {
+      "station_id": 2,
+      "origin_utc": "2026-11-25T06:30:00Z",
+      "target_utc": "2026-11-25T12:30:00Z",
+      "actual": 39.56,
+      "predictions": {
+        "persistence": 46.689998626708984,
+        "daily_seasonal_persistence": 36.380001068115234,
+        "tree_lags": 39.658097421917354,
+        "tree_lags_coordinates": 39.734336320563955,
+        "dnn_attention": 54.04246520996094,
+        "gru": 56.7352180480957,
+        "bigru": 57.351661682128906,
+        "lstm": 55.31766128540039,
+        "transformer": 49.53412628173828,
+        "masked_donor_gnn": 55.029483795166016,
+        "masked_donor_gnn_no_distance": 60.74664306640625,
+        "arima_100": 52.65875310104959,
+        "sarima_daily": 43.447006160824
+      }
+    },
+    {
+      "station_id": 9,
+      "origin_utc": "2026-11-25T06:30:00Z",
+      "target_utc": "2026-11-25T12:30:00Z",
+      "actual": 62.77,
+      "predictions": {
+        "persistence": 72.2300033569336,
+        "daily_seasonal_persistence": 128.47000122070312,
+        "tree_lags": 97.06706712252162,
+        "tree_lags_coordinates": 95.91951818873744,
+        "dnn_attention": 92.5512924194336,
+        "gru": 61.48539733886719,
+        "bigru": 52.72386169433594,
+        "lstm": 65.383056640625,
+        "transformer": 94.80913543701172,
+        "masked_donor_gnn": 61.796714782714844,
+        "masked_donor_gnn_no_distance": 69.0400619506836,
+        "arima_100": 71.63460785836067,
+        "sarima_daily": 126.37074724047181
+      }
+    },
+    {
+      "station_id": 12,
+      "origin_utc": "2026-11-25T06:30:00Z",
+      "target_utc": "2026-11-25T12:30:00Z",
+      "actual": 38.6,
+      "predictions": {
+        "persistence": 39.849998474121094,
+        "daily_seasonal_persistence": 46.900001525878906,
+        "tree_lags": 44.472914019684,
+        "tree_lags_coordinates": 42.784409490868605,
+        "dnn_attention": 57.819766998291016,
+        "gru": 54.9652099609375,
+        "bigru": 54.464149475097656,
+        "lstm": 54.24885559082031,
+        "transformer": 54.86117172241211,
+        "masked_donor_gnn": 67.70574188232422,
+        "masked_donor_gnn_no_distance": 58.49721908569336,
+        "arima_100": 47.10357762362516,
+        "sarima_daily": 39.88031705811685
+      }
+    },
+    {
+      "station_id": 2,
+      "origin_utc": "2026-11-25T12:30:00Z",
+      "target_utc": "2026-11-25T18:30:00Z",
+      "actual": 49.8,
+      "predictions": {
+        "persistence": 39.560001373291016,
+        "daily_seasonal_persistence": 49.63999938964844,
+        "tree_lags": 48.75403920525143,
+        "tree_lags_coordinates": 50.451582447793704,
+        "dnn_attention": 54.45451736450195,
+        "gru": 54.34292984008789,
+        "bigru": 54.99327850341797,
+        "lstm": 53.200496673583984,
+        "transformer": 50.10523986816406,
+        "masked_donor_gnn": 53.17863845825195,
+        "masked_donor_gnn_no_distance": 59.48095703125,
+        "arima_100": 45.78086065553188,
+        "sarima_daily": 52.956447592721204
+      }
+    },
+    {
+      "station_id": 9,
+      "origin_utc": "2026-11-25T12:30:00Z",
+      "target_utc": "2026-11-25T18:30:00Z",
+      "actual": 110.96,
+      "predictions": {
+        "persistence": 62.77000045776367,
+        "daily_seasonal_persistence": 226.16000366210938,
+        "tree_lags": 87.36287633951014,
+        "tree_lags_coordinates": 87.28840999573568,
+        "dnn_attention": 91.84891510009766,
+        "gru": 61.252628326416016,
+        "bigru": 60.1143913269043,
+        "lstm": 60.428794860839844,
+        "transformer": 93.87094116210938,
+        "masked_donor_gnn": 59.5827522277832,
+        "masked_donor_gnn_no_distance": 67.0712890625,
+        "arima_100": 63.10472143682317,
+        "sarima_daily": 129.29051657002734
+      }
+    },
+    {
+      "station_id": 12,
+      "origin_utc": "2026-11-25T12:30:00Z",
+      "target_utc": "2026-11-25T18:30:00Z",
+      "actual": 69.7,
+      "predictions": {
+        "persistence": 38.599998474121094,
+        "daily_seasonal_persistence": 78.4800033569336,
+        "tree_lags": 74.99713937494842,
+        "tree_lags_coordinates": 76.91240215988456,
+        "dnn_attention": 57.750755310058594,
+        "gru": 54.57298278808594,
+        "bigru": 54.8133544921875,
+        "lstm": 53.48371505737305,
+        "transformer": 54.74524688720703,
+        "masked_donor_gnn": 67.39678955078125,
+        "masked_donor_gnn_no_distance": 59.16458511352539,
+        "arima_100": 45.90354480567347,
+        "sarima_daily": 58.110987680369725
+      }
+    },
+    {
+      "station_id": 2,
+      "origin_utc": "2026-11-25T18:30:00Z",
+      "target_utc": "2026-11-26T00:30:00Z",
+      "actual": 67.72,
+      "predictions": {
+        "persistence": 49.79999923706055,
+        "daily_seasonal_persistence": 52.09000015258789,
+        "tree_lags": 50.82633721933802,
+        "tree_lags_coordinates": 50.40105671657675,
+        "dnn_attention": 54.783409118652344,
+        "gru": 58.14814758300781,
+        "bigru": 59.32503890991211,
+        "lstm": 56.22412872314453,
+        "transformer": 50.54808044433594,
+        "masked_donor_gnn": 56.60124969482422,
+        "masked_donor_gnn_no_distance": 55.13649368286133,
+        "arima_100": 55.658787533806965,
+        "sarima_daily": 57.1089168943209
+      }
+    },
+    {
+      "station_id": 9,
+      "origin_utc": "2026-11-25T18:30:00Z",
+      "target_utc": "2026-11-26T00:30:00Z",
+      "actual": 158.98,
+      "predictions": {
+        "persistence": 110.95999908447266,
+        "daily_seasonal_persistence": 165.75999450683594,
+        "tree_lags": 105.41202689224119,
+        "tree_lags_coordinates": 106.43287189883162,
+        "dnn_attention": 86.12503051757812,
+        "gru": 78.47828674316406,
+        "bigru": 78.66264343261719,
+        "lstm": 78.10748291015625,
+        "transformer": 89.24687194824219,
+        "masked_donor_gnn": 70.97595977783203,
+        "masked_donor_gnn_no_distance": 76.15260314941406,
+        "arima_100": 106.5566481444227,
+        "sarima_daily": 82.600693687427
+      }
+    },
+    {
+      "station_id": 12,
+      "origin_utc": "2026-11-25T18:30:00Z",
+      "target_utc": "2026-11-26T00:30:00Z",
+      "actual": 70.9,
+      "predictions": {
+        "persistence": 69.69999694824219,
+        "daily_seasonal_persistence": 48.0,
+        "tree_lags": 52.6050053003683,
+        "tree_lags_coordinates": 53.149577456033626,
+        "dnn_attention": 57.689937591552734,
+        "gru": 65.12159729003906,
+        "bigru": 64.79534912109375,
+        "lstm": 64.42440795898438,
+        "transformer": 54.672462463378906,
+        "masked_donor_gnn": 75.91317749023438,
+        "masked_donor_gnn_no_distance": 62.220787048339844,
+        "arima_100": 75.76036131631167,
+        "sarima_daily": 63.8874679545992
+      }
+    },
+    {
+      "station_id": 2,
+      "origin_utc": "2026-11-26T00:30:00Z",
+      "target_utc": "2026-11-26T06:30:00Z",
+      "actual": 55.56,
+      "predictions": {
+        "persistence": 67.72000122070312,
+        "daily_seasonal_persistence": 46.689998626708984,
+        "tree_lags": 48.47087242945773,
+        "tree_lags_coordinates": 47.9771163048673,
+        "dnn_attention": 54.94740295410156,
+        "gru": 64.4154052734375,
+        "bigru": 64.39028930664062,
+        "lstm": 63.31255340576172,
+        "transformer": 50.765838623046875,
+        "masked_donor_gnn": 62.41130828857422,
+        "masked_donor_gnn_no_distance": 57.56615447998047,
+        "arima_100": 72.94515957078842,
+        "sarima_daily": 69.5062584751805
+      }
+    },
+    {
+      "station_id": 9,
+      "origin_utc": "2026-11-26T00:30:00Z",
+      "target_utc": "2026-11-26T06:30:00Z",
+      "actual": 76.42,
+      "predictions": {
+        "persistence": 158.97999572753906,
+        "daily_seasonal_persistence": 72.2300033569336,
+        "tree_lags": 102.67067301822063,
+        "tree_lags_coordinates": 103.93138137578697,
+        "dnn_attention": 81.66011047363281,
+        "gru": 87.98095703125,
+        "bigru": 85.25497436523438,
+        "lstm": 88.59060668945312,
+        "transformer": 86.64389038085938,
+        "masked_donor_gnn": 82.98977661132812,
+        "masked_donor_gnn_no_distance": 86.94371032714844,
+        "arima_100": 149.85528936664576,
+        "sarima_daily": 97.29972556645697
+      }
+    },
+    {
+      "station_id": 12,
+      "origin_utc": "2026-11-26T00:30:00Z",
+      "target_utc": "2026-11-26T06:30:00Z",
+      "actual": 68.6,
+      "predictions": {
+        "persistence": 70.9000015258789,
+        "daily_seasonal_persistence": 39.849998474121094,
+        "tree_lags": 55.26467380983794,
+        "tree_lags_coordinates": 57.66475459822963,
+        "dnn_attention": 58.41782760620117,
+        "gru": 65.20064544677734,
+        "bigru": 63.656917572021484,
+        "lstm": 65.06591033935547,
+        "transformer": 55.811588287353516,
+        "masked_donor_gnn": 75.4431381225586,
+        "masked_donor_gnn_no_distance": 58.68320083618164,
+        "arima_100": 76.9123928215453,
+        "sarima_daily": 73.17664474441969
+      }
+    },
+    {
+      "station_id": 2,
+      "origin_utc": "2026-11-26T06:30:00Z",
+      "target_utc": "2026-11-26T12:30:00Z",
+      "actual": 45.41,
+      "predictions": {
+        "persistence": 55.560001373291016,
+        "daily_seasonal_persistence": 39.560001373291016,
+        "tree_lags": 44.94234657051153,
+        "tree_lags_coordinates": 47.818137635438994,
+        "dnn_attention": 57.33263397216797,
+        "gru": 58.37201690673828,
+        "bigru": 58.053016662597656,
+        "lstm": 58.16241455078125,
+        "transformer": 53.88758850097656,
+        "masked_donor_gnn": 57.287147521972656,
+        "masked_donor_gnn_no_distance": 60.783607482910156,
+        "arima_100": 61.2151214028367,
+        "sarima_daily": 57.117866057391964
+      }
+    },
+    {
+      "station_id": 9,
+      "origin_utc": "2026-11-26T06:30:00Z",
+      "target_utc": "2026-11-26T12:30:00Z",
+      "actual": 43.98,
+      "predictions": {
+        "persistence": 76.41999816894531,
+        "daily_seasonal_persistence": 62.77000045776367,
+        "tree_lags": 60.582319408425555,
+        "tree_lags_coordinates": 59.0777635419873,
+        "dnn_attention": 80.88902282714844,
+        "gru": 62.38762283325195,
+        "bigru": 57.520145416259766,
+        "lstm": 63.4794921875,
+        "transformer": 85.40253448486328,
+        "masked_donor_gnn": 62.70975112915039,
+        "masked_donor_gnn_no_distance": 67.51406860351562,
+        "arima_100": 75.41264423322768,
+        "sarima_daily": 70.04225273164339
+      }
+    },
+    {
+      "station_id": 12,
+      "origin_utc": "2026-11-26T06:30:00Z",
+      "target_utc": "2026-11-26T12:30:00Z",
+      "actual": 43.43,
+      "predictions": {
+        "persistence": 68.5999984741211,
+        "daily_seasonal_persistence": 38.599998474121094,
+        "tree_lags": 54.77858064346242,
+        "tree_lags_coordinates": 54.72793424854781,
+        "dnn_attention": 62.224220275878906,
+        "gru": 64.61083221435547,
+        "bigru": 60.97150421142578,
+        "lstm": 65.75261688232422,
+        "transformer": 62.17301559448242,
+        "masked_donor_gnn": 74.96923065185547,
+        "masked_donor_gnn_no_distance": 65.00907897949219,
+        "arima_100": 74.70433243651418,
+        "sarima_daily": 73.539077310834
+      }
+    },
+    {
+      "station_id": 2,
+      "origin_utc": "2026-11-26T12:30:00Z",
+      "target_utc": "2026-11-26T18:30:00Z",
+      "actual": 51.47,
+      "predictions": {
+        "persistence": 45.40999984741211,
+        "daily_seasonal_persistence": 49.79999923706055,
+        "tree_lags": 49.86613055439194,
+        "tree_lags_coordinates": 49.66762174050778,
+        "dnn_attention": 58.55551528930664,
+        "gru": 55.13850402832031,
+        "bigru": 54.72239303588867,
+        "lstm": 54.01485824584961,
+        "transformer": 55.59767532348633,
+        "masked_donor_gnn": 54.638980865478516,
+        "masked_donor_gnn_no_distance": 62.044837951660156,
+        "arima_100": 51.424012241265196,
+        "sarima_daily": 56.854766369228265
+      }
+    },
+    {
+      "station_id": 12,
+      "origin_utc": "2026-11-26T12:30:00Z",
+      "target_utc": "2026-11-26T18:30:00Z",
+      "actual": 66.0,
+      "predictions": {
+        "persistence": 43.43000030517578,
+        "daily_seasonal_persistence": 69.69999694824219,
+        "tree_lags": 72.3187612122167,
+        "tree_lags_coordinates": 72.21574217879093,
+        "dnn_attention": 63.38490676879883,
+        "gru": 55.388221740722656,
+        "bigru": 54.54693603515625,
+        "lstm": 54.792083740234375,
+        "transformer": 64.63290405273438,
+        "masked_donor_gnn": 69.51244354248047,
+        "masked_donor_gnn_no_distance": 61.32821273803711,
+        "arima_100": 50.54047161423883,
+        "sarima_daily": 62.33683785681044
+      }
+    },
+    {
+      "station_id": 2,
+      "origin_utc": "2026-11-26T18:30:00Z",
+      "target_utc": "2026-11-27T00:30:00Z",
+      "actual": 57.57,
+      "predictions": {
+        "persistence": 51.470001220703125,
+        "daily_seasonal_persistence": 67.72000122070312,
+        "tree_lags": 71.52059843573498,
+        "tree_lags_coordinates": 70.4570342375654,
+        "dnn_attention": 58.73448944091797,
+        "gru": 58.42283630371094,
+        "bigru": 59.46515655517578,
+        "lstm": 56.49554443359375,
+        "transformer": 55.927085876464844,
+        "masked_donor_gnn": 56.41372299194336,
+        "masked_donor_gnn_no_distance": 62.11454772949219,
+        "arima_100": 57.26973849930691,
+        "sarima_daily": 67.03337282047154
+      }
+    },
+    {
+      "station_id": 12,
+      "origin_utc": "2026-11-26T18:30:00Z",
+      "target_utc": "2026-11-27T00:30:00Z",
+      "actual": 17.13,
+      "predictions": {
+        "persistence": 66.0,
+        "daily_seasonal_persistence": 70.9000015258789,
+        "tree_lags": 73.49624649722962,
+        "tree_lags_coordinates": 72.04340539116203,
+        "dnn_attention": 63.33965301513672,
+        "gru": 63.89888381958008,
+        "bigru": 63.25244140625,
+        "lstm": 63.171775817871094,
+        "transformer": 64.57620239257812,
+        "masked_donor_gnn": 74.3243637084961,
+        "masked_donor_gnn_no_distance": 66.83786010742188,
+        "arima_100": 72.20826417517463,
+        "sarima_daily": 72.63676168452837
+      }
+    },
+    {
+      "station_id": 1,
+      "origin_utc": "2026-11-27T00:30:00Z",
+      "target_utc": "2026-11-27T06:30:00Z",
+      "actual": 49.14,
+      "predictions": {
+        "persistence": 49.529998779296875,
+        "daily_seasonal_persistence": 48.27000045776367,
+        "tree_lags": 54.867091720930915,
+        "tree_lags_coordinates": 54.10447448427747,
+        "dnn_attention": 59.28913116455078,
+        "gru": 57.83882141113281,
+        "bigru": 57.00878143310547,
+        "lstm": 57.2324333190918,
+        "transformer": 56.594200134277344,
+        "masked_donor_gnn": 57.16883087158203,
+        "masked_donor_gnn_no_distance": 64.48150634765625,
+        "arima_100": 54.963636176887896,
+        "sarima_daily": 47.77209626702715
+      }
+    },
+    {
+      "station_id": 2,
+      "origin_utc": "2026-11-27T00:30:00Z",
+      "target_utc": "2026-11-27T06:30:00Z",
+      "actual": 60.25,
+      "predictions": {
+        "persistence": 57.56999969482422,
+        "daily_seasonal_persistence": 55.560001373291016,
+        "tree_lags": 60.09312055118671,
+        "tree_lags_coordinates": 57.39923133740224,
+        "dnn_attention": 58.61969757080078,
+        "gru": 60.71300506591797,
+        "bigru": 59.86909103393555,
+        "lstm": 60.10023880004883,
+        "transformer": 55.68860626220703,
+        "masked_donor_gnn": 59.25400161743164,
+        "masked_donor_gnn_no_distance": 67.36627960205078,
+        "arima_100": 63.154050409216865,
+        "sarima_daily": 57.1234938687908
+      }
+    },
+    {
+      "station_id": 1,
+      "origin_utc": "2026-11-27T06:30:00Z",
+      "target_utc": "2026-11-27T12:30:00Z",
+      "actual": 43.82,
+      "predictions": {
+        "persistence": 49.13999938964844,
+        "daily_seasonal_persistence": null,
+        "tree_lags": 65.18915870865702,
+        "tree_lags_coordinates": 63.01895378206959,
+        "dnn_attention": 59.54590606689453,
+        "gru": 57.768226623535156,
+        "bigru": 55.31203842163086,
+        "lstm": 58.14728546142578,
+        "transformer": 56.95978546142578,
+        "masked_donor_gnn": 57.074607849121094,
+        "masked_donor_gnn_no_distance": 65.3426742553711,
+        "arima_100": 54.771619131391326,
+        "sarima_daily": 50.85025108564976
+      }
+    },
+    {
+      "station_id": 2,
+      "origin_utc": "2026-11-27T06:30:00Z",
+      "target_utc": "2026-11-27T12:30:00Z",
+      "actual": 41.55,
+      "predictions": {
+        "persistence": 60.25,
+        "daily_seasonal_persistence": 45.40999984741211,
+        "tree_lags": 54.085774412314926,
+        "tree_lags_coordinates": 53.770521405376975,
+        "dnn_attention": 57.935455322265625,
+        "gru": 61.630550384521484,
+        "bigru": 61.00408935546875,
+        "lstm": 60.78834915161133,
+        "transformer": 54.92974853515625,
+        "masked_donor_gnn": 59.94623947143555,
+        "masked_donor_gnn_no_distance": 69.32355499267578,
+        "arima_100": 65.73928908439044,
+        "sarima_daily": 60.181380278224196
+      }
+    }
+  ],
+  "limits": [
+    "Small retrospective November experiment; the period has been examined previously.",
+    "PM2.5 and a six-hour horizon only, four stations, coarse six-hourly origins; not an all-pollutant or all-season validation.",
+    "No live traffic, active construction inventory or verified burning emissions were available; they were not invented.",
+    "Coordinates and distance ablations test predictive association, not a causal pollution mechanism.",
+    "Independent spatial holdout and prospective evaluation are still required before promoting experimental models."
+  ]
+}

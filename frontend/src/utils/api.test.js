@@ -1,7 +1,20 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {fetchLiveStations,fetchSensorSites,fetchHotspots,fetchWasteBurning} from './api.js';
+import {fetchLiveStations,fetchSensorSites,fetchHotspots,fetchWasteBurning,interpolate,forecastCoordinate} from './api.js';
 import {subIndex} from './aqi.js';
+
+test('map clicks request current estimates before loading the full point forecast', async()=>{
+ const original=globalThis.fetch, requests=[];
+ globalThis.fetch=async url=>{requests.push(String(url));return {ok:true,json:async()=>({current_aqi:{aqi:100},current_pollutants:{},evidence:{},forecast:[]})};};
+ try{
+  await interpolate(19.12345,72.87654);
+  assert.equal(requests.length,1);
+  assert.match(requests[0],/include_forecast=false$/);
+  await forecastCoordinate(19.12345,72.87654);
+  assert.equal(requests.length,2);
+  assert.match(requests[1],/include_forecast=true$/);
+ }finally{globalThis.fetch=original;}
+});
 
 test('original UI adapter keeps distinct operators and stations without AQI',async()=>{
   const original=globalThis.fetch;
@@ -76,4 +89,13 @@ test('a busy API falls back to saved records with original dates and ages recalc
   return {ok:true,json:async()=>({stations:[{id:18,name:'Deonar',aqi:{aqi:123},display_aqi:{value:123,kind:'current',as_of_utc:time},current_pollutants:{}}]})};
  };
  try{const [station]=await fetchLiveStations();assert.equal(station.aqi,123);assert.equal(station.updated_at,time);assert.equal(station.is_current_aqi,false);assert.equal(station.display_aqi.kind,'historical');assert.ok(station.display_aqi.age_hours>3);}finally{globalThis.fetch=original;}
+});
+
+test('even a recent saved copy is not labelled as a current live station response',async()=>{
+ const original=globalThis.fetch,time=new Date(Date.now()-1800000).toISOString();
+ globalThis.fetch=async url=>{
+  if(String(url).includes('/api/v2/'))throw Error('Disconnected');
+  return {ok:true,json:async()=>({stations:[{id:1,name:'Kurla',aqi:{aqi:0},display_aqi:{value:0,kind:'current',as_of_utc:time},current_pollutants:{}}]})};
+ };
+ try{const [station]=await fetchLiveStations();assert.equal(station.aqi,0);assert.equal(station.updated_at,time);assert.equal(station.is_current_aqi,false);assert.equal(station.display_aqi.label,'Saved station record');}finally{globalThis.fetch=original;}
 });

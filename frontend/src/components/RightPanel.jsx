@@ -7,12 +7,10 @@
  * On error: "Explanation is unavailable right now" + Retry button.
  */
 import React, { useState, useEffect, useRef } from 'react';
-import { getCategory } from '../utils/aqi';
 import { describeAirMass } from '../utils/airMass';
 import './RightPanel.css';
 import './StationDetail.css';
 
-import PollutantBars from './PollutantsBars';
 import ProviderReadings from './ProviderReadings';
 import {StationBulletin, RecordedHistory} from './StationBulletin';
 import {aqiDisplay, forecastNotice, retainedHistory, recordedSeries} from '../utils/availability';
@@ -72,7 +70,6 @@ export default function RightPanel({
   onRetry,
   forecast,
   forecastLoading,
-  forecastOffset,
   analysis,
   referenceAqi,
 }) {
@@ -98,7 +95,6 @@ export default function RightPanel({
 
   const aqi = selectedContext?.aqi ?? null;
   const airPath = describeAirMass(attribution?.air_mass);
-  const cat = getCategory(aqi);
   const name = selectedContext?.name ?? null;
   const reference=analysis?.display_reference;
   const record=selectedStation?aqiDisplay(selectedStation):reference?{
@@ -134,10 +130,6 @@ export default function RightPanel({
       {/* Header */}
       <div className="rp-head">
         <div className="rp-head__main">
-          <span className="rp-aqi-chip" style={{ '--aqi': cat.color }}>
-            <b>{aqi ?? '—'}</b>
-            <small>{aqi == null ? (selectedStation ? 'Record pending' : 'Pending') : cat.label}</small>
-          </span>
           <div className="rp-head__text">
             <h2 className="rp-title">
               {record?.kind==='reference'?'Area reference':reference?'Nearby station reference':!selectedStation?'Estimated air quality':record?.kind==='historical'?'Recorded air quality':'Calculated station air quality'}
@@ -157,17 +149,19 @@ export default function RightPanel({
             aqi={aqi}
             asOf={record?.as_of_utc ?? analysis?.current_aqi?.issue_time_utc}
             estimated={!selectedStation && !reference}
+            recordedOnly={record?.kind==='historical'}
             forecast={forecast}
             history={snapshotHistory}
             analysis={analysis}
             pollutants={snapshotPollutants}
+            pollutantWindows={selectedStation?.aqi_record?.pollutants ?? analysis?.current_aqi?.pollutants}
             wind={attribution?.wind}
             fires={attribution?.fires}
             loadingForecast={forecastLoading}
           />
         )}
-        <section className="rp-tech" aria-labelledby="rp-tech-title">
-          <h2 id="rp-tech-title" className="rp-tech__title"><span aria-hidden="true">🔬</span> Technical details and data sources</h2>
+        <details className="rp-tech">
+          <summary className="rp-tech__title">Reading details</summary>
         {selectedStation && <StationBulletin station={selectedStation} referenceAqi={referenceAqi}/>}
         {!selectedStation&&record&&<StationBulletin station={{name,display_aqi:record}}/>}
         {!selectedStation&&reference&&analysis?.history&&<RecordedHistory history={analysis.history} notice={`Recorded observations at ${reference.reference_station.name}; not measurements at the clicked location.`}/>}
@@ -297,9 +291,8 @@ export default function RightPanel({
             )}
           </>
         )}
-        </section>
+        </details>
       </div>
     </aside>
   );
 }
-    

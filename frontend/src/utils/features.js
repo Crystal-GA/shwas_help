@@ -1,25 +1,18 @@
 /** API client + small pure helpers for the new pages (best time, alerts, compare, data, desk). */
-import {API_BASE} from './coreApi.js';
+import {API_BASE, requestJson, modelRequest} from './coreApi.js';
 
 const BASE = `${API_BASE}/api/v2`;
 
 export async function api(path, {method = 'GET', json, form, headers = {}, signal} = {}) {
-  const opts = {method, headers: {...headers}, signal: signal ? AbortSignal.any([signal, AbortSignal.timeout(90000)]) : AbortSignal.timeout(90000)};
+  const opts = {method, headers: {...headers}, signal};
   if (json !== undefined) { opts.body = JSON.stringify(json); opts.headers['Content-Type'] = 'application/json'; }
   if (form) opts.body = form;
-  let res;
-  try { res = await fetch(`${BASE}${path}`, opts); }
+  try { return await (path.startsWith('/best-time')?modelRequest:requestJson)(`${BASE}${path}`, opts, path.startsWith('/best-time') ? 60000 : 30000); }
   catch (e) {
-    if (e.name === 'AbortError') throw e;
+    if (e.name === 'AbortError' || e.status) throw e;
+    if (e.name === 'TimeoutError') throw new Error('The server took too long. Please try again shortly.');
     throw new Error('We could not reach the server. Check your connection and try again.');
   }
-  const data = await res.json().catch(() => ({}));
-  if (!res.ok) {
-    const d = data.detail;
-    const text = typeof d === 'string' ? d : Array.isArray(d) ? (d[0]?.msg ?? 'Please check what you entered.') : `Something went wrong (${res.status}).`;
-    const err = new Error(text); err.status = res.status; throw err;
-  }
-  return data;
 }
 
 export const getDirectory = signal => api('/directory/wards', {signal}).then(d => d.wards);
@@ -78,23 +71,24 @@ export function fmtAge(hours) {
 
 // ── best time ──
 export const VERDICTS = {
-  great: {word: 'Great', color: '#3E9C78', hint: 'Lovely air'},
-  fine: {word: 'Fine', color: '#8FA93A', hint: 'Perfectly good'},
+  great: {word: 'Good window', color: '#3E9C78', hint: 'Lower forecast pollution'},
+  fine: {word: 'Suitable', color: '#8FA93A', hint: 'Keep the activity comfortable'},
   easy: {word: 'Go easy', color: '#D9A21F', hint: 'Keep it short or gentle'},
-  skip: {word: 'Skip it', color: '#C4483F', hint: 'Better indoors today'},
-  unknown: {word: 'Not sure', color: '#87958F', hint: 'Not enough forecast yet'},
+  skip: {word: 'Better indoors', color: '#C4483F', hint: 'Limit strenuous outdoor activity'},
+  unknown: {word: 'Updating', color: '#87958F', hint: 'Waiting for a qualified forecast'},
 };
 
 /** Headline split in three so the middle can be set in italics with a brush underline. */
 export function headline(activity) {
   const label = activity?.label?.toLowerCase() ?? 'go out';
-  if (!activity || activity.verdict === 'unknown' || !activity.best) return {before: 'We are still ', em: 'reading the sky', after: '.'};
+  if (!activity || activity.verdict === 'unknown' || !activity.best) return {before: 'Your local ', em: 'outlook is updating', after: '.'};
   const when = windowText(activity.best.start_utc, activity.best.end_utc);
   const day = dayWord(activity.best.start_utc);
   const at = day && day !== 'today' ? `${when} ${day}` : when;
-  if (activity.verdict === 'great' || activity.verdict === 'fine') return {before: `For a ${label}, head out at `, em: at, after: ', when the air is calmest.'};
-  if (activity.verdict === 'easy') return {before: `Go gently today. The calmest hour for a ${label} is `, em: at, after: '.'};
-  return {before: `Today the air is heavy for an outdoor ${label}. If you must, try `, em: at, after: '.'};
+  const phrase=label==='walk'?'a walk':label==='exercise'?'outdoor exercise':label;
+  if (activity.verdict === 'great' || activity.verdict === 'fine') return {before: `For ${phrase}, try `, em: at, after: '. It has the lowest available forecast.'};
+  if (activity.verdict === 'easy') return {before: `Keep ${phrase} short and easy. A better hour is `, em: at, after: '.'};
+  return {before: `Choose an indoor option for ${label}. The lowest outdoor forecast is `, em: at, after: '.'};
 }
 
 /** Smooth line through points that never overshoots (monotone cubic). */
@@ -123,7 +117,12 @@ export function smoothPath(pts) {
 // ── compare ──
 export function changeSentence(summary, days) {
   const span = days === 7 ? 'week' : days === 14 ? 'fortnight' : 'month';
-  if (!summary || summary.change_pct == null) return {big: null, text: `We do not have enough matching days from last year to compare this ${span}.`};
+  if (!summary || summary.change_pct == null) return {
+    big: summary?.mean != null ? `AQI ${summary.mean}` : 'Latest recorded trend',
+    text: summary?.mean != null
+      ? `Average over ${summary.days_with_data} reporting ${summary.days_with_data === 1 ? 'day' : 'days'} this ${span}.`
+      : 'Choose another ward or time span to explore its recorded readings.',
+  };
   const pct = Math.abs(summary.change_pct);
   if (pct < 3) return {big: 'about the same', text: `as the same ${span} last year.`};
   return {big: `${Math.round(pct)}% ${summary.change_pct < 0 ? 'cleaner' : 'higher'}`, text: `than the same ${span} last year.`};

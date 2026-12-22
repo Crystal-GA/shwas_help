@@ -1,8 +1,242 @@
 {
-  "worker_pid": 21764,
+  "worker_pid": 22320,
   "watch_mode": false,
+  "completed_at_utc": "2026-12-20T19:03:17.969404Z",
   "primary_source": "openaq",
-  "phase": "collecting",
-  "started_at_utc": "2026-12-19T15:16:00.944191Z",
-  "last_completed_at_utc": null
+  "phase": "completed",
+  "native_hourly_collection": {
+    "requested_stations": 22,
+    "requested_feeds": 170,
+    "new_hours": 0,
+    "unchanged_hours": 10048,
+    "successful_feeds": 169,
+    "catchup_pending": 0,
+    "failed_feeds": 1,
+    "failures": [
+      {
+        "sensor_id": 12235921,
+        "error": "ValueError"
+      }
+    ]
+  },
+  "provider_latest_collection": {
+    "stations": [
+      {
+        "station_id": 1,
+        "station": "Kurla, Mumbai - MPCB",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 2,
+        "station": "Bandra Kurla Complex, Mumbai - MPCB",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 3,
+        "station": "Colaba, Mumbai - MPCB",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 6,
+        "station": "Powai, Mumbai - MPCB",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 7,
+        "station": "Siddharth Nagar-Worli, Mumbai - IITM",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 8,
+        "status": "metadata_not_verified"
+      },
+      {
+        "station_id": 9,
+        "station": "Sion, Mumbai - MPCB",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 11,
+        "station": "Borivali East, Mumbai - IITM",
+        "status": "stored",
+        "readings": 11,
+        "rejected": 0
+      },
+      {
+        "station_id": 12,
+        "station": "Malad West, Mumbai - IITM",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 13,
+        "station": "Chakala-Andheri East, Mumbai - IITM",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 14,
+        "station": "Khindipada-Bhandup West, Mumbai - IITM",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 15,
+        "station": "Mulund West, Mumbai - MPCB",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 17,
+        "station": "Worli, Mumbai - MPCB",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 18,
+        "station": "Deonar, Mumbai - IITM",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 26,
+        "station": "Mindspace-Malad West, Mumbai - MPCB",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 27,
+        "station": "Chembur, Mumbai - MPCB",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 30,
+        "station": "Kherwadi_Bandra East, Mumbai - MPCB",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 31,
+        "station": "Byculla, Mumbai - BMC",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 32,
+        "station": "Shivaji Nagar, Mumbai - BMC",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 33,
+        "station": "Kandivali West, Mumbai - BMC",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 34,
+        "station": "Sewri, Mumbai - BMC",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      },
+      {
+        "station_id": 35,
+        "station": "Ghatkopar, Mumbai - BMC",
+        "status": "stored",
+        "readings": 12,
+        "rejected": 0
+      }
+    ],
+    "mapped_stations": 22,
+    "unresolved_live_mappings": [
+      {
+        "station_id": 37,
+        "name": "Bandra, Mumbai - MPCB"
+      },
+      {
+        "station_id": 36,
+        "name": "Bandra Kurla Complex, Mumbai - IITM"
+      },
+      {
+        "station_id": 38,
+        "name": "Mazgaon, Mumbai - IITM"
+      },
+      {
+        "station_id": 39,
+        "name": "Navy Nagar-Colaba, Mumbai - IITM"
+      }
+    ],
+    "policy": "Latest snapshots are display evidence, not complete hourly truth. Location freshness does not imply every pollutant is current. Unresolved stations are not silently linked by neighbourhood or guessed coordinates."
+  },
+  "weather_collection": [
+    {
+      "initialization": "2026-12-20 00:00:00",
+      "run_id": 40,
+      "status": "already_received"
+    },
+    {
+      "initialization": "2026-12-20 06:00:00",
+      "run_id": 41,
+      "status": "already_received"
+    },
+    {
+      "initialization": "2026-12-20 12:00:00",
+      "run_id": 42,
+      "status": "already_received"
+    },
+    {
+      "initialization": "2026-12-20 18:00:00",
+      "status": "unavailable",
+      "error": "weather_model_run_unavailable"
+    }
+  ],
+  "cpcb": {
+    "status": "request_failed",
+    "error_type": "TimeoutError"
+  },
+  "verified_quarter_collection": {
+    "inserted_quarters": 441,
+    "unchanged_quarters": 14865,
+    "failed_feeds": 0,
+    "live_policy_id": 4103,
+    "hourly_rows": 4599
+  },
+  "live_reconciliation": {
+    "stations": 22,
+    "totals": {
+      "expected_hours": 16320,
+      "recorded_hours": 13568,
+      "missing_hours": 2752,
+      "null_value_hours": 0,
+      "native_strict_hours": 10753,
+      "unresolved_mass_hours": 1816
+    }
+  },
+  "next_poll_minutes": null
 }

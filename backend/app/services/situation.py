@@ -369,8 +369,9 @@ class SituationMonitor:
         self.error = None
         self.last_checked = None
 
-    def start(self):
-        initialize()
+    def start(self, initialize_schema=True):
+        if initialize_schema:
+            initialize()
         if self.thread and self.thread.is_alive():
             return
         self.thread = threading.Thread(

@@ -1,10 +1,13 @@
 """Run: python -m uvicorn app.main:app --host 127.0.0.1 --port 8001"""
 
-import json, logging, os, asyncio
+import json, logging, os, asyncio, threading, time, copy
+from contextlib import suppress
 from contextlib import asynccontextmanager
 from pathlib import Path
 from fastapi import FastAPI, HTTPException, Query, Response
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.middleware.gzip import GZipMiddleware
+from fastapi.responses import JSONResponse
 from app.expanded import clean, POLS, UNITS, HOUR
 from app.deployment import SelectedService
 
@@ -18,39 +21,86 @@ collector = LiveCollector(BACKEND)
 async def lifespan(app):
     from app.services.forward_validation import run_cycle
     from app.services.spatial_evidence import initialize
-    initialize()
     from app.services.latest_available import initialize_indexes
-    initialize_indexes()
     from app.services.provider_latest import initialize as init_latest
-    init_latest()
-    situation.start()
-    if os.environ.get("SHWAS_ALERTS_WORKER", "1") == "1":
-        alert_worker.start()
     def learning_cycle():
         run_cycle(service)
         from app.services.controlled_learning import shadow_cycle
         shadow_cycle(service)
-    collector.on_success = learning_cycle
-    if os.environ.get("SHWAS_AUTO_COLLECT", "1") == "1":
-        collector.start()
-        # Record a forward batch on each launch as well as after successful syncs.
-        # This does not install an OS startup task or invent forecasts while offline.
-        import threading
-        def initial_validation():
+    def after_collection():
+        # Fresh observations are served independently of optional model research.
+        service.loaded_at = 0
+        map_data.record_loaded_at = 0
+        map_data.loaded_at = 0
+        ward_brief.loaded_at = 0
+        with best_time._cache_lock:
+            best_time._cache.clear()
+        with trends._lock:
+            trends._cache.clear()
+        with point_cache_lock:
+            point_cache.clear()
+        if os.environ.get("SHWAS_BACKGROUND_VALIDATION", "0") == "1":
+            learning_cycle()
+    collector.on_success = after_collection
+    async def bootstrap():
+        # A temporarily stopped MySQL service must not terminate the HTTP server.
+        # Retry initialization while /health remains available and /ready is 503.
+        app.state.initialized = False
+        while True:
             try:
-                learning_cycle()
+                await asyncio.to_thread(initialize)
+                await asyncio.to_thread(initialize_indexes)
+                await asyncio.to_thread(init_latest)
+                from app.services.situation import initialize as init_situation
+                await asyncio.to_thread(init_situation)
+                situation.start(initialize_schema=False)
+                if os.environ.get("SHWAS_ALERTS_WORKER", "1") == "1":
+                    alert_worker.start()
+                if os.environ.get("SHWAS_AUTO_COLLECT", "1") == "1":
+                    collector.start()
+                app.state.initialized = True
+                if os.environ.get("SHWAS_BACKGROUND_VALIDATION", "0") == "1":
+                    try:
+                        await asyncio.to_thread(learning_cycle)
+                    except Exception:
+                        logging.exception('Initial forward validation unavailable; serving continues')
+                return
             except Exception:
-                logging.exception('Initial forward-validation cycle unavailable')
-        threading.Thread(target=initial_validation, daemon=True, name='shwas-forward-validation').start()
+                logging.exception('Background initialization unavailable; retrying in 15 seconds')
+                await asyncio.sleep(15)
+    initialization = asyncio.create_task(bootstrap())
     try:
         yield
     finally:
+        initialization.cancel()
+        with suppress(asyncio.CancelledError):
+            await initialization
         alert_worker.stop()
         situation.stop()
         collector.stop()
 
 
 app = FastAPI(title="Shwas air quality backend", version="0.1.0", lifespan=lifespan)
+app.add_middleware(GZipMiddleware, minimum_size=1000, compresslevel=4)
+model_requests = threading.BoundedSemaphore(2)
+
+
+@app.middleware('http')
+async def bound_model_requests(request, call_next):
+    heavy = request.url.path.startswith(('/api/v2/forecast/', '/api/v2/point', '/api/v2/context',
+                                         '/api/v2/explanations/', '/api/v2/outage/', '/api/v2/best-time'))
+    heavy = heavy or (request.url.path.startswith('/api/v2/ward-brief/') and request.url.path.endswith('/outlook'))
+    if not heavy:
+        return await call_next(request)
+    if not model_requests.acquire(blocking=False):
+        return JSONResponse(status_code=503, content={'detail': 'Forecast service is busy. Please try again in a few seconds.'},
+                            headers={'Retry-After': '3'})
+    try:
+        return await call_next(request)
+    finally:
+        model_requests.release()
+
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[*filter(None, os.environ.get("SHWAS_CORS_ORIGINS", "").split(",")),
@@ -58,11 +108,14 @@ app.add_middleware(
         "http://127.0.0.1:5173",
         "http://localhost:5174",
         "http://127.0.0.1:5174",
+        "http://localhost:5175",
+        "http://127.0.0.1:5175",
     ],
     allow_methods=["GET", "POST", "PUT", "PATCH"],
     allow_headers=["*"],
 )
 service = SelectedService(BACKEND)
+point_cache, point_cache_lock = {}, threading.RLock()
 from app.services.situation import SituationMonitor
 situation = SituationMonitor(service)
 from app.operations_api import router as operations_router
@@ -85,13 +138,16 @@ def stored_stations():
     return map_data.recorded_stations()['stations']
 
 
-alerts.configure(ward_directory.display_name)
+alerts.configure(ward_directory.display_name, lambda: map_data.wards())
 alert_worker = alerts.AlertWorker(lambda: map_data.wards())
 app.include_router(alerts.router)
 app.include_router(build_ward_router(ward_directory, stored_stations))
-app.include_router(best_time.build_router(service, ward_directory.point))
+app.include_router(best_time.build_router(service, ward_directory.point, stored_stations, ward_directory.ward_of))
 app.include_router(trends.build_router(ward_directory, stored_stations))
 app.include_router(data_catalog.build_router(ward_directory, stored_stations))
+from app.services.ward_brief import WardBrief, build_router as build_brief_router
+ward_brief = WardBrief(ward_directory, stored_stations, map_data.wards, service)
+app.include_router(build_brief_router(ward_brief))
 
 
 def invoke(fn, *args):
@@ -113,12 +169,8 @@ def invoke(fn, *args):
 def display_result(fn, filename):
     result=invoke(fn)
     path=BACKEND.parent/'frontend'/'public'/'data'/filename
-    try:
-        temporary=path.with_suffix('.json.tmp')
-        temporary.write_text(json.dumps(clean(result),ensure_ascii=False),encoding='utf8')
-        temporary.replace(path)
-    except OSError:
-        logging.warning('Could not update the retained display snapshot',exc_info=True)
+    from app.services.display_snapshot import publish
+    publish(path, result)
     return result
 
 
@@ -149,6 +201,9 @@ async def station_bulletins():
 def ready(response: Response):
     from app.services.runtime import readiness
     result = readiness(BACKEND)
+    if not getattr(app.state, 'initialized', False):
+        result['ready'] = False
+        result['status'] = 'initializing'
     if not result["ready"]:
         response.status_code = 503
     return result
@@ -172,12 +227,18 @@ def learning_status():
 
 
 @app.get('/api/v2/wards')
-async def wards():
-    return await asyncio.to_thread(invoke,map_data.wards)
+async def wards(include_geometry: bool = True):
+    result = await asyncio.to_thread(invoke,map_data.wards)
+    if not include_geometry:
+        result = {**result, 'features': [{'type': 'Feature', 'properties': f['properties']} for f in result['features']]}
+    return result
 
 
 @app.get('/api/v2/hotspots')
-def hotspots():
+def hotspots(refresh: bool = False):
+    if not refresh:
+        return {'status': 'idle', 'refreshing': False, 'elevated_areas': [],
+                'note': 'Enable the hotspot layer to request current screening.'}
     from app.services.hotspot_screening import current
     return invoke(current,service)
 
@@ -210,10 +271,33 @@ def point(
     longitude: float = Query(ge=72.75, le=73.05),
     include_forecast: bool = True,
 ):
-    result=invoke(service.point, latitude, longitude, include_forecast)
+    # Current spatial estimation is separate from a labelled nearby-monitor outlook.
+    # Forecasting every donor for every click multiplies model work and combines
+    # spatial/temporal errors whose joint uncertainty has not been validated.
+    key=(round(latitude,5),round(longitude,5))
+    with point_cache_lock:
+        cached=point_cache.get(key)
+        if cached and time.monotonic()-cached[0]<60:
+            result=copy.deepcopy(cached[1])
+        else:
+            result=invoke(service.point, latitude, longitude, False)
+            if len(point_cache)>=24:point_cache.pop(min(point_cache,key=lambda k:point_cache[k][0]))
+            point_cache[key]=(time.monotonic(),copy.deepcopy(result))
     if result.get('current_aqi',{}).get('aqi') is None:
         from app.services.map_data import station_reference
-        result['display_reference']=station_reference(map_data.stations()['stations'],latitude,longitude)
+        result['display_reference']=station_reference(stored_stations(),latitude,longitude)
+    if include_forecast:
+        result['forecast']=[]
+        result['forecast_basis']='station_reference'
+        for station,distance in best_time.nearby_stations(stored_stations(),latitude,longitude,ward_directory.ward_of(latitude,longitude),ward_directory.ward_of):
+            try:
+                data=best_time._cached(('station',station['id']),lambda:best_time._slim(service.station(station['id']),'station'))
+            except (KeyError,ValueError):
+                continue
+            if best_time.build(data['chart'])['timeline']:
+                result['forecast']=data['chart']
+                result['forecast_reference']={'id':station['id'],'name':station['name'],'distance_km':distance}
+                break
     return result
 
 

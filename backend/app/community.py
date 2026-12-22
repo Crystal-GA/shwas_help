@@ -7,6 +7,8 @@ Run behind the same FastAPI app:  app.include_router(community.router)
 import hashlib, io, os, re, secrets, sqlite3, threading
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from contextlib import contextmanager
+from dotenv import dotenv_values
 from typing import List, Optional
 
 from fastapi import APIRouter, File, Form, Header, HTTPException, Request, UploadFile
@@ -48,11 +50,21 @@ def _iso(dt):
     return dt.strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+@contextmanager
 def _db():
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     PHOTO_DIR.mkdir(parents=True, exist_ok=True)
     db = sqlite3.connect(DB_PATH, timeout=10)
-    db.row_factory = sqlite3.Row
+    try:
+        db.row_factory = sqlite3.Row
+        _initialize_db(db)
+        with db:
+            yield db
+    finally:
+        db.close()
+
+
+def _initialize_db(db):
     db.executescript(
         """
         CREATE TABLE IF NOT EXISTS reports(
@@ -71,7 +83,6 @@ def _db():
         """
     )
     _migrate(db)
-    return db
 
 
 # Columns added after the first release. Older community.db files are upgraded in place;
@@ -249,7 +260,7 @@ def flag(report_id: int, request: Request):
 
 # ───────────── Moderation desk ─────────────
 def _require_admin(token_header: Optional[str]):
-    token = os.environ.get("SHWAS_ADMIN_TOKEN")
+    token = os.environ.get("SHWAS_ADMIN_TOKEN") or dotenv_values(BACKEND / '.env').get("SHWAS_ADMIN_TOKEN")
     if not token or not token_header or not secrets.compare_digest(token.encode(), token_header.encode()):
         raise HTTPException(403, "Not allowed.")
 

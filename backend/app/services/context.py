@@ -6,12 +6,24 @@ from app.expanded import clean, km, utcnow
 
 
 def context(service, latitude, longitude, station_id=None):
-    data = service.refresh()
+    data = service.refresh(station_id=station_id, current_only=station_id is None)
     nearest = min(data.coords, key=lambda s: km((latitude,longitude),data.coords[s]))
     sid = station_id if station_id in data.stations else nearest
     if station_id is not None:
         try:
-            explanation = service.explain(sid,'pm25',6)['summary']
+            # This panel needs a sentence, not a full gradient/ablation audit.
+            # Reuse the exact station forecast the chart receives. Detailed
+            # attribution remains available through the explanations endpoint.
+            forecast = service.station(sid)
+            target = next((row for row in forecast.get('chart', []) if row.get('horizon_hours') == 6), {})
+            reading = target.get('pollutants', {}).get('pm25', {})
+            value = reading.get('value')
+            if not isinstance(value, (int, float)) or not math.isfinite(value):
+                raise ValueError('No qualified six-hour PM2.5 forecast')
+            explanation = (f"At {forecast.get('station') or data.stations[sid]['name']}, PM2.5 is estimated at "
+                           f"{value:.2f} {reading.get('unit', 'ug/m3')} for six hours after the observation origin. "
+                           f"The forecast uses {reading.get('model') or 'the selected model'}. "
+                           "This describes the model outlook, not the cause of pollution.")
         except (KeyError,ValueError):
             explanation = 'Latest source readings are displayed. Fresh inputs are insufficient for a validated forward prediction at this station.'
     else:

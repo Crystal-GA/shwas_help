@@ -48,7 +48,8 @@ def clean(value):
     if isinstance(value, np.integer):
         return int(value)
     if isinstance(value, datetime):
-        return value.isoformat() + "Z"
+        value = value.astimezone(timezone.utc) if value.tzinfo else value.replace(tzinfo=timezone.utc)
+        return value.isoformat().replace("+00:00", "Z")
     return value
 
 

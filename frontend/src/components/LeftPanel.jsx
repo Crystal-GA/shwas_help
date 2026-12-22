@@ -1,7 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import './LeftPanel.css';
 import { getCategory, CATS, AQI_RAMP } from '../utils/aqi';
-import { EstimateCard } from './StationDetail';
 import './StationDetail.css';
 import LivePriorities from './LivePriorities';
 import NeighbourhoodReports from './NeighbourhoodReports';
@@ -115,77 +114,12 @@ function CityAQICard({ aqi, loading, overview }) {
 // ─────────────────────────────────────────────────────────
 // Ward summary cards — live cleanest/worst
 // ─────────────────────────────────────────────────────────
-function cleanStationName(name) {
-  if (!name) return 'Station record pending';
-  // Strip trailing " - AGENCY" pattern (e.g. "Powai, Mumbai - MPCB" → "Powai, Mumbai")
-  return name.replace(/\s*-\s*(MPCB|IITM|BMC|CPCB|SAFAR)$/i, '').trim();
-}
-
-function WardCards({ cleanest, worst, loading }) {
-  if (loading) {
-    return (
-      <div className="ward-cards">
-        {[0, 1].map(i => (
-          <div className="ward-card" key={i}>
-            <span className="skeleton" style={{ width: 90, height: 10, marginBottom: 8 }} />
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 6 }}>
-              <span className="skeleton" style={{ flex: 1, height: 14 }} />
-              <span className="skeleton" style={{ width: 36, height: 24, borderRadius: 99 }} />
-            </div>
-          </div>
-        ))}
-      </div>
-    );
-  }
-  return (
-    <div className="ward-cards">
-      {[
-        { label: 'Lowest reporting AQI', icon: '↓', s: cleanest, low:true },
-        { label: 'Highest reporting AQI', icon: '↑', s: worst, low:false },
-      ].map(({ label, icon, s, low }) => {
-        const cat = getCategory(s?.aqi);
-        const agency = s?.agency ?? (s?.name?.match(/-\s*(MPCB|IITM|BMC)/i)?.[1] ?? '');
-        const displayName = cleanStationName(s?.name);
-        return (
-          <div className="ward-card" key={label} style={{ display: 'flex', alignItems: 'center', gap: 10, padding: '8px 12px' }}>
-            <div style={{ flex: 1, minWidth: 0 }}>
-              <div className="ward-card__label" style={{ marginBottom: 2 }}>
-                {icon} {s?.display_aqi?.kind==='historical'?(low?'Lowest latest record':'Highest latest record'):label}
-              </div>
-              <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-                <span className="ward-card__name" style={{ fontSize: 12.5 }}>{displayName}</span>
-                {agency && (
-                  <span style={{
-                    fontSize: 9, fontWeight: 700, padding: '1px 5px',
-                    borderRadius: 3, background: 'var(--border)', color: 'var(--muted)',
-                    flexShrink: 0,
-                  }}>{agency}</span>
-                )}
-              </div>
-            </div>
-            <span className="aqi-badge" style={{ background: cat.color, fontSize: 12, flexShrink: 0 }}>
-              {s?.aqi ?? 'Pending record'}
-            </span>
-          </div>
-        );
-      })}
-    </div>
-  );
-}
-
-
-// ─────────────────────────────────────────────────────────
-// Layer toggles — includes Wind and fires
-// ─────────────────────────────────────────────────────────
 const LAYERS = [
   { key: 'stations', label: 'Stations' },
   { key: 'heatmap', label: 'Heatmap' },
   { key: 'boundaries', label: 'Boundaries' },
-  { key: 'population', label: 'Population (Census 2011)' },
-  { key: 'slums', label: 'Slum footprints' },
-  { key: 'hotspots', label: 'Hotspots (screening)' },
   { key: 'sensors', label: 'Sensor survey candidates' },
-  { key: 'wasteBurn', label: 'Waste burning checks' },
+  { key: 'wasteBurn', label: 'Heat observations & waste sites' },
 ];
 
 
@@ -193,7 +127,6 @@ function LayerToggles({ layers, onChange, availability={} }) {
   return (
     <div className="layers">
       <div className="section-label layers__heading">Map layers</div>
-      <p style={{ fontSize: 10, color: 'var(--muted)', lineHeight: 1.5 }}>Slum footprints: DataMeet, digitized from SRA; date and current occupancy unverified. <a href="https://github.com/datameet/Municipal_Spatial_Data/blob/master/Mumbai/Readme.md" target="_blank" rel="noreferrer">Source</a> · <a href="https://creativecommons.org/licenses/by-sa/2.5/in/" target="_blank" rel="noreferrer">CC BY-SA 2.5 India</a></p>
       <div className="layers__grid">
         {LAYERS.map(({ key, label }) => {
           const on = layers[key];
@@ -205,7 +138,7 @@ function LayerToggles({ layers, onChange, availability={} }) {
                 aria-label={`Toggle ${label} layer`}>
                 <span className="toggle-thumb" />
               </button>
-              <span className="toggle-label">{label}{availability[key]?.count!=null&&<small style={{display:'block',fontSize:9,color:'var(--muted)'}}>{key==='sensors'?`Showing ${Math.min(availability.sensors.count,SENSOR_MARKER_LIMIT)} of ${availability.sensors.count} survey locations`:`${availability[key].count} inspection locations`}</small>}{availability[key]?.error&&<small role="status">Refresh to retry</small>}</span>
+              <span className="toggle-label">{label}{availability[key]?.count!=null&&<small style={{display:'block',fontSize:9,color:'var(--muted)'}}>{key==='sensors'?`Showing ${Math.min(availability.sensors.count,SENSOR_MARKER_LIMIT)} of ${availability.sensors.count} survey locations`:`${availability[key].mappedSites??0} waste sites ? ${availability[key].observations??0} heat observations`}</small>}{availability[key]?.error&&<small role="status">Refresh to retry</small>}</span>
             </label>
           );
         })}
@@ -271,67 +204,6 @@ function StationList({ stations, selectedId, onSelect, loading }) {
 
 // ─────────────────────────────────────────────────────────
 // Population exposure bar — driven by /api/wards
-// ─────────────────────────────────────────────────────────
-const POP_CAT_ORDER = ['Good', 'Satisfactory', 'Moderate', 'Poor', 'Very Poor', 'Severe', 'No data'];
-const POP_CAT_COLORS = {
-  'Good': '#3E9C78', 'Satisfactory': '#A3B94F', 'Moderate': '#E0B341',
-  'Poor': '#E08A3C', 'Very Poor': '#C4483F', 'Severe': '#7A2E3A', 'No data': '#D5E3DA',
-};
-
-function fmtM(n) {
-  if (n >= 1_000_000) return `${(n / 1_000_000).toFixed(1)}M`;
-  if (n >= 1_000) return `${Math.round(n / 1_000)}K`;
-  return String(n);
-}
-
-function PopulationExposure({ wardExposure, loading }) {
-  if (loading) return (
-    <div style={{ margin: 'var(--s2)', marginTop: 0 }}>
-      <span className="skeleton" style={{ width: '60%', height: 10, display: 'block', marginBottom: 8 }} />
-      <span className="skeleton" style={{ width: '100%', height: 12, display: 'block', borderRadius: 6 }} />
-    </div>
-  );
-  if (!wardExposure) return null;
-
-  const { population_by_category, total_population } = wardExposure;
-  if (!total_population) return null;
-
-  // Build ordered segments (only categories that have population)
-  const segments = POP_CAT_ORDER
-    .filter(cat => (population_by_category?.[cat] ?? 0) > 0)
-    .map(cat => ({ cat, pop: population_by_category[cat], color: POP_CAT_COLORS[cat] }));
-
-  return (
-    <div style={{ margin: 'var(--s2)', marginTop: 4 }}>
-      <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', marginBottom: 5 }}>
-        <span className="section-label" style={{ margin: 0, fontSize: 10 }}>Ward population by AQI band</span>
-        <span style={{ fontSize: 10, color: 'var(--muted)' }}>{fmtM(total_population)} total</span>
-      </div>
-      {/* Stacked bar */}
-      <p style={{ fontSize: 10, color: 'var(--muted)', lineHeight: 1.5 }}>BMC Census 2011 residents; ward screening, not measured personal exposure.</p>
-      <div style={{ display: 'flex', height: 8, borderRadius: 4, overflow: 'hidden', gap: 1 }}>
-        {segments.map(({ cat, pop, color }) => (
-          <div key={cat} title={`${cat}: ${fmtM(pop)}`}
-            style={{ flex: pop, background: color, minWidth: 2 }} />
-        ))}
-      </div>
-      {/* Legend pills */}
-      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '4px 8px', marginTop: 6 }}>
-        {segments.map(({ cat, pop, color }) => (
-          <div key={cat} style={{ display: 'flex', alignItems: 'center', gap: 4 }}>
-            <span style={{ width: 7, height: 7, borderRadius: '50%', background: color, flexShrink: 0 }} />
-            <span style={{ fontSize: 10, color: 'var(--muted)' }}>
-              <strong style={{ color: 'var(--text)' }}>{fmtM(pop)}</strong> {cat}
-            </span>
-          </div>
-        ))}
-      </div>
-    </div>
-  );
-}
-
-// ─────────────────────────────────────────────────────────
-// Legend (exported — rendered inside map area)
 // ─────────────────────────────────────────────────────────
 const HEALTH_TIPS = {
   'Good': 'Air quality is satisfactory. No restrictions.',
@@ -459,21 +331,14 @@ export default function LeftPanel({
   overviewHistorical=false,
   overview,
   featureStatus,
-  cleanest,
-  worst,
   wardExposure,
   stations,
   // Selection
   selectedStation,
   onSelectStation,
   // Forecast chart (passed to estimate card only if shown here)
-  forecast,
-  forecastLoading,
-  forecastOffset = 0,
   // Click-to-estimate card
-  clickEstimate,
   onCloseEstimate,
-  onRefetch,
 }) {
   return (
     <aside className="panel" aria-label="Station controls">
@@ -484,10 +349,8 @@ export default function LeftPanel({
       <CityAQICard aqi={cityAqi} loading={loading} historical={overviewHistorical} overview={overview}/>
       {!loading&&<LivePriorities situation={situation} stations={stations} observations={readingChanges} onSelect={onSelectStation} offline={backendDown}/>}
       {/* 3 Ward cards */}
-      <WardCards cleanest={cleanest} worst={worst} loading={loading} />
 
       {/* 3b Population exposure bar */}
-      <PopulationExposure wardExposure={wardExposure} loading={loading} />
 
       {/* 3c Reports from local people */}
       <NeighbourhoodReports wards={wardExposure?.wards ?? []} selectedWard={selectedStation?.ward ? String(selectedStation.ward) : null} />
@@ -507,12 +370,6 @@ export default function LeftPanel({
       />
 
       {/* 6 Click-to-estimate card (only when no station selected) */}
-      {!selectedStation && clickEstimate && (
-        <>
-          <div className="panel__divider" />
-          <EstimateCard estimate={clickEstimate} onClose={onCloseEstimate} />
-        </>
-      )}
     </aside>
   );
 }

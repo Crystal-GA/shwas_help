@@ -1,4 +1,4 @@
-import {API_BASE} from './coreApi.js';
+import {API_BASE, requestJson} from './coreApi.js';
 
 export const CATEGORIES = [
   {key: 'open_burning', label: 'Open burning', icon: '🔥'},
@@ -12,11 +12,8 @@ export const CATEGORIES = [
 export const STATUS_LABELS = {open: 'Open', acknowledged: 'Acknowledged', resolved: 'Resolved', rejected: 'Rejected'};
 export const photoUrl = path => (path?.startsWith('http') ? path : `${API_BASE}${path}`);
 
-async function request(path, options) {
-  const res = await fetch(`${API_BASE}/api/v2/community${path}`, {signal: AbortSignal.timeout(60000), ...options});
-  const data = await res.json().catch(() => ({}));
-  if (!res.ok) throw new Error(typeof data.detail === 'string' ? data.detail : `Request failed (${res.status})`);
-  return data;
+function request(path, options) {
+  return requestJson(`${API_BASE}/api/v2/community${path}`, options);
 }
 
 export const listReports = (params = {}) => request(`/reports?${new URLSearchParams(params)}`).then(d => d.reports);

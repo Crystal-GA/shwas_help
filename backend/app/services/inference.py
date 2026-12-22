@@ -15,11 +15,12 @@ from app.expanded import (
 )
 
 
-def read_concentrations(cursor, start, end, station_ids):
+def read_concentrations(cursor, start, end, station_ids, full_history_ids=None):
     """Select the newest revision before filtering QC; use the station/time index."""
     rows = []
     fields = 'r.id,r.policy_id,r.station_id,r.parameter_name,r.interval_start_utc,r.interval_end_utc,r.selected_value,r.selected_unit,r.selected_source,r.selected_record_id,r.details_text,r.content_sha256'
     for sid in sorted(station_ids):
+        station_start = start if full_history_ids is None or sid in full_history_ids else max(start, end - 73 * HOUR)
         cursor.execute(
             f"SELECT {fields} FROM reconciled_hourly r JOIN ("
             "SELECT parameter_name,interval_start_utc,MAX(policy_id) policy_id FROM reconciled_hourly "
@@ -28,13 +29,13 @@ def read_concentrations(cursor, start, end, station_ids):
             "ON r.station_id=%s AND r.parameter_name=newest.parameter_name "
             "AND r.interval_start_utc=newest.interval_start_utc AND r.policy_id=newest.policy_id "
             "WHERE r.eligible=1 ORDER BY r.parameter_name,r.interval_start_utc",
-            (sid, start, end, sid),
+            (sid, station_start, end, sid),
         )
         rows.extend(cursor.fetchall())
     return rows
 
 
-def load(live=True, history_start=None, include_weather=True, weather_history_start=None):
+def load(live=True, history_start=None, include_weather=True, weather_history_start=None, station_history_ids=None):
     if not live:
         raise ValueError("The serving loader only reads live-quality-selected inputs")
     with connect() as db:
@@ -53,7 +54,7 @@ def load(live=True, history_start=None, include_weather=True, weather_history_st
             allowed = {
                 r["station_id"] for r in reviews if r["training_truth_eligible"]
             } & {r['station_id'] for r in stations} - {36, 37}
-            rows = read_concentrations(c, (history_start or TRAIN_END) - HOUR, origin, allowed)
+            rows = read_concentrations(c, (history_start or TRAIN_END) - HOUR, origin, allowed, station_history_ids)
             # Interval starts map exactly to the previous end-time filter:
             # start < interval_end <= origin.
             rows = [r for r in rows if (history_start or TRAIN_END) < r['interval_end_utc'] <= origin]

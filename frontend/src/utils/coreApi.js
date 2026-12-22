@@ -1,20 +1,66 @@
 export const API_BASE = (
   import.meta.env?.VITE_API_BASE_URL || "http://127.0.0.1:8001"
 ).replace(/\/$/, "");
-export async function coreApi(path, signal) {
-  const res = await fetch(`${API_BASE}/api/v2${path}`, {
-    signal: signal
-      ? AbortSignal.any([signal, AbortSignal.timeout(180000)])
-      : AbortSignal.timeout(180000),
+const pendingGets = new Map();
+
+/** Share simultaneous GETs; one component aborting must not cancel another. */
+export async function requestJson(url, {signal, ...options} = {}, timeoutMs = 30000) {
+  signal?.throwIfAborted();
+  const share = !options.method || options.method === 'GET';
+  const key = `${url}:${JSON.stringify(options.headers ?? {})}`;
+  let request = share ? pendingGets.get(key) : null;
+  if (!request) {
+    request = (async () => {
+      const timeout = AbortSignal.timeout(timeoutMs);
+      const res = await fetch(url, {...options, signal: !share && signal ? AbortSignal.any([signal, timeout]) : timeout});
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        const detail = data.detail;
+        const error = new Error(typeof detail === 'string' ? detail : Array.isArray(detail) ? detail[0]?.msg ?? 'Please check what you entered.' : `Request failed (${res.status})`);
+        error.status = res.status;
+        error.retryAfter = Number(res.headers?.get?.('Retry-After')) || 0;
+        throw error;
+      }
+      return data;
+    })();
+    if (share) {
+      pendingGets.set(key, request);
+      request.finally(() => { if (pendingGets.get(key) === request) pendingGets.delete(key); }).catch(() => {});
+    }
+  }
+  let aborted;
+  const cancellation = signal && new Promise((_, reject) => {
+    aborted = () => reject(signal.reason ?? new DOMException('Cancelled', 'AbortError'));
+    signal.addEventListener('abort', aborted, {once: true});
   });
-  const data = await res.json().catch(() => ({}));
-  if (!res.ok)
-    throw new Error(
-      typeof data.detail === "string"
-        ? data.detail
-        : `Request failed (${res.status})`,
-    );
-  return data;
+  try {
+    const result = await (cancellation ? Promise.race([request, cancellation]) : request);
+    return structuredClone(result);
+  } finally {
+    if (aborted) signal.removeEventListener('abort', aborted);
+  }
+}
+
+/** One retry for the server's explicit short capacity backoff, never a fake result. */
+export async function modelRequest(url, options = {}, timeoutMs = 60000) {
+  try { return await requestJson(url, options, timeoutMs); }
+  catch(error) {
+    if(error.status!==503 || !(error.retryAfter>0&&error.retryAfter<=5))throw error;
+    const signal=options.signal;
+    signal?.throwIfAborted();
+    await new Promise((resolve,reject)=>{
+      const finish=()=>{signal?.removeEventListener('abort',abort);resolve();};
+      const timer=setTimeout(finish,error.retryAfter*1000);
+      const abort=()=>{clearTimeout(timer);signal?.removeEventListener('abort',abort);reject(signal.reason??new DOMException('Cancelled','AbortError'));};
+      signal?.addEventListener('abort',abort,{once:true});
+    });
+    return requestJson(url,options,timeoutMs);
+  }
+}
+
+export function coreApi(path, signal) {
+  const model=/^(\/forecast\/|\/point|\/context)/.test(path);
+  return (model?modelRequest:requestJson)(`${API_BASE}/api/v2${path}`, {signal}, model ? 60000 : 20000);
 }
 export const POLLUTANTS = {
   pm25: "PM2.5",
@@ -32,7 +78,7 @@ export function number(value, digits = 1) {
 }
 export function ist(value) {
   return value
-    ? new Date(value.endsWith("Z") ? value : `${value}Z`).toLocaleString(
+    ? new Date(/(?:Z|[+-]\d{2}:\d{2})$/i.test(value) ? value : `${value}Z`).toLocaleString(
         "en-IN",
         {
           timeZone: "Asia/Kolkata",

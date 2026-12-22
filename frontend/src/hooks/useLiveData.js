@@ -13,8 +13,12 @@ import { wardMapSnapshot } from '../utils/presentation';
 
 const REFRESH_MS = 60 * 1000;
 
-export function useLiveData() {
+export function useLiveData({includeHotspots = false, includeSensors = false, includeWasteChecks = false} = {}) {
+  const layerFlags=useRef({includeHotspots,includeSensors,includeWasteChecks});
   const readingHistory=useRef(new Map()),refreshing=useRef(false);
+  const layerRequests=useRef({}), layerRefreshed=useRef({});
+  const forecastRequests=useRef(new Map()), forecastFetched=useRef(new Map());
+  const attributionVersion=useRef(0);
   const [readingChanges,setReadingChanges]=useState(new Map());
   const [situation,setSituation]=useState(null);
   const [stations, setStations] = useState([]);
@@ -80,21 +84,29 @@ export function useLiveData() {
 
       // Hotspots depend on live readings, so they refresh every cycle
       // (the backend caches the grid scan for 30 min). Keep the last list on failure.
-      fetchHotspots()
-        .then(h => setHotspots(h ?? []))
-        .catch(() => { });
+      if (layerFlags.current.includeHotspots) {
+        fetchHotspots()
+          .then(h => setHotspots(h ?? []))
+          .catch(() => { });
+      }
 
-      fetchWasteBurning()
-        .then(d => {setWasteBurning(d?.sites ?? []);setFeatureStatus(prev=>({...prev,wasteBurn:{available:true,count:d?.sites?.length??0}}));})
-        .catch(() => {setFeatureStatus(prev=>({...prev,wasteBurn:{available:true,error:true}}));});
+      if (layerFlags.current.includeWasteChecks && !layerRequests.current.wasteBurn && Date.now()-(layerRefreshed.current.wasteBurn??0)>=60000) {
+        layerRequests.current.wasteBurn=true;
+        fetchWasteBurning()
+          .then(d => {layerRefreshed.current.wasteBurn=Date.now();setWasteBurning(d?.sites ?? []);setFeatureStatus(prev=>({...prev,wasteBurn:{available:true,count:d?.sites?.length??0,mappedSites:d?.sites?.filter(s=>s.kind==='mapped_waste_site').length??0,observations:d?.sites?.filter(s=>s.kind==='thermal_observation').length??0,source:d?.__source,thermal:d?.thermal_collection}}));})
+          .catch(() => {setFeatureStatus(prev=>({...prev,wasteBurn:{...prev.wasteBurn,available:false,error:true}}));})
+          .finally(()=>{layerRequests.current.wasteBurn=false;});
+      }
 
       // Pre-fetch forecasts and sensor sites (initial only)
       // Sensor-site suggestions (initial only).
       // Forecasts are no longer pre-fetched: the chart loads one when you click a place.
-      {
+      if (layerFlags.current.includeSensors && !layerRequests.current.sensors && Date.now()-(layerRefreshed.current.sensors??0)>=15*60000) {
+        layerRequests.current.sensors=true;
         fetchSensorSites()
-          .then(v => {setSensorSites(v ?? []);setFeatureStatus(prev=>({...prev,sensors:{available:true,count:v?.length??0}}));})
-          .catch(() => {setFeatureStatus(prev=>({...prev,sensors:{available:true,error:true}}));});
+          .then(v => {layerRefreshed.current.sensors=Date.now();setSensorSites(v ?? []);setFeatureStatus(prev=>({...prev,sensors:{available:true,count:v?.length??0,source:v?.source,sourceTime:v?.sourceTime}}));})
+          .catch(() => {setFeatureStatus(prev=>({...prev,sensors:{...prev.sensors,available:false,error:true}}));})
+          .finally(()=>{layerRequests.current.sensors=false;});
       }
     } catch {
       setBackendDown(true);
@@ -106,6 +118,13 @@ export function useLiveData() {
       if (isInitial) setLoading(false);
     }
   }, []);
+
+  // A layer toggle must not tear down/reopen the live stream or polling timer.
+  useEffect(()=>{
+    const previous=layerFlags.current;
+    layerFlags.current={includeHotspots,includeSensors,includeWasteChecks};
+    if((includeHotspots&&!previous.includeHotspots)||(includeSensors&&!previous.includeSensors)||(includeWasteChecks&&!previous.includeWasteChecks))fetchLiveData(false);
+  },[includeHotspots,includeSensors,includeWasteChecks,fetchLiveData]);
 
   useEffect(() => {
     fetchLiveData(true);
@@ -124,6 +143,7 @@ export function useLiveData() {
 
   const fetchAttributionFor = useCallback(async (ctx) => {
     if (!ctx) return;
+    const version=++attributionVersion.current;
     if (!Number.isFinite(ctx.lat) || !Number.isFinite(ctx.lon)) {
       setAttribution({explanation:'The station’s location has not been verified. Dated station records are shown without substituting readings from another location.'});
       setAttributionError(false);setAttributionLoading(false);return;
@@ -134,11 +154,11 @@ export function useLiveData() {
 
     try {
       const data = await getAttributionFor(ctx);
-      setAttribution({ ...data, fetched_at: new Date().toISOString() });
+      if(version===attributionVersion.current)setAttribution({ ...data, fetched_at: new Date().toISOString() });
     } catch {
-      setAttributionError(true);
+      if(version===attributionVersion.current)setAttributionError(true);
     } finally {
-      setAttributionLoading(false);
+      if(version===attributionVersion.current)setAttributionLoading(false);
     }
   }, []);
 
@@ -161,6 +181,10 @@ export function useLiveData() {
   // Lazy-load forecast for a station when it's selected and not yet cached
   const fetchForecastFor = useCallback(async (stationId, referenceId) => {
     if (!stationId) return;
+    const requestKey=`${stationId}:${referenceId??''}`;
+    if(forecastRequests.current.has(requestKey))return;
+    if(Date.now()-(forecastFetched.current.get(requestKey)??0)<60000)return;
+    forecastRequests.current.set(requestKey,true);
     if(!referenceId)setForecastLoadingId(stationId);
     try {
       const historyRequest=stationHistory(referenceId??stationId);
@@ -168,6 +192,7 @@ export function useLiveData() {
       const predictionRequest=referenceId?Promise.resolve({forecast:[],reference_only:true}):forecastStation(stationId);
       const [prediction,records] = await Promise.allSettled([predictionRequest,historyRequest]);
       const data = prediction.status==='fulfilled' ? prediction.value : {error:'A qualified current forecast is unavailable. Latest recorded station data is shown instead.'};
+      if(prediction.status==='fulfilled')forecastFetched.current.set(requestKey,Date.now());
       if(records.status==='fulfilled')data.history=records.value;
       else data.history_error=true;
       const fc = data.forecast ?? data.forecasts ?? (Array.isArray(data) ? data : null);
@@ -178,6 +203,7 @@ export function useLiveData() {
       setAllForecasts(prev => ({...prev,[stationId]:null}));
       setForecastDetails(prev => ({...prev,[stationId]:{error:'Fresh inputs or model support are insufficient for a forecast at this station.'}}));
     } finally {
+      forecastRequests.current.delete(requestKey);
       setForecastLoadingId(prev => (prev === stationId ? null : prev));
     }
   }, []);

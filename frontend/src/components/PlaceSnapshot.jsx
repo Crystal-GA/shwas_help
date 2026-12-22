@@ -2,23 +2,24 @@ import React, {useEffect, useState} from 'react';
 import Gauge from './charts/Gauge';
 import ForecastGraph from './ForecastGraph';
 import {freshness} from '../utils/liveStatus';
-import {advice, STANDARDS} from '../utils/advice';
+import {advice} from '../utils/advice';
+import {standardWindows} from '../utils/standardWindows';
 import {getAQIColorSmooth} from '../utils/aqi';
 import './PlaceSnapshot.css';
 
 const compass = deg => ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'][Math.round((((deg % 360) + 360) % 360) / 45) % 8];
 
-function PollutantBars({values}) {
-  const rows = Object.entries(STANDARDS).map(([key, s]) => ({key, ...s, value: values?.[key]})).filter(r => Number.isFinite(r.value));
+function PollutantBars({windows}) {
+  const rows = standardWindows(windows);
   if (!rows.length) return null;
   return (
     <section className="ps-card" aria-label="Pollutants compared with the Indian standard">
-      <h3>Pollutants vs Indian standard</h3>
+      <h3>Rolling pollutants vs Indian standard</h3>
       {rows.map(r => {
         const ratio = r.value / r.limit;
         return (
           <div className="ps-pol" key={r.key}>
-            <span className="ps-pol__name">{r.label}</span>
+            <span className="ps-pol__name" title={`${r.note} rolling average`}>{r.label}<small style={{display:'block',fontSize:9}}>{r.note} average</small></span>
             <div className="ps-pol__track" title={`${Math.round(r.value)} µg/m³; limit ${r.limit} (${r.note})`}>
               <i style={{width: `${Math.min(100, (ratio / 3) * 100)}%`, background: getAQIColorSmooth(Math.min(500, ratio * 100))}} />
               <b style={{left: `${100 / 3}%`}} aria-hidden="true" />
@@ -27,7 +28,7 @@ function PollutantBars({values}) {
           </div>
         );
       })}
-      <p className="ps-muted">The tick marks the safe limit. Bars past it are above the standard.</p>
+      <p className="ps-muted">The tick marks the reference limit for the averaging period shown.</p>
     </section>
   );
 }
@@ -37,7 +38,7 @@ function PollutantBars({values}) {
  * pollutant bars, wind and what-to-do chips. Detailed provenance stays in the
  * "Technical details" section below it.
  */
-export default function PlaceSnapshot({name, aqi, asOf, estimated = false, forecast, history, analysis, pollutants, wind, fires, loadingForecast}) {
+export default function PlaceSnapshot({name, aqi, asOf, estimated = false, recordedOnly = false, forecast, history, analysis, pollutantWindows, wind, fires, loadingForecast}) {
   const [now, setNow] = useState(() => Date.now());
   useEffect(() => { const id = setInterval(() => setNow(Date.now()), 30000); return () => clearInterval(id); }, []);
   const fresh = freshness(asOf, now);
@@ -47,16 +48,17 @@ export default function PlaceSnapshot({name, aqi, asOf, estimated = false, forec
     <div className="ps">
       <div className="ps-status">
         {estimated
-          ? <span className="ps-pill ps-pill--estimate">Estimated for this spot</span>
-          : <span className={`ps-pill ps-pill--${fresh.kind}`}><i aria-hidden="true" />{fresh.label}</span>}
-        {fresh.kind === 'history' && !estimated && <span className="ps-note">Live feed has no newer reading, so the last record is shown.</span>}
+          ? <span className="ps-pill ps-pill--estimate">{aqi==null?'Estimate is refreshing':'Estimated for this spot'}</span>
+          : <span className={`ps-pill ps-pill--${recordedOnly?'history':fresh.kind}`}><i aria-hidden="true" />{recordedOnly?'Recorded reading':fresh.label}</span>}
+        {(recordedOnly||fresh.kind === 'history') && !estimated && <span className="ps-note">Showing the last available record at its original time.</span>}
       </div>
 
       <Gauge value={aqi} caption={name} />
 
+      {analysis?.forecast_reference&&<p className="ps-reference">Outlook near {analysis.forecast_reference.name} · {analysis.forecast_reference.distance_km} km away. Your location’s estimate is shown separately.</p>}
       <ForecastGraph forecast={forecast} history={history} analysis={analysis} loading={loadingForecast} />
 
-      <PollutantBars values={pollutants} />
+      {standardWindows(pollutantWindows).length>0 && <details className="ps-pollutant-details"><summary>Which pollutants are contributing?</summary><PollutantBars windows={pollutantWindows ?? []} /></details>}
 
       {(wind || fires?.length > 0) && (
         <section className="ps-facts" aria-label="Local conditions">

@@ -14,6 +14,7 @@ class ExpandedService:
         self.data = None
         self.lock = threading.RLock()
         self.loaded_at = 0
+        self.station_cache = {}
 
     def artifact(self):
         """Production loading belongs to SelectedService; this class shares response assembly."""
@@ -21,14 +22,34 @@ class ExpandedService:
             raise RuntimeError("Load production models through SelectedService")
         return self.bundle
 
-    def refresh(self):
+    def refresh(self, station_id=None, current_only=False):
         with self.lock:
             self.artifact()
-            if self.data is None or time.monotonic() - self.loaded_at > 300:
+            # One station needs its full SARIMAX continuation history. Neighbour
+            # features only use recent lags; point forecasts still load all donors'
+            # full histories. Every loaded source row remains in the input digest.
+            scope = ('current',) if current_only else ('station', station_id) if station_id is not None else ('all',)
+            compatible = current_only or getattr(self, 'data_scope', ('all',)) in (scope, ('all',))
+            cache = getattr(self, '_data_cache', {})
+            if self.loaded_at == 0:
+                cache = {}
+            self._data_cache = cache
+            if self.data is None or time.monotonic() - self.loaded_at > 300 or not compatible:
+                for candidate in (('all',), scope):
+                    cached = cache.get(candidate)
+                    if cached and time.monotonic() - cached[0] < 300:
+                        self.loaded_at, self.data = cached
+                        self.data_scope = candidate
+                        return self.data
                 from app.services.inference import load
 
-                self.data = load(live=True)
+                history_ids = set() if current_only else {station_id} if station_id is not None else None
+                self.data = load(live=True, station_history_ids=history_ids)
+                self.data_scope = scope
                 self.loaded_at = time.monotonic()
+                if len(cache) >= 16:
+                    cache.pop(min(cache, key=lambda key: cache[key][0]))
+                cache[scope] = (self.loaded_at, self.data)
             return self.data
 
     @staticmethod
@@ -83,6 +104,8 @@ class ExpandedService:
     def forecast_array(self, s, data, issued):
         t = data.origin
         ds = make_dataset(data, [t], [s], t + 24 * HOUR)
+        if not ds['meta']:
+            raise ValueError('No readings from the last 24 hours are available for a forecast at this station.')
         ds["weather"] = np.asarray(
             [
                 [
@@ -136,16 +159,22 @@ class ExpandedService:
 
     def station(self, s, persist=True):
         with self.lock:
-            data = self.refresh()
+            data = self.refresh(station_id=s)
             issued = utcnow()
             self.artifact()
             if s not in data.stations:
                 raise KeyError("Unknown Mumbai station")
             if s not in {k[0] for k in data.hist}:
                 raise ValueError("No recent eligible readings for this station")
+            key = (s, data.sha, self.model_sha, persist)
+            hit = self.station_cache.get(key)
+            if hit and time.monotonic() - hit[0] < 60:
+                return clean(hit[1])
             arr, chosen, reasons, ds, preds = self.forecast_array(s, data, issued)
             from app.services.reliability import feedback, candidates
-            completed_feedback = feedback()
+            # Frozen calibrated bands remain available while optional rolling
+            # diagnostics refresh. Do not put a city-wide SQL audit on a UI GET.
+            completed_feedback = feedback(wait=False)
             from app.services.inference import aqi_history, path_rows
 
             aqis = self.forecast_aqi(
@@ -281,7 +310,12 @@ class ExpandedService:
             }
             if persist:
                 self.persist("station", str(s), response, data)
-            return clean(response)
+            result = clean(response)
+            # Keep a bounded cache; these evidence-rich payloads are large.
+            if len(self.station_cache) >= 8:
+                self.station_cache.pop(next(iter(self.station_cache)))
+            self.station_cache[key] = (time.monotonic(), result)
+            return clean(result)
 
     def point(self, lat, lon, include_forecast=True, persist=True):
         from app.services.inference import path_rows
@@ -290,7 +324,7 @@ class ExpandedService:
         if not (18.85 <= lat <= 19.35 and 72.75 <= lon <= 73.05):
             raise ValueError("Point is outside the Mumbai prototype domain")
         with self.lock:
-            data = self.refresh()
+            data = self.refresh(current_only=not include_forecast)
             issued = utcnow()
             t = data.origin
             point = (lat, lon)

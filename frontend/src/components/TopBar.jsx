@@ -8,13 +8,12 @@ const TABS = [
   ['map', t => t('navMap')],
   ['best-time', t => t('navBest')],
   ['compare', t => t('navCompare')],
-  ['operations', () => 'Ward Priority'],
-  ['data', t => t('navData')],
+  ['operations', () => 'Ward overview'],
   ['desk', t => t('navDesk')],
 ];
 
 export default function TopBar({ lastUpdated, dataSource, streamState, view = 'map', onNavigate, onOpenAlerts }) {
-  const [now, setNow] = useState(new Date());
+  const [now, setNow] = useState(()=>new Date());
   const { lang, setLang } = useLang();
   const t = useT();
 
@@ -37,19 +36,25 @@ export default function TopBar({ lastUpdated, dataSource, streamState, view = 'm
     hour: '2-digit', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata',
   });
   const updStr = fmtUpdated(lastUpdated);
+  const officer = ['operations','desk'].includes(view);
+  const stale = lastUpdated && now.getTime()-Date.parse(lastUpdated)>3*3600000;
 
   return (
     <header className="topbar" role="banner">
       <div className="topbar__brand">
         <span className="topbar__name">{t('appName')}</span>
         <span className="topbar__name-hi">{t('appNameDevanagari')}</span>
+        <div className="audience-switch" role="group" aria-label="Choose your view">
+          <button aria-pressed={!officer} onClick={()=>onNavigate('map')}>For residents</button>
+          <button aria-pressed={officer} onClick={()=>onNavigate('operations')}>Ward office</button>
+        </div>
       </div>
 
       <div className="topbar__centre">
         <span className="topbar__city">{t('city')}</span>
         {onNavigate && (
           <nav className="topbar__nav" aria-label="Pages">
-            {TABS.map(([key, label]) => (
+            {TABS.filter(([key])=>officer?['operations','desk'].includes(key):['map','best-time','compare'].includes(key)).map(([key, label]) => (
               <button key={key} type="button"
                 className={`topbar__tab${view === key ? ' topbar__tab--active' : ''}`}
                 aria-current={view === key ? 'page' : undefined}
@@ -68,9 +73,9 @@ export default function TopBar({ lastUpdated, dataSource, streamState, view = 'm
             <span className="topbar__updated">
               Data as of {updStr}
               {dataSource && (
-                <span className={`topbar__badge topbar__badge--${dataSource.kind}`}
+                <span className={`topbar__badge topbar__badge--${dataSource.kind==='live'&&stale?'stale':dataSource.kind}`}
                   title={dataSource.kind === 'live' ? `Fetched from the Shwas API. Source stations report about once an hour. Instant updates: ${streamState === 'connected' ? 'connected' : 'reconnecting'}.` : 'The API did not answer, so a saved copy is shown.'}>
-                  {dataSource.kind === 'live' ? 'Live' : 'Offline copy'}
+                  {dataSource.kind === 'live' ? (stale ? 'Older readings' : 'Connected') : 'Saved copy'}
                 </span>
               )}
             </span>

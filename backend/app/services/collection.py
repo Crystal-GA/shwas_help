@@ -128,7 +128,7 @@ class LiveCollector:
                     self.last_exit_code = self.process.wait()
                     if timed_out and self.last_exit_code == 0:
                         self.last_exit_code = -9
-                    self.last_exit_code = self.process.wait()                    
+                    self.last_finished_utc = datetime.now(timezone.utc).isoformat().replace('+00:00', 'Z')
                     if self.last_exit_code == 0:
                         initial_recent = None
                 except OSError as exc:
@@ -149,7 +149,8 @@ class LiveCollector:
                     import logging
                     logging.exception('Optional thermal collection failed; air-quality sync remains complete')
                 try:
-                    self.retrain_if_due()
+                    if os.environ.get('SHWAS_AUTO_RETRAIN', '0') == '1':
+                        self.retrain_if_due()
                 except Exception:
                     import logging
                     logging.exception('Model maintenance failed; incumbent models retained')

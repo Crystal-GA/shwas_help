@@ -16,7 +16,7 @@ import './components/ShwasMap.css';
 import TopBar from './components/TopBar';
 import LeftPanel, { Legend } from './components/LeftPanel';
 import RightPanel from './components/RightPanel';
-const WardPriorityBoard = React.lazy(() => import('./components/WardPriorityBoard'));
+const WardWorkspace = React.lazy(() => import('./pages/WardWorkspace'));
 const ShwasMap = React.lazy(() => import('./components/ShwasMap'));
 import { getCategory } from './utils/aqi';
 import {citySummary} from './utils/readingTrust';
@@ -25,11 +25,11 @@ import { loadWardData } from './data/wardData';
 import { useLiveData } from './hooks/useLiveData';
 import { forecastCoordinate } from './utils/api';
 import './styles/ethereal.css';
+import './styles/human.css';
 import AlertSheet from './components/AlertSheet';
 import { getDirectory } from './utils/features';
 const BestTime = React.lazy(() => import('./pages/BestTime'));
 const Compare = React.lazy(() => import('./pages/Compare'));
-const DataStations = React.lazy(() => import('./pages/DataStations'));
 const ReportsDesk = React.lazy(() => import('./pages/ReportsDesk'));
 
 const DEFAULT_LAYERS = {
@@ -57,7 +57,7 @@ async function placeNameAt(lat, lon, wardExposure) {
   }
 }
 
-const VIEWS = ['map', 'best-time', 'compare', 'operations', 'data', 'desk'];
+const VIEWS = ['map', 'best-time', 'compare', 'operations', 'desk'];
 const viewFromHash = () => { const h = window.location.hash.replace(/^#\/?/, ''); return VIEWS.includes(h) ? h : 'map'; };
 
 // Align exposure with the ward AQI shown on the map: wards holding live
@@ -79,6 +79,7 @@ function reconcileExposure(wardExposure, wardAqi) {
 
 // Average AQI weighted by ward population (same basis as the exposure bar)
 export default function App() {
+  const [layers, setLayers] = useState(DEFAULT_LAYERS);
   const [view, setViewState] = useState(viewFromHash);
   const setView = useCallback(v => {
     setViewState(v);
@@ -113,10 +114,9 @@ export default function App() {
     fetchAttributionFor,
     fetchForecastFor,
     forecastLoadingId,
-  } = useLiveData();
+  } = useLiveData({includeHotspots: layers.hotspots, includeSensors: layers.sensors, includeWasteChecks: layers.wasteBurn});
 
   // ── Layer toggles
-  const [layers, setLayers] = useState(DEFAULT_LAYERS);
   const [directory, setDirectory] = useState([]);
   const [alertsOpen, setAlertsOpen] = useState(false);
   const [alertWard, setAlertWard] = useState(null);
@@ -236,15 +236,14 @@ export default function App() {
     : pointForecastLoading;
 
   const topbar = <TopBar lastUpdated={lastUpdated} dataSource={dataSource} streamState={streamState} view={view} onNavigate={setView} onOpenAlerts={openAlerts} />;
-  const currentAqi = Object.fromEntries((exposure?.wards ?? []).map(w => [w.ward_id, Math.round(w.aqi)]).filter(([, a]) => Number.isFinite(a)));
+  const currentAqi = Object.fromEntries((exposure?.wards ?? []).filter(w=>Number.isFinite(w.aqi)).map(w => [w.ward_id, Math.round(w.aqi)]));
   const alertSheet = <AlertSheet open={alertsOpen} onClose={() => setAlertsOpen(false)} directory={directory} currentAqi={currentAqi} initialWard={alertWard ?? undefined} />;
   const showOnMap = id => { const st = stations.find(x => x.id === id); setView('map'); if (st) handleSelectStation(st); };
   if (view !== 'map') {
     const pages = {
-      'operations': <WardPriorityBoard wards={exposure?.wards ?? []} stations={stations} lastUpdated={lastUpdated} loading={loading}/>,
+      'operations': <WardWorkspace directory={directory} onShowOnMap={showOnMap}/>,
       'best-time': <BestTime directory={directory} onOpenAlerts={openAlerts}/>,
       'compare': <Compare directory={directory}/>,
-      'data': <DataStations onShowOnMap={showOnMap}/>,
       'desk': <ReportsDesk/>,
     };
     return <div className="app">{topbar}<React.Suspense fallback={<main className="eth-page"><div className="eth-wrap"><div className="eth-skel"><span/><span/><span/></div></div></main>}>{pages[view]}</React.Suspense>{alertSheet}</div>;

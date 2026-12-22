@@ -150,24 +150,34 @@ class Geography:
             if time.monotonic() - self.loaded_at < 60:
                 return self
             path = BACKEND.parent / 'frontend/public/data/BMC_Wards.geojson'
+            with connect() as db:
+                with db.cursor() as c:
+                    c.execute('SELECT s.*,d.retrieved_at_utc source_retrieved_at_utc FROM geo_snapshots s JOIN (SELECT layer_name,MAX(id) id FROM geo_snapshots GROUP BY layer_name) x ON x.id=s.id JOIN source_documents d ON d.id=s.source_document_id')
+                    snapshots = c.fetchall()
+                    c.execute('SELECT s.*,r.source_status,r.coordinate_status,r.training_truth_eligible,r.spatial_truth_eligible FROM mumbai_station_catalog s LEFT JOIN station_data_reviews r ON r.station_id=s.station_id')
+                    monitors = c.fetchall()
+                    c.execute('SELECT * FROM monitor_plans ORDER BY plan_key')
+                    plans = c.fetchall()
+            version = (path.stat().st_mtime_ns, tuple(sorted((s['layer_name'], s['id']) for s in snapshots)))
+            if getattr(self, '_geometry_version', None) == version:
+                self.snapshots, self.monitors, self.plans = snapshots, monitors, plans
+                self.loaded_at = time.monotonic()
+                return self
             self.wards = [(f['properties']['name'], transform(TO_METRES, make_valid(
                 shape(f['geometry'])))) for f in json.loads(path.read_text())['features']]
             self.admin = unary_union([g for _, g in self.wards])
             self.layers = {k: [] for k in LAYERS}
             with connect() as db:
                 with db.cursor() as c:
-                    c.execute('SELECT s.*,d.retrieved_at_utc source_retrieved_at_utc FROM geo_snapshots s JOIN (SELECT layer_name,MAX(id) id FROM geo_snapshots GROUP BY layer_name) x ON x.id=s.id JOIN source_documents d ON d.id=s.source_document_id')
-                    self.snapshots = c.fetchall()
+                    self.snapshots = snapshots
                     for snapshot in self.snapshots:
                         c.execute('SELECT * FROM geo_features WHERE snapshot_id=%s',
                                   (snapshot['id'],))
                         for row in c.fetchall():
                             self.layers[snapshot['layer_name']].append(
                                 (transform(TO_METRES, shape(json.loads(row['geometry_json']))), json.loads(row['properties_json'])))
-                    c.execute('SELECT s.*,r.source_status,r.coordinate_status,r.training_truth_eligible,r.spatial_truth_eligible FROM mumbai_station_catalog s LEFT JOIN station_data_reviews r ON r.station_id=s.station_id')
-                    self.monitors = c.fetchall()
-                    c.execute('SELECT * FROM monitor_plans ORDER BY plan_key')
-                    self.plans = c.fetchall()
+                    self.monitors = monitors
+                    self.plans = plans
             self.land = coast_land([g for g, _ in self.layers['coastline']])
             self.indexes = {name: STRtree([g for g, _ in items])
                             for name, items in self.layers.items()}
@@ -175,6 +185,7 @@ class Geography:
             if self.land is not None:
                 prepare(self.land)
             self.loaded_at = time.monotonic()
+            self._geometry_version = version
             return self
 
     def nearby(self, layer, point, distance):
