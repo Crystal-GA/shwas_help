@@ -3,6 +3,7 @@ import {Icon, Notice} from './ui/ui';
 import {getAQIColorSmooth} from '../utils/aqi';
 import {loadWardData} from '../data/wardData';
 import {ptInFeature} from '../utils/geo';
+import {useDialog} from '../hooks/useDialog';
 import {alertOptions, alertPreview, alertSubscribe, alertVerify, alertResend, alertRead, alertUpdate, alertTest, alertStop, store, levelWords, QUIET, quietKey} from '../utils/features';
 
 const LANGS = [['en', 'English'], ['hi', 'हिन्दी'], ['mr', 'मराठी']];
@@ -46,6 +47,7 @@ export default function AlertSheet({open, onClose, directory = [], currentAqi = 
   const [whatsappUrl, setWhatsappUrl] = useState('');
   const [locating, setLocating] = useState(false);
   const sheet = useRef(null);
+  useDialog(sheet, open, onClose);
 
   const wardName = useMemo(() => directory.find(w => w.code === ward)?.display_name || ward || 'your area', [directory, ward]);
   const now = currentAqi[ward];
@@ -72,7 +74,6 @@ export default function AlertSheet({open, onClose, directory = [], currentAqi = 
     return () => clearTimeout(t);
   }, [open, wardName, lang, level, now]);
   useEffect(() => { if (wait <= 0) return undefined; const t = setTimeout(() => setWait(wait - 1), 1000); return () => clearTimeout(t); }, [wait]);
-  useEffect(() => { if (!open) return undefined; const k = e => e.key === 'Escape' && onClose(); window.addEventListener('keydown', k); return () => window.removeEventListener('keydown', k); }, [open, onClose]);
 
   if (!open) return null;
   const run = async fn => { setBusy(true); setErr(''); setInfo(''); try { await fn(); } catch (e) { setErr(e.message); } finally { setBusy(false); } };

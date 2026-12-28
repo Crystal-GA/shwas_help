@@ -25,6 +25,7 @@ from build_cpcb_hourly import (
 from clients.openaq import Client
 from clients.http import request_json
 from helpers.serialization import digest, encoded
+from app.services.collection_health import collection_result, read_report, write_report
 
 
 class RecordingClient(Client):
@@ -421,21 +422,17 @@ def main():
                     raise SystemExit("A source-sync worker is already running")
         lock.commit()  # Release registry row locks; the connection-scoped worker lease remains held.
         status_path = BACKEND / "reports/source_sync.json"
-        previous = json.loads(status_path.read_bytes()) if status_path.exists() else {}
-        status_path.write_text(
-            json.dumps(
+        previous = read_report(BACKEND)
+        write_report(status_path,
                 {
                     "worker_pid": os.getpid(),
                     "watch_mode": args.watch,
                     "primary_source": "openaq",
                     "phase": "collecting",
                     "started_at_utc": now().isoformat() + "Z",
-                    "last_completed_at_utc": previous.get("completed_at_utc"),
-                },
-                indent=2,
-            )
-            + "\n",
-            encoding="utf-8",
+                    "last_completed_at_utc": previous.get("completed_at_utc") or previous.get("last_completed_at_utc"),
+                    "last_successful_at_utc": previous.get('last_successful_at_utc'),
+                }
         )
         while True:
             with lock.cursor() as c:
@@ -501,13 +498,17 @@ def main():
                         "error_type": type(weather_error).__name__,
                     }
 
+            outcome = collection_result(native, openaq)
+            completed = now().isoformat() + 'Z'
             report = {
                 "worker_pid": os.getpid(),
                 "watch_mode": args.watch,
-                "completed_at_utc": now().isoformat() + "Z",
+                "completed_at_utc": completed,
+                "last_successful_at_utc": completed if outcome['status'] == 'ok' else previous.get('last_successful_at_utc'),
                 "primary_source": "openaq",
                 "phase": "waiting" if args.watch else "completed",
                 "native_hourly_collection": native,
+                "collection_result": outcome,
                 "provider_latest_collection": provider_latest,
                 "weather_collection": weather_status,
                 "cpcb": cpcb,
@@ -518,11 +519,12 @@ def main():
                 },
                 "next_poll_minutes": args.poll_minutes if args.watch else None,
             }
-            (BACKEND / "reports/source_sync.json").write_text(
-                json.dumps(report, indent=2) + "\n", encoding="utf-8"
-            )
+            write_report(status_path, report)
             print(json.dumps(report), flush=True)
+            previous = report
             if not args.watch:
+                if outcome['status'] == 'failed':
+                    raise SystemExit(1)
                 break
             clock = time.time()
             period = args.poll_minutes * 60

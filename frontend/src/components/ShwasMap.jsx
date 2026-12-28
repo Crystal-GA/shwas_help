@@ -20,13 +20,13 @@ import * as maplibregl from 'maplibre-gl';
 import mapWorkerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import { loadWardData } from '../data/wardData';
-import { computeWardAqi } from '../utils/geo';
-import { getAQIColor, getAQIColorSmooth, getCategory, describeHotspot } from '../utils/aqi';
+import { computeWardAqi, isLand } from '../utils/geo';
+import { getAQIColor, getAQIColorSmooth, describeHotspot } from '../utils/aqi';
 import {ist} from '../utils/coreApi';
 import { airMassBounds } from '../utils/airMass';
 import { addAirMassLayers, setAirMass } from '../utils/airMassLayer';
 import { interpolate as apiInterpolate, SENSOR_MARKER_LIMIT } from '../utils/api';
-import { wardStatus } from '../utils/presentation';
+import {escapeHtml, stationTooltipHtml, wardTooltipHtml} from '../utils/mapMarkup';
 import {evidenceGroups} from '../utils/mapEvidence';
 import './ShwasMap.css';
 
@@ -170,31 +170,6 @@ const ESRI_FALLBACK = {
 };
 
 // ── Point-in-polygon (ray casting) ────────────────────────────────
-function ptInRing(x, y, ring) {
-  let inside = false;
-  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
-    const xi = ring[i][0], yi = ring[i][1];
-    const xj = ring[j][0], yj = ring[j][1];
-    if (((yi > y) !== (yj > y)) && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) {
-      inside = !inside;
-    }
-  }
-  return inside;
-}
-
-function ptInFeature(lng, lat, feat) {
-  const g = feat.geometry;
-  if (g.type === 'Polygon')
-    return ptInRing(lng, lat, g.coordinates[0]);
-  if (g.type === 'MultiPolygon')
-    return g.coordinates.some(p => ptInRing(lng, lat, p[0]));
-  return false;
-}
-
-function isLand(lng, lat, features) {
-  return features.some(f => ptInFeature(lng, lat, f));
-}
-
 // ── IDW fallback ──────────────────────────────────────────────────
 function idwValue(lat, lng, stations) {
   let num = 0, den = 0;
@@ -210,22 +185,6 @@ function idwValue(lat, lng, stations) {
 
 // ── Ward AQI now computed in useLiveData ──────────────────────────
 
-const fmtPop = n => (n == null ? 'N/A' : Number(n).toLocaleString('en-IN'));
-
-function wardTooltipHtml(properties, data = {}) {
-  const id = properties.wardCode ?? properties.name;
-  const name = data.ward_name ?? properties.wardName ?? id;
-  const status = wardStatus(data);
-  const category = Number.isFinite(data.aqi) ? getCategory(data.aqi) : null;
-  return `<div class="shwas-popup-inner shwas-ward-tooltip" data-ward="${id}">
-    <div class="shwas-popup-name">${name !== id ? `${name} (${id})` : id}</div>
-    <div class="shwas-popup-pop">Population (BMC Census 2011): ${fmtPop(properties.population)}</div>
-    <div class="shwas-popup-pop">Slum residents (ward total, 2011): ${fmtPop(properties.slumPopulation)}</div>
-    <div class="shwas-popup-pop">${status.detail}${data.recorded_at_utc?` · ${ist(data.recorded_at_utc)} IST`:''}</div>
-    ${category ? `<div class="shwas-popup-aqi" style="color:${category.color}"><span class="aqi-chip" style="background:${category.color}">${data.aqi}</span><span class="shwas-popup-cat">${category.label}${data.estimated || data.basis === 'representative_point_estimate' ? ' (estimated)' : ''}</span></div>`
-      : `<div class="shwas-popup-aqi shwas-popup-nodata" aria-live="polite">${status.label}</div>`}
-  </div>`;
-}
 // Copy live ward names (from /api/wards) onto the ward polygons.
 // Returns true if any name changed.
 function applyLiveWardNames(geo, wardAqi) {
@@ -715,24 +674,10 @@ export default function ShwasMap({
       if (!e.features?.length) return;
       map.getCanvas().style.cursor = 'pointer';
       const p = e.features[0].properties;
-      const readingTime = p.updated_at ? new Date(p.updated_at).toLocaleString('en-IN', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Kolkata' }) : 'Time unavailable';
 
       if (stationHoverTimeout) { clearTimeout(stationHoverTimeout); stationHoverTimeout = null; }
 
-      popupRef.current.setLngLat(e.lngLat).setHTML(`
-        <div class="shwas-popup-inner shwas-station-tooltip">
-          <div class="shwas-popup-name">${p.name}</div>
-          <div class="shwas-popup-sub">${[p.agency, p.ward ? 'Ward ' + p.ward : null].filter(Boolean).join(' · ')}</div>
-          <div class="shwas-popup-aqi" style="color:${p.color}">
-            <span class="aqi-chip" style="background:${p.color}">${p.aqi}</span>
-            <span class="shwas-popup-cat">${getCategory(p.aqi).label}</span>
-          </div>
-          <div class="shwas-popup-pollutants">
-            <span>PM2.5: ${p.pm25 ?? '—'} µg/m³</span>
-            <span>PM10: ${p.pm10 ?? '—'} µg/m³</span>
-          </div>
-          <div class="shwas-popup-time">${p.reading_basis ?? 'Latest station record'} · ${p.reading_date ?? `${readingTime} IST`}</div>
-        </div>`).addTo(map);
+      popupRef.current.setLngLat(e.lngLat).setHTML(stationTooltipHtml(p)).addTo(map);
     });
     map.on('mouseleave', 'stations-circle', () => {
       map.getCanvas().style.cursor = '';
@@ -994,6 +939,7 @@ export default function ShwasMap({
     if (!map || !styleReadyRef.current || !windData || !coord || !layers.windFires || clickEstimate) return;
 
     const { speed_mps, direction_deg } = windData;
+    if (!Number.isFinite(speed_mps) || speed_mps < 0 || !Number.isFinite(direction_deg)) return;
     // Arrow rotated so it points in the wind direction (arrow points "to", meteorologically "from" is 180° flip)
     const rotate = ((direction_deg ?? 0) + 180) % 360;
 
@@ -1033,9 +979,9 @@ export default function ShwasMap({
       el.addEventListener('click',e=>e.stopPropagation());
       el.innerHTML = `
         <div class="hotspot-marker__pulse"></div>
-        <div class="hotspot-marker__core" title="${info.title}">
-          <div class="hotspot-marker__aqi">${info.aqi}</div>
-          <div class="hotspot-marker__label">${info.category}</div>
+        <div class="hotspot-marker__core" title="${escapeHtml(info.title)}">
+          <div class="hotspot-marker__aqi">${escapeHtml(info.aqi)}</div>
+          <div class="hotspot-marker__label">${escapeHtml(info.category)}</div>
         </div>
       `;
       const marker = new maplibregl.Marker({ element: el, anchor: 'center' })
@@ -1082,8 +1028,8 @@ export default function ShwasMap({
       el.innerHTML = `
         <div class="sensor-marker__ring"></div>
         <div class="sensor-marker__body" title="Survey candidate; field verification required">
-          <div class="sensor-marker__rank">#${order}</div>
-          <div class="sensor-marker__label">${(s.ward_name ?? s.screening?.ward ?? 'Ward').split(' ')[0]}</div>
+          <div class="sensor-marker__rank">#${escapeHtml(order)}</div>
+          <div class="sensor-marker__label">${escapeHtml((s.ward_name ?? s.screening?.ward ?? 'Ward').split(' ')[0])}</div>
         </div>
       `;
       const marker = new maplibregl.Marker({ element: el, anchor: 'center' })
@@ -1157,7 +1103,7 @@ export default function ShwasMap({
       const km = fire.distance_km != null ? `${fire.distance_km}km` : '';
       el.innerHTML = `
         <div class="fire-marker__triangle"></div>
-        <div class="fire-marker__label">${[fire.upwind ? 'upwind' : '', km, mw].filter(Boolean).join(' · ')}</div>
+        <div class="fire-marker__label">${escapeHtml([fire.upwind ? 'upwind' : '', km, mw].filter(Boolean).join(' · '))}</div>
       `;
       const marker = new maplibregl.Marker({ element: el, anchor: 'bottom' })
         .setLngLat([fire.lon, fire.lat])

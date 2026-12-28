@@ -1,17 +1,15 @@
 """Dated display records. Historical fallbacks never enter forecasting inputs."""
 
 import math
-from datetime import datetime
 from app.aqi import category
 from app.expanded import POLS, HOUR, clean
 from app.database.connection import connect
 from app.services.reading_provenance import provenance
+from app.time_utils import utc_naive
 
 
 def date(value):
-    if isinstance(value, datetime):
-        return value
-    return datetime.fromisoformat(value.replace('Z', '+00:00')).replace(tzinfo=None) if value else None
+    return utc_naive(value) if value else None
 
 
 def finite(value):
@@ -33,6 +31,7 @@ def area_references(stations):
 
 
 def display_record(station, now):
+    now = date(now)
     aqi = station['aqi']
     value = aqi.get('aqi')
     historical = aqi.get('status') == 'last_available'

@@ -50,6 +50,10 @@ separate named Kherwadi/Bandra East area reference, retaining its original time.
 The launcher checks setup and occupied ports before starting hidden background
 services. Logs and process receipts are in .local. Stop-Shwas stops only the
 recorded processes whose start times still match their receipts.
+The local backend starts with --no-proxy-headers so caller-supplied forwarding
+headers cannot change report, vote or signup identities. For manual local startup,
+use the same flag. Configure trusted proxies explicitly for a proxy deployment.
+Manual sync and live-health diagnostics require the desk's X-Admin-Token header.
 
 Collection uses the existing hourly pipeline while the backend is running.
 The launcher's first sync requests the last 72 hours using the existing recent

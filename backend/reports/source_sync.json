@@ -1,23 +1,28 @@
 {
-  "worker_pid": 22320,
+  "worker_pid": 9560,
   "watch_mode": false,
-  "completed_at_utc": "2026-12-20T19:03:17.969404Z",
+  "completed_at_utc": "2026-12-28T13:15:10.717731Z",
+  "last_successful_at_utc": "2026-12-28T13:15:10.717731Z",
   "primary_source": "openaq",
   "phase": "completed",
   "native_hourly_collection": {
     "requested_stations": 22,
     "requested_feeds": 170,
-    "new_hours": 0,
-    "unchanged_hours": 10048,
-    "successful_feeds": 169,
+    "latest_observed_at_utc": "2026-12-28T10:30:00Z",
+    "new_hours": 4116,
+    "unchanged_hours": 978,
+    "successful_feeds": 170,
     "catchup_pending": 0,
-    "failed_feeds": 1,
-    "failures": [
-      {
-        "sensor_id": 12235921,
-        "error": "ValueError"
-      }
-    ]
+    "fresh_feeds": 8,
+    "stale_or_missing_feeds": 162,
+    "failures": []
+  },
+  "collection_result": {
+    "status": "ok",
+    "requested_feeds": 170,
+    "successful_feeds": 170,
+    "failed_feeds": 0,
+    "unattempted_feeds": 0
   },
   "provider_latest_collection": {
     "stations": [
@@ -196,22 +201,25 @@
   },
   "weather_collection": [
     {
-      "initialization": "2026-12-20 00:00:00",
-      "run_id": 40,
-      "status": "already_received"
+      "initialization": "2026-12-27 18:00:00",
+      "run_id": 53,
+      "status": "stored",
+      "station_hours": 2112
     },
     {
-      "initialization": "2026-12-20 06:00:00",
-      "run_id": 41,
-      "status": "already_received"
+      "initialization": "2026-12-28 00:00:00",
+      "run_id": 54,
+      "status": "stored",
+      "station_hours": 2112
     },
     {
-      "initialization": "2026-12-20 12:00:00",
-      "run_id": 42,
-      "status": "already_received"
+      "initialization": "2026-12-28 06:00:00",
+      "run_id": 55,
+      "status": "stored",
+      "station_hours": 2112
     },
     {
-      "initialization": "2026-12-20 18:00:00",
+      "initialization": "2026-12-28 12:00:00",
       "status": "unavailable",
       "error": "weather_model_run_unavailable"
     }
@@ -221,21 +229,21 @@
     "error_type": "TimeoutError"
   },
   "verified_quarter_collection": {
-    "inserted_quarters": 441,
-    "unchanged_quarters": 14865,
+    "inserted_quarters": 5997,
+    "unchanged_quarters": 1575,
     "failed_feeds": 0,
-    "live_policy_id": 4103,
-    "hourly_rows": 4599
+    "live_policy_id": 4726,
+    "hourly_rows": 4536
   },
   "live_reconciliation": {
     "stations": 22,
     "totals": {
       "expected_hours": 16320,
-      "recorded_hours": 13568,
-      "missing_hours": 2752,
+      "recorded_hours": 7122,
+      "missing_hours": 9198,
       "null_value_hours": 0,
-      "native_strict_hours": 10753,
-      "unresolved_mass_hours": 1816
+      "native_strict_hours": 4848,
+      "unresolved_mass_hours": 973
     }
   },
   "next_poll_minutes": null

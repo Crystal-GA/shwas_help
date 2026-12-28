@@ -41,6 +41,7 @@ def connect():
         database="shwas_v2",
         charset="utf8mb4",
         cursorclass=pymysql.cursors.DictCursor,
+        connect_timeout=5,
         read_timeout=90,
         write_timeout=90,
     )

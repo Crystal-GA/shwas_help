@@ -63,6 +63,13 @@ test('offset timestamps are accepted without appending a second zone', () => {
   assert.equal(ist('2026-12-20T05:00:00+00:00'), ist('2026-12-20T05:00:00Z'));
 });
 
+test('a malformed successful response remains an error instead of an empty result', async () => {
+  const original = globalThis.fetch;
+  globalThis.fetch = async () => ({ok:true, status:200, json:async () => {throw new SyntaxError('Invalid JSON');}});
+  try { await assert.rejects(requestJson('/invalid-json-audit'), /invalid JSON response/); }
+  finally { globalThis.fetch = original; }
+});
+
 test('a capacity response is retried once and still returns only backend values',async()=>{
  const original=globalThis.fetch;let calls=0;
  globalThis.fetch=async()=>++calls===1?{ok:false,status:503,headers:new Headers({'Retry-After':'1'}),json:async()=>({detail:'Busy'})}:{ok:true,json:async()=>({aqi:0})};

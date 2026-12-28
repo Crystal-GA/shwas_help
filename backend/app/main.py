@@ -1,4 +1,4 @@
-"""Run: python -m uvicorn app.main:app --host 127.0.0.1 --port 8001"""
+"""Run: python -m uvicorn app.main:app --host 127.0.0.1 --port 8001 --no-proxy-headers"""
 
 import json, logging, os, asyncio, threading, time, copy
 from contextlib import suppress
@@ -8,6 +8,7 @@ from fastapi import FastAPI, HTTPException, Query, Response
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.middleware.gzip import GZipMiddleware
 from fastapi.responses import JSONResponse
+from app.security import RequestLimitsMiddleware
 from app.expanded import clean, POLS, UNITS, HOUR
 from app.deployment import SelectedService
 
@@ -82,6 +83,7 @@ async def lifespan(app):
 
 app = FastAPI(title="Shwas air quality backend", version="0.1.0", lifespan=lifespan)
 app.add_middleware(GZipMiddleware, minimum_size=1000, compresslevel=4)
+app.add_middleware(RequestLimitsMiddleware)
 model_requests = threading.BoundedSemaphore(2)
 
 
@@ -302,7 +304,7 @@ def point(
 
 
 @app.get('/api/v2/context')
-def location_context(latitude: float, longitude: float, station_id: int | None = None):
+def location_context(latitude: float = Query(ge=18.85, le=19.35), longitude: float = Query(ge=72.75, le=73.05), station_id: int | None = None):
     from app.services.context import context
     return invoke(context, service, latitude, longitude, station_id)
 
@@ -334,7 +336,7 @@ def geography_status():
 
 
 @app.get('/api/v2/geography/point')
-def geographic_point(latitude: float, longitude: float):
+def geographic_point(latitude: float = Query(ge=18.85, le=19.35), longitude: float = Query(ge=72.75, le=73.05)):
     from app.services.spatial_evidence import geography
     return clean(invoke(geography.point,latitude,longitude))
 

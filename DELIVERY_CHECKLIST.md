@@ -47,7 +47,8 @@ experiments or field resources. Existing source data and model checkpoints are r
 - `.local/verify-vision.cjs` performs the live browser integration check. Its latest
   outcome, including failures, is recorded in `.local/vision-verification.json`.
   It uses a fictional phone and never sends WhatsApp messages or creates real field
-  inventory. Screenshots are in `.local/vision-*.png`.
+  inventory. It generates screenshots at `.local/vision-*.png`; old screenshots
+  were removed during repository cleanup.
 
 The complete integration run passed (`ok: true`, checked 20 December at 11:06 UTC):
 actual map features, 24 forecast chart hours matching the API, collapsed duplicate

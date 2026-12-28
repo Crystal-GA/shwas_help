@@ -4,7 +4,7 @@ Stored in a small SQLite file (no MySQL schema needed). Photos are re-encoded
 to JPEG, which also strips EXIF data such as the phone's GPS position.
 Run behind the same FastAPI app:  app.include_router(community.router)
 """
-import hashlib, io, os, re, secrets, sqlite3, threading
+import io, logging, os, re, secrets, sqlite3, threading
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from contextlib import contextmanager
@@ -14,6 +14,7 @@ from typing import List, Optional
 from fastapi import APIRouter, File, Form, Header, HTTPException, Request, UploadFile
 from fastapi.responses import FileResponse
 from PIL import Image, ImageOps, UnidentifiedImageError
+from app.security import client_hash as _client_hash
 
 Image.MAX_IMAGE_PIXELS = 40_000_000  # refuse decompression bombs
 
@@ -85,6 +86,21 @@ def _initialize_db(db):
     _migrate(db)
 
 
+@contextmanager
+def _photo_batch():
+    """Remove only newly written photos if the surrounding DB write fails."""
+    names = []
+    try:
+        yield names
+    except Exception:
+        for name in names:
+            try:
+                (PHOTO_DIR / name).unlink(missing_ok=True)
+            except OSError:
+                logging.warning('Could not clean up an uncommitted report photo', exc_info=True)
+        raise
+
+
 # Columns added after the first release. Older community.db files are upgraded in place;
 # existing rows and every existing column are untouched.
 _ADDED_COLUMNS = (
@@ -100,13 +116,6 @@ def _migrate(db):
     for name, kind in _ADDED_COLUMNS:
         if name not in have:
             db.execute(f"ALTER TABLE reports ADD COLUMN {name} {kind}")
-
-
-def _client_hash(request: Request):
-    forwarded = request.headers.get("x-forwarded-for", "")
-    ip = (forwarded.split(",")[0].strip() or (request.client.host if request.client else "unknown"))
-    salt = os.environ.get("SHWAS_HASH_SALT", "shwas-community")
-    return hashlib.sha256(f"{salt}:{ip}".encode()).hexdigest()[:32]
 
 
 def _parse(value):
@@ -139,11 +148,11 @@ def _public(row):
 
 def _clean_photo(upload_bytes: bytes) -> bytes:
     try:
-        image = Image.open(io.BytesIO(upload_bytes))
-        if image.format not in ("JPEG", "PNG", "WEBP"):
+        image = Image.open(io.BytesIO(upload_bytes), formats=("JPEG", "PNG", "WEBP"))
+        if image.format not in ("JPEG", "PNG", "WEBP") or image.width * image.height > Image.MAX_IMAGE_PIXELS:
             raise ValueError("format")
         image.verify()
-        image = Image.open(io.BytesIO(upload_bytes))  # verify() invalidates the handle
+        image = Image.open(io.BytesIO(upload_bytes), formats=("JPEG", "PNG", "WEBP"))  # verify() invalidates the handle
         image = ImageOps.exif_transpose(image).convert("RGB")
     except (UnidentifiedImageError, ValueError, OSError, Image.DecompressionBombError):
         raise HTTPException(422, "Photos must be JPEG, PNG or WebP images.") from None
@@ -154,7 +163,7 @@ def _clean_photo(upload_bytes: bytes) -> bytes:
 
 
 @router.post("/reports", status_code=201)
-async def create_report(
+def create_report(
     request: Request,
     category: str = Form(...),
     description: str = Form(...),
@@ -163,8 +172,6 @@ async def create_report(
     lon: Optional[float] = Form(None),
     photos: List[UploadFile] = File(default=[]),
 ):
-    if int(request.headers.get("content-length") or 0) > MAX_BODY:
-        raise HTTPException(413, "Upload is too large.")
     if category not in CATEGORIES:
         raise HTTPException(422, "Unknown category.")
     description = description.strip()
@@ -181,22 +188,21 @@ async def create_report(
 
     cleaned = []
     for photo in photos:
-        raw = await photo.read(MAX_PHOTO_BYTES + 1)
+        raw = photo.file.read(MAX_PHOTO_BYTES + 1)
         if len(raw) > MAX_PHOTO_BYTES:
             raise HTTPException(413, "Each photo must be under 8 MB.")
         cleaned.append(_clean_photo(raw))
 
     author = _client_hash(request)
-    with _lock, _db() as db:
+    with _lock, _photo_batch() as names, _db() as db:
         since = _iso(_now() - timedelta(hours=1))
         recent = db.execute("SELECT COUNT(*) FROM reports WHERE author_hash=? AND created_utc>?", (author, since)).fetchone()[0]
         if recent >= REPORTS_PER_HOUR:
             raise HTTPException(429, "Too many reports from this device. Please try again later.")
-        names = []
         for data in cleaned:
             name = secrets.token_hex(16) + ".jpg"
-            (PHOTO_DIR / name).write_bytes(data)
             names.append(name)
+            (PHOTO_DIR / name).write_bytes(data)
         cursor = db.execute(
             "INSERT INTO reports(created_utc,category,ward,description,lat,lon,photos,author_hash) VALUES(?,?,?,?,?,?,?,?)",
             (_iso(_now()), category, ward, description, lat, lon, ",".join(names), author),
@@ -224,7 +230,7 @@ def summary():
     """Small aggregate for dashboard charts: by category, by day (7 d), by status."""
     since = _iso(_now() - timedelta(days=7))
     with _db() as db:
-        rows = db.execute("SELECT category,status,substr(created_utc,1,10) day FROM reports WHERE flags<? AND created_utc>?", (HIDE_AFTER_FLAGS, since)).fetchall()
+        rows = db.execute("SELECT category,status,substr(created_utc,1,10) day FROM reports WHERE flags<? AND status!='rejected' AND created_utc>?", (HIDE_AFTER_FLAGS, since)).fetchall()
     days = [(_now() - timedelta(days=i)).strftime("%Y-%m-%d") for i in range(6, -1, -1)]
     return {
         "total_7d": len(rows),
@@ -237,7 +243,7 @@ def summary():
 def _vote(report_id: int, request: Request, kind: str):
     voter = _client_hash(request)
     with _lock, _db() as db:
-        if not db.execute("SELECT 1 FROM reports WHERE id=?", (report_id,)).fetchone():
+        if not db.execute("SELECT 1 FROM reports WHERE id=? AND flags<? AND status!='rejected'", (report_id, HIDE_AFTER_FLAGS)).fetchone():
             raise HTTPException(404, "Report not found.")
         try:
             db.execute("INSERT INTO votes VALUES(?,?,?)", (report_id, voter, kind))
@@ -270,13 +276,15 @@ def _transition(db, report_id: int, status: str, note: Optional[str] = None, fix
     row = db.execute("SELECT * FROM reports WHERE id=?", (report_id,)).fetchone()
     if not row:
         raise HTTPException(404, "Report not found.")
+    if row["status"] == status:
+        return _public(row)
     now = _iso(_now())
     note = (note or "").strip()[:500] or None
     fields = {"status": status}
     if status == "open":
-        fields.update(acknowledged_utc=None, resolved_utc=None)
+        fields.update(acknowledged_utc=None, resolved_utc=None, resolution_note=None, fixed_photo=None)
     elif status == "acknowledged":
-        fields.update(acknowledged_utc=row["acknowledged_utc"] or now, resolved_utc=None)
+        fields.update(acknowledged_utc=row["acknowledged_utc"] or now, resolved_utc=None, resolution_note=None, fixed_photo=None)
     elif status == "resolved":
         fields.update(acknowledged_utc=row["acknowledged_utc"] or now, resolved_utc=now,
                       resolution_note=note, fixed_photo=fixed_photo or row["fixed_photo"])
@@ -346,7 +354,7 @@ def reject(report_id: int, note: Optional[str] = Form(None), x_admin_token: Opti
 
 
 @router.post("/reports/{report_id}/resolve")
-async def resolve(
+def resolve(
     report_id: int,
     request: Request,
     note: Optional[str] = Form(None),
@@ -355,20 +363,22 @@ async def resolve(
 ):
     """Mark a report fixed. A photo of the fixed site is optional but encouraged."""
     _require_admin(x_admin_token)
-    if int(request.headers.get("content-length") or 0) > MAX_PHOTO_BYTES + 1024 * 1024:
-        raise HTTPException(413, "Upload is too large.")
     cleaned = None
     if fixed_photo is not None and fixed_photo.filename:
-        raw = await fixed_photo.read(MAX_PHOTO_BYTES + 1)
+        raw = fixed_photo.file.read(MAX_PHOTO_BYTES + 1)
         if len(raw) > MAX_PHOTO_BYTES:
             raise HTTPException(413, "The photo must be under 8 MB.")
         cleaned = _clean_photo(raw)
-    with _lock, _db() as db:
-        if not db.execute("SELECT 1 FROM reports WHERE id=?", (report_id,)).fetchone():
+    with _lock, _photo_batch() as names, _db() as db:
+        row = db.execute("SELECT * FROM reports WHERE id=?", (report_id,)).fetchone()
+        if not row:
             raise HTTPException(404, "Report not found.")
+        if row["status"] == "resolved":
+            return _public(row)
         name = None
         if cleaned:
             name = secrets.token_hex(16) + ".jpg"
+            names.append(name)
             (PHOTO_DIR / name).write_bytes(cleaned)
         return _transition(db, report_id, "resolved", note, name)
 
@@ -395,10 +405,21 @@ def response_stats():
 
 
 @router.get("/photos/{name}")
-def photo(name: str):
-    if not PHOTO_NAME.match(name):
+def photo(name: str, x_admin_token: Optional[str] = Header(None)):
+    if not PHOTO_NAME.fullmatch(name):
         raise HTTPException(404, "Not found.")
     path = PHOTO_DIR / name
     if not path.is_file():
         raise HTTPException(404, "Not found.")
-    return FileResponse(path, media_type="image/jpeg", headers={"Cache-Control": "public, max-age=604800", "X-Content-Type-Options": "nosniff"})
+    with _db() as db:
+        visible = db.execute(
+            "SELECT 1 FROM reports WHERE flags<? AND status!='rejected' "
+            "AND (instr(',' || photos || ',', ',' || ? || ',')>0 OR fixed_photo=?) LIMIT 1",
+            (HIDE_AFTER_FLAGS, name, name),
+        ).fetchone()
+    if not visible:
+        try:
+            _require_admin(x_admin_token)
+        except HTTPException:
+            raise HTTPException(404, "Not found.") from None
+    return FileResponse(path, media_type="image/jpeg", headers={"Cache-Control": "no-store", "X-Content-Type-Options": "nosniff"})

@@ -55,9 +55,26 @@ field conditions and pollution reduction are not inferred without evidence.
   input/code receipts and matched test predictions from 13 candidates/baselines.
 
 From `backend`, run `.venv/Scripts/python -B -m pytest -q`.
+For a fresh test environment, install `backend/requirements-dev.txt` with the
+project virtual environment's Python. Production requirements include security
+constraints for existing transitive dependencies in `backend/constraints.txt`.
 From `frontend`, run `npm test`, `npm run lint`, and `npm run build`.
 Run `backend/scripts/review_architectures.py` from the backend directory to reproduce
 the bounded historical comparison. It never changes the production checkpoint.
+
+`AUDIT_REPORT.md` records the 22 December 2026 engineering/security review,
+implemented fixes, verification evidence and remaining deployment limitations.
+
+Collection controls (`POST /api/v2/sync-now`) and diagnostic logs
+(`GET /api/v2/live-health`, including deep checks) require `X-Admin-Token`.
+Public health, readiness and source/freshness summaries remain available.
+Subscription settings reads use `X-Subscription-Token`; older query-token clients
+remain compatible. The frontend keeps management tokens out of request URLs.
+Moderated photos require officer authorization and are served without caching.
+
+The local launcher disables proxy-header trust. A reverse-proxy deployment needs
+an explicit trusted-peer configuration and sanitized forwarding headers; public
+callers cannot supply their own rate-limit identity.
 
 ## Guidance sources
 

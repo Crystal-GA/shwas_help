@@ -59,7 +59,7 @@ try {
     $previousRecent = $env:SHWAS_INITIAL_RECENT_HOURS
     try {
         $env:SHWAS_INITIAL_RECENT_HOURS = '72'
-        $api = Start-Process -FilePath $python -ArgumentList @('-B','-m','uvicorn','app.main:app','--host','127.0.0.1','--port','8001') -WorkingDirectory (Join-Path $projectRoot 'backend') -WindowStyle Hidden -RedirectStandardOutput (Join-Path $runtimeDir 'backend.out.log') -RedirectStandardError (Join-Path $runtimeDir 'backend.err.log') -PassThru
+        $api = Start-Process -FilePath $python -ArgumentList @('-B','-m','uvicorn','app.main:app','--host','127.0.0.1','--port','8001','--no-proxy-headers') -WorkingDirectory (Join-Path $projectRoot 'backend') -WindowStyle Hidden -RedirectStandardOutput (Join-Path $runtimeDir 'backend.out.log') -RedirectStandardError (Join-Path $runtimeDir 'backend.err.log') -PassThru
     } finally { $env:SHWAS_INITIAL_RECENT_HOURS = $previousRecent }
     Remember-Process $api 'backend'
     Wait-ForUrl 'http://127.0.0.1:8001/api/v2/ready' $api 90

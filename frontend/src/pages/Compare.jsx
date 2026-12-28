@@ -63,7 +63,7 @@ export default function Compare({directory = []}) {
   const {data} = state;
   const f = data?.wards[Math.min(focus, (data?.wards.length ?? 1) - 1)];
   const sentence = changeSentence(f?.summary, days);
-  const wardSeries = data?.wards.filter(w => w.has_stations).map((w, i) => ({key: w.code, label: nameOf(w.code), color: COLORS[chosen.indexOf(w.code) % 4], points: w.this}));
+  const wardSeries = data?.wards.filter(w => w.has_stations).map(w => ({key: w.code, label: nameOf(w.code), color: COLORS[chosen.indexOf(w.code) % 4], points: w.this}));
   const race = data?.wards.filter(w => w.summary.mean != null).sort((a, b) => b.summary.mean - a.summary.mean);
   const maxMean = Math.max(100, ...(race ?? []).flatMap(w => [w.summary.mean, w.summary.last_year_mean ?? 0]));
 

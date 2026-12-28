@@ -20,8 +20,9 @@ from urllib.parse import urlencode
 import httpx
 from contextlib import contextmanager
 from dotenv import dotenv_values
-from fastapi import APIRouter, HTTPException, Request
+from fastapi import APIRouter, Header, HTTPException, Request, Response
 from pydantic import BaseModel, Field
+from app.security import client_hash as _client_hash
 
 BACKEND = Path(__file__).resolve().parents[1]
 DATA_DIR = Path(os.environ.get("SHWAS_COMMUNITY_DIR", BACKEND / "data"))
@@ -117,12 +118,6 @@ def in_quiet_hours(now: datetime, start: int, end: int) -> bool:
     if start == end:
         return False
     return start <= hour < end if start < end else hour >= start or hour < end
-
-
-def _client_hash(request: Request):
-    forwarded = request.headers.get("x-forwarded-for", "")
-    ip = forwarded.split(",")[0].strip() or (request.client.host if request.client else "unknown")
-    return hashlib.sha256(f"{os.environ.get('SHWAS_HASH_SALT', 'shwas-community')}:{ip}".encode()).hexdigest()[:32]
 
 
 def _hash_code(code: str, sub_id: int) -> str:
@@ -437,7 +432,7 @@ def _public(row):
 
 def _owned(db, sub_id, token):
     row = db.execute("SELECT * FROM subscriptions WHERE id=?", (sub_id,)).fetchone()
-    if not row or not secrets.compare_digest(row["token"], token or ""):
+    if not row or not secrets.compare_digest(row["token"].encode(), (token or "").encode()):
         raise HTTPException(404, "Subscription not found.")
     return row
 
@@ -559,9 +554,12 @@ def resend(sub_id: int, body: TokenBody):
 
 
 @router.get("/subscriptions/{sub_id}")
-def read_subscription(sub_id: int, token: str):
+def read_subscription(sub_id: int, response: Response, token: str | None = None, x_subscription_token: str | None = Header(None)):
+    # Keep query tokens compatible with earlier clients; new clients use a header
+    # so management credentials do not enter URLs and server access logs.
+    response.headers['Cache-Control'] = 'no-store'
     with _db() as db:
-        return _public(_owned(db, sub_id, token))
+        return _public(_owned(db, sub_id, x_subscription_token or token))
 
 
 @router.post("/subscriptions/{sub_id}/update")

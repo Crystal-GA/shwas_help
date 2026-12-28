@@ -3,6 +3,7 @@
 import math
 from pathlib import Path
 from app.database.connection import connect
+from app.time_utils import utc_naive
 
 
 def initialize():
@@ -14,15 +15,14 @@ def initialize():
 
 
 def validate_reading(raw, sensors, location, now):
-    from datetime import datetime
     sensor=sensors.get(raw.get('sensorsId'))
     if sensor is None or raw.get('locationsId')!=location:
         raise ValueError('Unmapped provider sensor or location')
     value=raw.get('value')
     if isinstance(value,bool) or not isinstance(value,(float,int)) or not math.isfinite(value) or value<0:
         raise ValueError('Invalid provider value')
-    observed=datetime.fromisoformat(raw['datetime']['utc'].replace('Z','+00:00')).replace(tzinfo=None)
-    if observed>now:raise ValueError('Future provider reading')
+    observed=utc_naive(raw['datetime']['utc'])
+    if observed>utc_naive(now):raise ValueError('Future provider reading')
     p=sensor['parameter']
     if not p.get('units') or not p.get('name'):raise ValueError('Missing provider unit')
     return p['name'],float(value),p['units'],observed

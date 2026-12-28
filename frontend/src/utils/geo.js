@@ -13,10 +13,11 @@ export function ptInRing(x, y, ring) {
 
 export function ptInFeature(lng, lat, feat) {
   const g = feat.geometry;
+  const inPolygon = rings => ptInRing(lng, lat, rings[0]) && !rings.slice(1).some(ring => ptInRing(lng, lat, ring));
   if (g.type === 'Polygon')
-    return ptInRing(lng, lat, g.coordinates[0]);
+    return inPolygon(g.coordinates);
   if (g.type === 'MultiPolygon')
-    return g.coordinates.some(p => ptInRing(lng, lat, p[0]));
+    return g.coordinates.some(inPolygon);
   return false;
 }
 

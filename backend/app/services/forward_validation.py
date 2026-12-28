@@ -12,6 +12,7 @@ from datetime import datetime
 from pathlib import Path
 from app.database.connection import connect
 from app.expanded import POLS, UNITS, HOUR, WEATHER_NAMES, clean
+from app.time_utils import utc_naive
 
 _ready = False
 _schema_lock = threading.Lock()
@@ -35,9 +36,7 @@ def ensure_schema():
 
 
 def as_datetime(value):
-    if isinstance(value, datetime):
-        return value
-    return datetime.fromisoformat(value.replace('Z', '+00:00')).replace(tzinfo=None)
+    return utc_naive(value)
 
 
 def registrations(response, registered_at):

@@ -7,8 +7,10 @@ from app.expanded import clean, km, utcnow
 
 def context(service, latitude, longitude, station_id=None):
     data = service.refresh(station_id=station_id, current_only=station_id is None)
-    nearest = min(data.coords, key=lambda s: km((latitude,longitude),data.coords[s]))
-    sid = station_id if station_id in data.stations else nearest
+    if station_id is not None and station_id not in data.stations:
+        raise KeyError('Unknown Mumbai station')
+    nearest = min(data.coords, key=lambda s: km((latitude,longitude),data.coords[s]), default=None)
+    sid = station_id
     if station_id is not None:
         try:
             # This panel needs a sentence, not a full gradient/ablation audit.
@@ -30,7 +32,7 @@ def context(service, latitude, longitude, station_id=None):
         point = service.point(latitude,longitude,include_forecast=False,persist=False)
         explanation = point.get('evidence',{}).get('pm25') or {}
         explanation = explanation.get('explanation') or 'This location has no monitor. Estimates use available nearby stations; the readings do not identify a causal pollution source.'
-    vector = data.weather_vector(nearest,data.captured_at,data.origin,live=True)
+    vector = data.weather_vector(nearest,data.captured_at,data.origin,live=True) if nearest is not None else [float('nan')] * 10
     u,v = vector[2:4]
     wind = None
     if np.isfinite(u) and np.isfinite(v):

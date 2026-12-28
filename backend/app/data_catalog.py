@@ -64,7 +64,7 @@ def csv_text(data):
     writer.writerow(["id", "name", "agency", "tier", "ward", "latitude", "longitude", "coordinates_verified", "aqi", "observed_at_utc", "freshness", "source"])
     for s in data["stations"]:
         def cell(v):
-            return "'" + v if isinstance(v, str) and v.startswith(("=", "+", "-", "@")) else v
+            return "'" + v if isinstance(v, str) and v.lstrip().startswith(("=", "+", "-", "@")) else v
         writer.writerow([cell(v) for v in [s["id"], s["name"], s["agency"], s["tier"], s["ward"], s["latitude"], s["longitude"], s["coordinates_verified"], s["last_reading"]["aqi"], s["last_reading"]["observed_at_utc"], s["freshness"], s["last_reading"]["source"]]])
     return output.getvalue()
 

@@ -12,6 +12,18 @@ export const CATEGORIES = [
 export const STATUS_LABELS = {open: 'Open', acknowledged: 'Acknowledged', resolved: 'Resolved', rejected: 'Rejected'};
 export const photoUrl = path => (path?.startsWith('http') ? path : `${API_BASE}${path}`);
 
+/** Fetch moderated photos without putting the officer credential in a URL. */
+export async function deskPhoto(src, token, signal) {
+  const base = new URL(API_BASE);
+  const url = new URL(src, base);
+  if (url.origin !== base.origin || !/^\/api\/v2\/community\/photos\/[a-f0-9]{32}\.jpg$/.test(url.pathname)) {
+    throw new Error('Invalid report photo URL.');
+  }
+  const response = await fetch(url.href, {headers: {'X-Admin-Token': token}, signal, cache: 'no-store'});
+  if (!response.ok) throw new Error('The report photo is unavailable.');
+  return response.blob();
+}
+
 function request(path, options) {
   return requestJson(`${API_BASE}/api/v2/community${path}`, options);
 }
@@ -30,7 +42,8 @@ export async function compressImage(file, maxSide = 1280, quality = 0.82) {
     const canvas = document.createElement('canvas');
     canvas.width = Math.round(bitmap.width * scale);
     canvas.height = Math.round(bitmap.height * scale);
-    canvas.getContext('2d').drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+    try { canvas.getContext('2d').drawImage(bitmap, 0, 0, canvas.width, canvas.height); }
+    finally { bitmap.close(); }
     const blob = await new Promise(resolve => canvas.toBlob(resolve, 'image/jpeg', quality));
     return blob && blob.size < file.size ? new File([blob], 'photo.jpg', {type: 'image/jpeg'}) : file;
   } catch {

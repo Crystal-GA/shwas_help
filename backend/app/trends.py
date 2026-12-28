@@ -2,6 +2,7 @@
 Reads AQI values the backend already stores (same tables as /api/v2/history)."""
 import threading
 import time
+import math
 from datetime import date, datetime, timedelta, timezone
 
 from fastapi import APIRouter, HTTPException, Query
@@ -39,7 +40,7 @@ def station_daily(hourly, days):
     wanted = set(days)
     sums = {}
     for stamp, value in hourly.items():
-        if not isinstance(value, (int, float)) or isinstance(value, bool) or value != value or value < 0:
+        if not isinstance(value, (int, float)) or isinstance(value, bool) or not math.isfinite(value) or value < 0:
             continue
         day = ist_day(stamp)
         if day in wanted:

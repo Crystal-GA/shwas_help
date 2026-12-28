@@ -57,7 +57,7 @@ export default function OperationsPanel({ward,token,onExpired}){
   const [error,setError]=useState(''),[message,setMessage]=useState(''),[busy,setBusy]=useState(false),[tripIndex,setTripIndex]=useState(0);
   const api=(path,options)=>operations(path,token,options);
   async function load(){try{const data=await api('/catalog');setCatalog(data);}catch(e){if(e.status===403)onExpired();else setError(e.message);}}
-  useEffect(()=>{let active=true;const c=new AbortController();operations('/catalog',token,{signal:c.signal}).then(d=>{if(active)setCatalog(d);}).catch(e=>{if(active&&e.name!=='AbortError'){if(e.status===403)onExpired();else setError(e.message);}});return()=>{active=false;c.abort();};},[ward,token]);
+  useEffect(()=>{let active=true;const c=new AbortController();operations('/catalog',token,{signal:c.signal}).then(d=>{if(active)setCatalog(d);}).catch(e=>{if(active&&e.name!=='AbortError'){if(e.status===403)onExpired();else setError(e.message);}});return()=>{active=false;c.abort();};},[ward,token,onExpired]);
   async function run(work,success){setBusy(true);setError('');setMessage('');try{const value=await work();if(success)setMessage(success);return value;}catch(e){if(e.status===403)onExpired();setError(e.message);return null;}finally{setBusy(false);}}
   async function save(kind,body){return !!(await run(async()=>{const saved=await api(`/resources/${kind}`,{method:'POST',body});await load();return saved;},'Field record saved.'));}
   async function choosePlan(id){return run(async()=>{const p=await api(`/plans/${id}`);setPlan(p);setTripIndex(0);setProposal(null);const [r,s]=await Promise.all([api(`/plans/${id}/review`),api(`/plans/${id}/shift`)]);setReview(r);setShift(s);return p;});}

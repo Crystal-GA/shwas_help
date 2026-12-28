@@ -26,7 +26,7 @@ export const alertPreview = body => api('/alerts/preview', {method: 'POST', json
 export const alertSubscribe = body => api('/alerts/subscriptions', {method: 'POST', json: body});
 export const alertVerify = (id, token, code) => api(`/alerts/subscriptions/${id}/verify`, {method: 'POST', json: {token, code}});
 export const alertResend = (id, token) => api(`/alerts/subscriptions/${id}/resend`, {method: 'POST', json: {token}});
-export const alertRead = (id, token) => api(`/alerts/subscriptions/${id}?${new URLSearchParams({token})}`);
+export const alertRead = (id, token) => api(`/alerts/subscriptions/${id}`, {headers: {'X-Subscription-Token': token}});
 export const alertUpdate = (id, token, changes) => api(`/alerts/subscriptions/${id}/update`, {method: 'POST', json: {token, ...changes}});
 export const alertTest = (id, token) => api(`/alerts/subscriptions/${id}/test`, {method: 'POST', json: {token}});
 export const alertStop = (id, token) => api(`/alerts/subscriptions/${id}/unsubscribe`, {method: 'POST', json: {token}});

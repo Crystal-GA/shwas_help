@@ -1,4 +1,4 @@
-import React,{useEffect,useState,useRef} from 'react';
+import React,{useCallback,useEffect,useState,useRef} from 'react';
 import {EthPage,Icon,Notice,Skeleton} from '../components/ui/ui';
 import {wardBrief,wardOutlook,deskToken,DESK_KEY} from '../utils/operations';
 import {deskCheck} from '../utils/features';
@@ -44,8 +44,8 @@ export default function WardWorkspace({directory=[],onShowOnMap}){
     try{const result=await wardOutlook(code);setOutlook({ward:code,...result});}catch(e){setOutlook({ward:code,status:'unavailable',label:e.message});}
     finally{setForecastBusy(false);}
   }
-  async function unlock(e){e.preventDefault();setAuthError('');try{await deskCheck(password);sessionStorage.setItem(DESK_KEY,password);setToken(password);setPassword('');}catch(e){setAuthError(e.status===403?'That password was not accepted.':e.message);}}
-  function lock(){sessionStorage.removeItem(DESK_KEY);setToken('');}
+  async function unlock(e){e.preventDefault();setAuthError('');try{await deskCheck(password);try{sessionStorage.setItem(DESK_KEY,password);}catch{/* Continue with this tab's in-memory credential. */}setToken(password);setPassword('');}catch(e){setAuthError(e.status===403?'That password was not accepted.':e.message);}}
+  const lock=useCallback(()=>{try{sessionStorage.removeItem(DESK_KEY);}catch{/* Storage can be unavailable in private contexts. */}setToken('');},[]);
   return <EthPage className="ward-workspace">
     <header className="office-heading"><div><span className="eth-eyebrow">Mumbai · Ward office</span><h1>Know the ward.<br/><em>Choose the next step.</em></h1><p>Current conditions, changes over time and work that needs a field check.</p></div><button className="eth-chip" onClick={()=>setVersion(v=>v+1)}><Icon name="clock" size={15}/>Refresh</button></header>
     {error&&<Notice tone="error" action={<button onClick={()=>setVersion(v=>v+1)}>Try again</button>}>{error}</Notice>}

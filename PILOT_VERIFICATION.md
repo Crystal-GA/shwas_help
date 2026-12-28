@@ -105,7 +105,7 @@ The earlier manual comparison matched 8,151 PM2.5 CSV rows across Kurla, BKC,
 Borivali East, Sion and Worli against stored raw values and units, with no mismatches
 or missing rows in that checked sample. Those files cover September–November.
 They verify those historical imports, not every pollutant, today's observations or
-forecast accuracy. The active frontend does not import the old `mockData.js` module.
+forecast accuracy. The unused mock-data module was removed during repository cleanup.
 
 The source-health check distinguishes a successful OpenAQ collection from a failed
 CPCB request. The green API connection badge does not establish freshness at every

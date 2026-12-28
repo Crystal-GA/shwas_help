@@ -219,6 +219,7 @@ def poll_native_hours(connection, env, locations=None, client=None, recent_hours
     source_code='openaq_hours_recent' if recent_hours is not None else 'openaq_hours'
     counts = Counter()
     failures = []
+    latest_observed = None
     for index, sensor in enumerate(sensors, 1):
         started = now()
         captured = []
@@ -310,6 +311,8 @@ def poll_native_hours(connection, env, locations=None, client=None, recent_hours
                     (sensor["id"], finish),
                 )
                 latest = c.fetchone()["latest"]
+                if latest is not None:
+                    latest_observed = max(latest_observed, latest) if latest_observed is not None else latest
                 details = {
                     "endpoint": "hours",
                     "requested_start_utc": begin.isoformat(),
@@ -336,6 +339,8 @@ def poll_native_hours(connection, env, locations=None, client=None, recent_hours
                     unchanged_hours=unchanged,
                     successful_feeds=1,
                     catchup_pending=int(end < finish),
+                    fresh_feeds=int(latest is not None and 0 <= (received-latest).total_seconds() <= 3*3600),
+                    stale_or_missing_feeds=int(latest is None or (received-latest).total_seconds() > 3*3600),
                 )
                 print(
                     f"Hourly {index}/{len(sensors)} {sensor['upstream_location_id']} {sensor['parameter_name']}: {added} new, {unchanged} unchanged",
@@ -395,6 +400,7 @@ def poll_native_hours(connection, env, locations=None, client=None, recent_hours
     return {
         "requested_stations": len({s["station_id"] for s in sensors}),
         "requested_feeds": len(sensors),
+        "latest_observed_at_utc": latest_observed.isoformat()+'Z' if latest_observed else None,
         **dict(counts),
         "failures": failures,
     }

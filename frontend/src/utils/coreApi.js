@@ -13,7 +13,16 @@ export async function requestJson(url, {signal, ...options} = {}, timeoutMs = 30
     request = (async () => {
       const timeout = AbortSignal.timeout(timeoutMs);
       const res = await fetch(url, {...options, signal: !share && signal ? AbortSignal.any([signal, timeout]) : timeout});
-      const data = await res.json().catch(() => ({}));
+      let data;
+      try { data = await res.json(); }
+      catch {
+        if (res.ok) {
+          const error = new Error('The data service returned an invalid JSON response. Please try again.');
+          error.status = res.status || 502;
+          throw error;
+        }
+        data = {};
+      }
       if (!res.ok) {
         const detail = data.detail;
         const error = new Error(typeof detail === 'string' ? detail : Array.isArray(detail) ? detail[0]?.msg ?? 'Please check what you entered.' : `Request failed (${res.status})`);

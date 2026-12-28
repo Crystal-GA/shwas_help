@@ -1,6 +1,6 @@
 """Ward operations API. Can run independently when neural inference is unavailable.
 
-Run: python -m uvicorn app.operations_api:app --host 127.0.0.1 --port 8002
+Run: python -m uvicorn app.operations_api:app --host 127.0.0.1 --port 8002 --no-proxy-headers
 """
 
 import json
@@ -29,6 +29,7 @@ from app.services.operations_planner import (
 )
 from app.services.operations_routing import RoadNetwork
 from app.services.operations_evidence import collect
+from app.security import RequestLimitsMiddleware
 
 def require_officer(x_admin_token: str | None = Header(default=None)):
     from app.community import _require_admin
@@ -223,6 +224,7 @@ def observe(identifier: str, observation: TrialObservation):
 
 
 app = FastAPI(title="Shwas ward dust-control operations", version="0.1.0")
+app.add_middleware(RequestLimitsMiddleware)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[

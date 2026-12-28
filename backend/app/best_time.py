@@ -5,6 +5,7 @@ import math
 from datetime import datetime, timedelta, timezone
 
 from fastapi import APIRouter, HTTPException, Query
+from app.time_utils import utc_datetime as _utc
 
 IST = timezone(timedelta(hours=5, minutes=30))
 
@@ -24,19 +25,16 @@ def category(aqi):
     return next((name for upper, name in CATEGORIES if aqi <= upper), "Severe")
 
 
-def _utc(value):
-    if isinstance(value, datetime):
-        return value.replace(tzinfo=timezone.utc) if value.tzinfo is None else value.astimezone(timezone.utc)
-    return datetime.fromisoformat(str(value).replace("Z", "+00:00")).astimezone(timezone.utc)
-
-
 def _iso(dt):
     return dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
 def normalise(chart):
-    rows = []
+    rows = {}
+    conflicts = set()
     for row in chart or []:
+        if not isinstance(row, dict):
+            continue
         aqi_block = row.get("aqi")
         value = aqi_block.get("aqi") if isinstance(aqi_block, dict) else aqi_block
         if not isinstance(value, (int, float)) or isinstance(value, bool) or not math.isfinite(value) or value < 0:
@@ -47,8 +45,17 @@ def normalise(chart):
         stamp = row.get("target_time_utc") or row.get("timestamp") or row.get("time")
         if stamp is None:
             continue
-        rows.append({"time": _utc(stamp), "aqi": float(value), "upper": float(upper)})
-    return sorted(rows, key=lambda r: r["time"])
+        try:
+            target = _utc(stamp)
+        except (TypeError, ValueError, OverflowError):
+            continue
+        item = {"time": target, "aqi": float(value), "upper": float(upper)}
+        if target in rows and rows[target] != item:
+            conflicts.add(target)
+        rows[target] = item
+    # Repeated records are not additional forecast hours. Conflicting records
+    # leave a gap rather than selecting an optimistically low value.
+    return [rows[t] for t in sorted(rows) if t not in conflicts]
 
 
 def verdict(value, spec):

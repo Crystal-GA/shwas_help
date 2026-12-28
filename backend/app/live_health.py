@@ -8,6 +8,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from dotenv import dotenv_values
+from app.services.collection_health import read_report
 
 BACKEND = Path(__file__).resolve().parents[1]
 PLACEHOLDER = re.compile(r"^(|your[-_ ]?key.*|changeme|xxx+|<.*>)$", re.I)
@@ -39,11 +40,10 @@ def _age_hours(iso):
 
 
 def _last_sync(backend):
-    try:
-        report = json.loads((backend / "reports/source_sync.json").read_text(encoding="utf-8"))
-        return report.get("completed_at_utc") or report.get("last_completed_at_utc")
-    except (OSError, ValueError):
-        return None
+    report = read_report(backend)
+    if 'last_successful_at_utc' in report:
+        return report['last_successful_at_utc']
+    return report.get("completed_at_utc") or report.get("last_completed_at_utc")
 
 
 def _log_tail(backend, secrets, lines=12):
@@ -111,7 +111,7 @@ def diagnose(backend=BACKEND, collector=None, deep=False):
                              None if running else "Restart the backend (Start-Shwas.ps1). Collection only works while the backend is running."))
         code = status.get("last_exit_code")
         if code not in (None, 0):
-            checks.append(_check("last_run", "Last sync run", "fail", f"The last sync ended with an error (exit code {code}); it retries every 5 minutes.",
+            checks.append(_check("last_run", "Last sync run", "fail", f"The last sync ended with an error (exit code {code}); it retries automatically.",
                                  "See the log lines below for the reason."))
 
     last = _last_sync(backend)

@@ -36,7 +36,7 @@ class CollectionTests(unittest.TestCase):
         class Process:
             def __init__(self, *args, **kwargs): started.set()
             def poll(self): return 0
-            def wait(self): return 0
+            def wait(self, timeout=None): return 0
 
         with tempfile.TemporaryDirectory() as folder:
             worker = LiveCollector(folder)
@@ -73,7 +73,7 @@ class CollectionTests(unittest.TestCase):
             def poll(self):
                 return 0
 
-            def wait(self):
+            def wait(self, timeout=None):
                 return 0
 
         with tempfile.TemporaryDirectory() as folder:
@@ -94,7 +94,7 @@ class CollectionTests(unittest.TestCase):
                 self.assertEqual(launch.call_count, 1)
                 args = launch.call_args.args[0]
                 self.assertEqual(
-                    args[-2:], ["scripts/sync_sources.py", "--wait-for-lock"]
+                    args[-4:], ["scripts/sync_sources.py", "--wait-for-lock", "--recent-hours", "72"]
                 )
 
     def test_successful_sync_triggers_prediction_recording(self):
@@ -107,7 +107,7 @@ class CollectionTests(unittest.TestCase):
             def poll(self):
                 return 0
 
-            def wait(self):
+            def wait(self, timeout=None):
                 return 0
 
         with tempfile.TemporaryDirectory() as folder:
@@ -133,7 +133,7 @@ class CollectionTests(unittest.TestCase):
             def terminate(self):
                 self.exited = True
 
-            def wait(self):
+            def wait(self, timeout=None):
                 return 0
 
         with tempfile.TemporaryDirectory() as folder:
